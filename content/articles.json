@@ -1,6 +1,6 @@
 {
   "version": 7,
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "articles": [
     {
       "id": "59f29c4f132cab3e2833",
@@ -317,31 +317,10 @@
         "license": "Public domain",
         "author": "NASA/HQ"
       }
-    }
-  ],
-  "settings": {
-    "dailyArticleCount": 5,
-    "personalizedArticleCount": 3,
-    "discoveryArticleCount": 2,
-    "allowPreviouslyReadArticles": false,
-    "carryOverUnreadArticles": true
-  },
-  "categories": [
-    "ספורט",
-    "מדע וחלל",
-    "היסטוריה",
-    "פסיכולוגיה",
-    "פילוסופיה",
-    "טבע ובעלי חיים",
-    "טכנולוגיה",
-    "תרבות ואמנות",
-    "גוף האדם",
-    "תעלומות"
-  ],
-  "reserve": [
+    },
     {
       "id": "d53b56ffdeb89549ec62",
-      "date": "reserve-2026-12-05",
+      "date": "2026-12-06",
       "category": "היסטוריה",
       "topic": "Great Molasses Flood",
       "title": "האסון המתוק-מריר של בוסטון: כשגל של דבשה הציף את העיר",
@@ -376,7 +355,28 @@
         "license": "Public domain",
         "author": "The Bostonian Society"
       }
-    },
+    }
+  ],
+  "settings": {
+    "dailyArticleCount": 5,
+    "personalizedArticleCount": 3,
+    "discoveryArticleCount": 2,
+    "allowPreviouslyReadArticles": false,
+    "carryOverUnreadArticles": true
+  },
+  "categories": [
+    "ספורט",
+    "מדע וחלל",
+    "היסטוריה",
+    "פסיכולוגיה",
+    "פילוסופיה",
+    "טבע ובעלי חיים",
+    "טכנולוגיה",
+    "תרבות ואמנות",
+    "גוף האדם",
+    "תעלומות"
+  ],
+  "reserve": [
     {
       "id": "a1b5beef2511ac63746a",
       "date": "reserve-2026-12-05",
