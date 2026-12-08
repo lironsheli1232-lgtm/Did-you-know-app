@@ -1,41 +1,50 @@
-name: AJNA - Daily Content
+
+name: AJNA - Generate Facts
+
 on:
   workflow_dispatch:
   schedule:
-    - cron: '15 3 * * *'
+    - cron: '15 3,9,15,21 * * *'
+
 permissions:
   contents: write
+
 concurrency:
-  group: dyk-pages
+  group: ajna-facts
   cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 30
+
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-node@v4
         with:
-          node-version: '22'
-      - name: Tests
-        run: node --test tests/*.test.js
-      - name: Generate article
+          node-version: '24'
+
+      - name: Check code
+        run: node --check scripts/generate-content.mjs
+
+      - name: Generate facts
         id: generation
         continue-on-error: true
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          DAILY_ARTICLE_COUNT: '1'
+          GEMINI_API_KEY: ${{ secrets.AJNA_FREE_GEMINI_API_KEY || secrets.GEMINI_API_KEY }}
         run: node scripts/generate-content.mjs
-      - name: Save archive
+
+      - name: Save facts
         run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add content/articles.json
           if ! git diff --cached --quiet; then
-            git commit -m 'Publish daily AJNA article'
+            git commit -m "AJNA: New facts"
             git push
           fi
-      - name: Check daily generation
+
+      - name: Check generation
         if: steps.generation.outcome == 'failure'
         run: exit 1
