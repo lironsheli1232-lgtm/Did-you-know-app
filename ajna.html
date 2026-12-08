@@ -5,210 +5,285 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="theme-color" content="#20252a">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#073A68">
 <link rel="apple-touch-icon" href="./icon.png">
 <title>AJNA</title>
 
 <style>
 :root {
-  --bg: #20252a;
-  --surface: #30383e;
-  --accent: #a6c7d4;
-  --text: #f6f5f2;
-  --muted: #c0c8cc;
+  --deep: #073A68;
+  --mid: #087EB5;
+  --glow: #49E1E8;
+  --ink: #ffffff;
+  --soft: #e6f7ff;
+  --accent: #086b91;
 }
 
 * {
   box-sizing: border-box;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 body {
   margin: 0;
   min-height: 100dvh;
-  background: var(--bg);
-  color: var(--text);
+  background: var(--deep);
+  color: var(--ink);
   font-family: -apple-system, BlinkMacSystemFont,
     "Arial", sans-serif;
-  transition: background .5s ease;
   -webkit-tap-highlight-color: transparent;
+}
+
+.ambient {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(
+      ellipse at 85% 5%,
+      var(--glow), transparent 48%
+    ),
+    radial-gradient(
+      ellipse at 0% 65%,
+      var(--mid), transparent 65%
+    ),
+    linear-gradient(
+      150deg,
+      var(--mid),
+      var(--deep) 80%
+    );
 }
 
 main {
   width: 100%;
-  max-width: 540px;
-  margin: auto;
-  padding: calc(28px + env(safe-area-inset-top))
-    22px calc(25px + env(safe-area-inset-bottom));
+  max-width: 560px;
   min-height: 100dvh;
+  margin: auto;
+  padding:
+    calc(25px + env(safe-area-inset-top))
+    19px
+    calc(24px + env(safe-area-inset-bottom));
   display: flex;
   flex-direction: column;
   align-items: center;
 }
 
 header {
-  text-align: center;
   width: 100%;
+  text-align: center;
+  padding: 5px 0 22px;
 }
 
 .logo {
   font-family: Georgia, serif;
-  font-size: 42px;
-  font-weight: 500;
-  letter-spacing: 12px;
-  padding-left: 12px;
-  color: var(--text);
+  font-size: 45px;
+  font-weight: 400;
+  letter-spacing: 13px;
+  padding-left: 13px;
+  color: var(--ink);
 }
 
 .subtitle {
-  color: var(--muted);
   font-size: 15px;
   line-height: 1.7;
-  margin: 12px 0 24px;
+  color: var(--soft);
+  margin: 12px 0 0;
 }
 
 #fact {
   width: 100%;
-  border-radius: 22px;
+  background: #ffffff;
+  color: #17212c;
+  border-radius: 25px;
   overflow: hidden;
-  background: var(--surface);
-  border: 1px solid #ffffff15;
-  box-shadow: 0 12px 30px #00000020;
-  transition: background .5s ease;
+  box-shadow:
+    0 20px 55px #00000025,
+    0 2px 8px #00000012;
   touch-action: pan-y;
 }
 
-#fact[hidden] {
-  display: none;
-}
-
 #fact.enter {
-  animation: slideIn .35s ease both;
+  animation: slideIn .42s ease both;
 }
 
 @keyframes slideIn {
   from {
     opacity: 0;
-    transform: translateX(-18px);
+    transform: translateX(-22px) scale(.98);
   }
   to {
     opacity: 1;
-    transform: translateX(0);
+    transform: translateX(0) scale(1);
   }
 }
 
 .image-wrap {
   position: relative;
+  background: #eef1f5;
 }
 
 #photo {
   display: block;
   width: 100%;
-  height: 240px;
+  height: clamp(210px, 65vw, 310px);
   object-fit: cover;
-}
-
-#photo[hidden] {
-  display: none;
 }
 
 #category {
   position: absolute;
-  right: 15px;
   bottom: 15px;
-  padding: 8px 14px;
+  right: 15px;
+  color: #ffffff;
+  background: var(--accent);
+  padding: 8px 15px;
   border-radius: 30px;
-  color: #fff;
-  background: #182023e8;
   font-size: 12px;
+  font-weight: 600;
+  box-shadow: 0 4px 15px #00000018;
+}
+
+.image-wrap.no-image {
+  padding: 20px;
+}
+
+.image-wrap.no-image #category {
+  position: static;
+  display: inline-block;
 }
 
 .content {
-  padding: 24px 22px;
+  padding: 24px 23px 26px;
 }
 
 .eyebrow {
   color: var(--accent);
   font-size: 13px;
-  margin: 0 0 12px;
+  font-weight: 600;
+  margin: 0 0 10px;
 }
 
 h2 {
-  font-size: 26px;
-  line-height: 1.4;
-  font-weight: 700;
-  margin: 0 0 15px;
+  font-size: 27px;
+  font-weight: 750;
+  line-height: 1.35;
+  letter-spacing: -.4px;
+  color: #17212c;
+  margin: 0 0 16px;
 }
 
 #description {
-  color: var(--text);
-  opacity: .92;
   font-size: 17px;
   line-height: 1.9;
+  color: #394350;
   white-space: pre-line;
   margin: 0 0 20px;
 }
 
-#source, #credit {
-  display: inline-block;
-  color: var(--accent);
-  font-size: 12px;
-  text-decoration: underline;
-  margin-left: 15px;
+.sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding-top: 15px;
+  border-top: 1px solid #edf0f3;
 }
 
-#source[hidden], #credit[hidden] {
-  display: none;
+.sources a {
+  font-size: 12px;
+  color: var(--accent);
+  text-decoration: none;
 }
 
 .actions {
   width: 100%;
   text-align: center;
-  margin-top: 26px;
+  margin-top: 25px;
 }
 
 main:not(.started) .actions {
   margin-top: auto;
   margin-bottom: auto;
-  padding: 65px 0;
+  padding: 70px 0;
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
 }
 
 #discover {
-  font-family: inherit;
-  font-size: 19px;
-  font-weight: 600;
-  color: var(--bg);
-  background: var(--accent);
+  flex: 1;
+  max-width: 310px;
+  padding: 18px 15px;
   border: none;
   border-radius: 50px;
-  padding: 17px 28px;
-  min-width: 240px;
+  background: #ffffff;
+  color: var(--accent);
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 700;
   cursor: pointer;
-  transition: background .4s,
-    color .4s, transform .15s;
+  box-shadow: 0 8px 25px #00000018;
 }
 
-#discover:active {
-  transform: scale(.96);
+.arrow {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid currentColor;
+  color: var(--ink);
+  background: transparent;
+  cursor: pointer;
 }
 
-#discover:disabled {
-  opacity: .55;
+.arrow svg {
+  width: 21px;
+  height: 21px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+}
+
+button {
+  transition:
+    transform .18s ease,
+    opacity .18s ease;
+}
+
+button:active {
+  transform: scale(.94);
+}
+
+button:disabled {
+  opacity: .35;
+  cursor: default;
+}
+
+main:not(.started) .arrow {
+  display: none;
 }
 
 #status {
-  min-height: 22px;
+  min-height: 20px;
   font-size: 13px;
-  color: var(--muted);
+  color: var(--soft);
   line-height: 1.6;
 }
 
 footer {
   margin-top: auto;
   padding-top: 20px;
-  text-align: center;
-  color: var(--muted);
+  color: var(--soft);
   font-size: 13px;
+  text-align: center;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -221,6 +296,9 @@ footer {
 </head>
 
 <body>
+
+<div class="ambient" aria-hidden="true"></div>
+
 <main id="app">
 
 <header>
@@ -232,7 +310,7 @@ footer {
 
 <article id="fact" hidden aria-live="polite">
 
-  <div class="image-wrap">
+  <div class="image-wrap" id="imageWrap">
     <img id="photo" alt="">
     <span id="category"></span>
   </div>
@@ -242,24 +320,47 @@ footer {
     <h2 id="title"></h2>
     <p id="description"></p>
 
-    <a id="source" target="_blank"
-       rel="noopener noreferrer" hidden>
-      מקור המידע
-    </a>
+    <div class="sources">
+      <a id="source" target="_blank"
+        rel="noopener noreferrer" hidden>
+        מקור המידע
+      </a>
 
-    <a id="credit" target="_blank"
-       rel="noopener noreferrer" hidden>
-      קרדיט לתמונה
-    </a>
+      <a id="credit" target="_blank"
+        rel="noopener noreferrer" hidden>
+        קרדיט לתמונה
+      </a>
+    </div>
   </div>
 
 </article>
 
 <div class="actions">
-  <button id="discover">
-    תגיד, אתה יודע ש...
-  </button>
+
+  <div class="navigation">
+
+    <button class="arrow" id="previous"
+      aria-label="העובדה הקודמת" disabled>
+      <svg viewBox="0 0 24 24">
+        <path d="M9 5l7 7-7 7"/>
+      </svg>
+    </button>
+
+    <button id="discover">
+      תגיד, אתה יודע ש...
+    </button>
+
+    <button class="arrow" id="next"
+      aria-label="העובדה הבאה">
+      <svg viewBox="0 0 24 24">
+        <path d="M15 5l-7 7 7 7"/>
+      </svg>
+    </button>
+
+  </div>
+
   <p id="status" role="status"></p>
+
 </div>
 
 <footer>
@@ -269,73 +370,177 @@ footer {
 </main>
 
 <script>
+
 const $ = id => document.getElementById(id);
 
-const themes = [
-  {
-    match: /ספורט|כדורגל/,
-    colors: ["#192720","#2a3930","#b2c7a0","#c5d1c4"]
+const themes = {
+  space: {
+    name: "חלל",
+    colors: [
+      "#100D2C",
+      "#38246F",
+      "#9D70F5",
+      "#ffffff",
+      "#eee5ff",
+      "#6540a6"
+    ]
   },
-  {
-    match: /טבע|בעלי חיים|סביבה/,
-    colors: ["#20302b","#30423a","#a8c5a7","#c3d0c5"]
+
+  spirit: {
+    name: "רוחניות",
+    colors: [
+      "#DCE5EF",
+      "#B9D0E4",
+      "#F9FAFF",
+      "#253b50",
+      "#40586c",
+      "#456d8c"
+    ]
   },
-  {
-    match: /חלל|אסטרונומיה/,
-    colors: ["#252333","#353346","#c0b5db","#d0c9dc"]
+
+  science: {
+    name: "מדע וטכנולוגיה",
+    colors: [
+      "#073A68",
+      "#087EB5",
+      "#49E1E8",
+      "#ffffff",
+      "#e6f7ff",
+      "#086b91"
+    ]
   },
-  {
-    match: /היסטוריה|תרבויות|מסורות/,
-    colors: ["#39262c","#4b333a","#dbb0b5","#e0c7ca"]
+
+  nature: {
+    name: "טבע ובעלי חיים",
+    colors: [
+      "#084B36",
+      "#15966B",
+      "#9CE6A1",
+      "#ffffff",
+      "#e8fff2",
+      "#087553"
+    ]
   },
-  {
-    match: /כלכלה|כסף/,
-    colors: ["#27332e","#37443c","#d4c69e","#d0d5c8"]
+
+  history: {
+    name: "היסטוריה וגאוגרפיה",
+    colors: [
+      "#481323",
+      "#9B2943",
+      "#E58D65",
+      "#ffffff",
+      "#ffede6",
+      "#922d45"
+    ]
   },
-  {
-    match: /גאוגרפיה|גיאוגרפיה|גאולוגיה|גיאולוגיה/,
-    colors: ["#392d25","#4a3b30","#dfb68d","#d9cbbd"]
+
+  sport: {
+    name: "ספורט",
+    colors: [
+      "#891E29",
+      "#D93B35",
+      "#FF9254",
+      "#ffffff",
+      "#fff0e9",
+      "#b32932"
+    ]
   },
-  {
-    match: /רוחניות|צ'אקרות/,
-    colors: ["#322b3c","#44394e","#c9b5d8","#d6cbdc"]
+
+  economy: {
+    name: "כלכלה וכסף",
+    colors: [
+      "#A06B16",
+      "#E9B52D",
+      "#FFE58A",
+      "#352505",
+      "#493609",
+      "#85600e"
+    ]
   },
-  {
-    match: /פסיכולוגיה|מוח|תודעה/,
-    colors: ["#26353d","#364852","#aecbd8","#c4d3da"]
-  },
-  {
-    match: /פילוסופיה/,
-    colors: ["#302e2b","#403d38","#cfc0a9","#d5cec2"]
-  },
-  {
-    match: /גוף האדם|רפואה/,
-    colors: ["#38292c","#49373a","#dcb3b7","#ddc9cc"]
-  },
-  {
-    match: /מדע|המצאות|תגליות|טכנולוגיה/,
-    colors: ["#20343c","#2c4650","#a3d1d8","#c1d7db"]
+
+  mind: {
+    name: "פסיכולוגיה ותודעה",
+    colors: [
+      "#23376D",
+      "#5377BC",
+      "#A9CBF5",
+      "#ffffff",
+      "#edf4ff",
+      "#405c99"
+    ]
   }
-];
+};
 
-function applyTheme(category) {
-  const theme = themes.find(
-    t => t.match.test(category)
-  );
+function getTheme(article) {
 
-  const colors = theme?.colors ||
-    ["#20252a","#30383e","#a6c7d4","#c0c8cc"];
+  const category = article.category || "";
 
-  const root = document.documentElement;
+  const topic = [
+    article.topic,
+    article.title
+  ].filter(Boolean).join(" ");
 
-  ["--bg","--surface","--accent","--muted"]
-    .forEach((key, i) => {
-      root.style.setProperty(key, colors[i]);
-    });
+  if (
+    /אסטרונומיה|^חלל$/.test(category) ||
+    (
+      /מדע|חלל|ידע כללי/.test(category) &&
+      /space|astronom|galax|planet|saturn|jupiter|nebula|black hole|moon|cosmolog|חלל|גלקס|כוכב|שבתאי|צדק|ירח|חור שחור|יקום|ערפילית/i
+        .test(topic)
+    )
+  ) return themes.space;
+
+  if (/רוחניות|צ.אקרות/.test(category)) {
+    return themes.spirit;
+  }
+
+  if (/ספורט|כדורגל/.test(category)) {
+    return themes.sport;
+  }
+
+  if (/טבע|בעלי חיים|סביבה/.test(category)) {
+    return themes.nature;
+  }
+
+  if (
+    /היסטוריה|גאוגרפיה|גיאוגרפיה|תרבויות|מסורות|גאולוגיה|גיאולוגיה/
+      .test(category)
+  ) return themes.history;
+
+  if (/כלכלה|כסף/.test(category)) {
+    return themes.economy;
+  }
+
+  if (
+    /פסיכולוגיה|מוח|תודעה|פילוסופיה/
+      .test(category)
+  ) return themes.mind;
+
+  return themes.science;
+}
+
+function applyTheme(article) {
+
+  const theme = getTheme(article);
+
+  const keys = [
+    "--deep",
+    "--mid",
+    "--glow",
+    "--ink",
+    "--soft",
+    "--accent"
+  ];
+
+  keys.forEach((key, i) => {
+    document.documentElement.style
+      .setProperty(key, theme.colors[i]);
+  });
 
   document.querySelector(
     'meta[name="theme-color"]'
-  ).content = colors[0];
+  ).content = theme.colors[0];
+
+  $("category").textContent = theme.name;
 }
 
 function loadHistory(key) {
@@ -347,6 +552,7 @@ function loadHistory(key) {
     return new Set(
       Array.isArray(value) ? value : []
     );
+
   } catch {
     return new Set();
   }
@@ -356,6 +562,7 @@ const seen = loadHistory("ajnaSeen");
 const seenIds = loadHistory("ajnaSeenIds");
 
 function saveHistory(article) {
+
   seen.add(article.title);
 
   if (article.id) {
@@ -372,29 +579,33 @@ function saveHistory(article) {
       "ajnaSeenIds",
       JSON.stringify([...seenIds])
     );
+
   } catch {}
 }
 
 function safeUrl(value) {
   try {
     const url = new URL(value);
+
     return url.protocol === "https:"
       ? url.href : "";
+
   } catch {
     return "";
   }
 }
 
 function getText(article) {
-  if (typeof article.fact === "string" &&
-      article.fact.trim()) {
-    return article.fact.trim();
-  }
 
-  if (typeof article.teaser === "string" &&
-      article.teaser.trim()) {
-    return article.teaser.trim();
-  }
+  if (
+    typeof article.fact === "string" &&
+    article.fact.trim()
+  ) return article.fact.trim();
+
+  if (
+    typeof article.teaser === "string" &&
+    article.teaser.trim()
+  ) return article.teaser.trim();
 
   if (Array.isArray(article.body)) {
     return article.body
@@ -407,6 +618,7 @@ function getText(article) {
 }
 
 async function getArticle() {
+
   const response = await fetch(
     "./content/articles.json",
     { cache: "no-store" }
@@ -421,6 +633,7 @@ async function getArticle() {
   const articles = [
     ...(Array.isArray(data.articles)
       ? data.articles : []),
+
     ...(Array.isArray(data.reserve)
       ? data.reserve : [])
   ];
@@ -443,7 +656,9 @@ async function getArticle() {
 }
 
 function setLink(element, value) {
+
   const url = safeUrl(value);
+
   element.hidden = !url;
 
   if (url) {
@@ -453,83 +668,146 @@ function setLink(element, value) {
   }
 }
 
+const session = [];
+
+let position = -1;
 let busy = false;
 
+function updateButtons() {
+  $("previous").disabled = busy || position <= 0;
+  $("next").disabled = busy;
+  $("discover").disabled = busy;
+}
+
+function render(article) {
+
+  applyTheme(article);
+
+  $("title").textContent = article.title;
+
+  $("description").textContent =
+    getText(article);
+
+  const photo = $("photo");
+
+  const image = safeUrl(article.image);
+
+  photo.hidden = !image;
+  photo.alt = article.title;
+
+  $("imageWrap").classList.toggle(
+    "no-image", !image
+  );
+
+  photo.onerror = () => {
+    photo.hidden = true;
+
+    $("imageWrap").classList.add(
+      "no-image"
+    );
+  };
+
+  if (image) {
+    photo.src = image;
+  } else {
+    photo.removeAttribute("src");
+  }
+
+  const source = article.sources?.[0];
+
+  setLink(
+    $("source"),
+    typeof source === "string"
+      ? source : source?.url
+  );
+
+  setLink(
+    $("credit"),
+    article.imageCredit?.url
+  );
+
+  $("app").classList.add("started");
+
+  const card = $("fact");
+
+  card.hidden = false;
+
+  card.classList.remove("enter");
+
+  void card.offsetWidth;
+
+  card.classList.add("enter");
+
+  $("status").textContent = "";
+
+  updateButtons();
+
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+}
+
 async function discover() {
+
   if (busy) return;
 
   busy = true;
-  $("discover").disabled = true;
-  $("status").textContent = "רגע, מחפש משהו מעניין...";
+
+  updateButtons();
+
+  $("status").textContent =
+    "רגע, מחפש משהו מעניין...";
 
   try {
+
     const article = await getArticle();
 
-    const category = article.category || "ידע כללי";
+    session.push(article);
 
-    applyTheme(category);
-
-    $("category").textContent = category;
-    $("title").textContent = article.title;
-    $("description").textContent = getText(article);
-
-    const image = safeUrl(article.image);
-    const photo = $("photo");
-
-    photo.hidden = !image;
-    photo.alt = article.title;
-
-    photo.onerror = () => {
-      photo.hidden = true;
-    };
-
-    if (image) {
-      photo.src = image;
-    } else {
-      photo.removeAttribute("src");
-    }
-
-    const source = article.sources?.[0];
-
-    setLink(
-      $("source"),
-      typeof source === "string"
-        ? source : source?.url
-    );
-
-    setLink(
-      $("credit"),
-      article.imageCredit?.url
-    );
-
-    $("app").classList.add("started");
-
-    const card = $("fact");
-
-    card.hidden = false;
-    card.classList.remove("enter");
-
-    void card.offsetWidth;
-
-    card.classList.add("enter");
+    position = session.length - 1;
 
     saveHistory(article);
 
-    $("status").textContent = "";
-
-    window.scrollTo({
-      top: 0,
-      behavior: "smooth"
-    });
+    render(article);
 
   } catch (error) {
+
     $("status").textContent =
       error.message === "EMPTY"
-      ? "קראת את כל התוכן הזמין. גילויים חדשים יתווספו בקרוב."
-      : "לא הצלחנו לטעון תוכן. אפשר לנסות שוב.";
+        ? "קראת את כל התוכן הזמין. גילויים חדשים יתווספו בקרוב."
+        : "לא הצלחנו לטעון תוכן. אפשר לנסות שוב.";
+
   } finally {
+
     busy = false;
-    $("discover").disabled = false;
+
+    updateButtons();
+  }
+}
+
+function previous() {
+
+  if (busy || position <= 0) return;
+
+  position--;
+
+  render(session[position]);
+}
+
+function next() {
+
+  if (busy) return;
+
+  if (position < session.length - 1) {
+
+    position++;
+
+    render(session[position]);
+
+  } else {
+
+    discover();
   }
 }
 
@@ -537,25 +815,52 @@ $("discover").addEventListener(
   "click", discover
 );
 
+$("previous").addEventListener(
+  "click", previous
+);
+
+$("next").addEventListener(
+  "click", next
+);
+
 let startX = 0;
 let startY = 0;
 
-$("fact").addEventListener("touchstart", e => {
-  startX = e.changedTouches[0].clientX;
-  startY = e.changedTouches[0].clientY;
-}, { passive: true });
+$("fact").addEventListener(
+  "touchstart", e => {
 
-$("fact").addEventListener("touchend", e => {
-  const dx = e.changedTouches[0].clientX - startX;
-  const dy = e.changedTouches[0].clientY - startY;
+    startX = e.changedTouches[0].clientX;
 
-  if (
-    Math.abs(dx) > 75 &&
-    Math.abs(dx) > Math.abs(dy) * 1.5
-  ) {
-    discover();
-  }
-}, { passive: true });
+    startY = e.changedTouches[0].clientY;
+
+  }, { passive: true }
+);
+
+$("fact").addEventListener(
+  "touchend", e => {
+
+    const dx =
+      e.changedTouches[0].clientX - startX;
+
+    const dy =
+      e.changedTouches[0].clientY - startY;
+
+    if (
+      Math.abs(dx) > 75 &&
+      Math.abs(dx) > Math.abs(dy) * 1.5
+    ) {
+
+      if (dx < 0) {
+        next();
+      } else {
+        previous();
+      }
+    }
+
+  }, { passive: true }
+);
+
+updateButtons();
 
 </script>
 </body>
