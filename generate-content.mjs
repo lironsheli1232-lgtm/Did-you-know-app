@@ -5,7 +5,7 @@ import crypto from "node:crypto";
 const FILE = "content/articles.json";
 const KEY = process.env.GEMINI_API_KEY;
 const MODEL = process.env.GEMINI_MODEL
-  || "gemini-2.5-flash";
+ || "gemini-3.5-flash-lite";
 
 const COUNT = 20;
 
