@@ -1,6 +1,6 @@
 {
   "version": 7,
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08T07:26:59.261Z",
   "articles": [
     {
       "id": "59f29c4f132cab3e2833",
@@ -391,6 +391,40 @@
         "url": "https://commons.wikimedia.org/wiki/File:Jamie_Nieto_3.jpg",
         "license": "CC BY-SA 3.0",
         "author": "Jamie Nieto"
+      }
+    },
+    {
+      "id": "ae67e78645a69c6006b3",
+      "date": "2026-12-08",
+      "topic": "Potoo",
+      "category": "ידע כללי",
+      "title": "עוף הרפאים שמתמשל בעצים",
+      "fact": "ציפורי הפוטו המרתקות ממרכז ודרום אמריקה ידועות בכך שהן פעילות בלילה וציידות חרקים. במהלך שעות היום, ציפורים אלו עומדות זקופות על גזעי עצים ומשתלבות בהם לחלוטין הודות להסוואה מושלמת שגורמת להן להיראות כמו חלק מהגזע עצמו. הן אפילו מטילות ביצה בודדת ישירות על ראש הגזע. בשל קולותיהן המצמררים ומראם המסתורי, הן זכו לשמות כמו 'ציפור רפאים' בשפות שונות באמריקה הלטינית.",
+      "teaser": "ציפורי הפוטו המרתקות ממרכז ודרום אמריקה ידועות בכך שהן פעילות בלילה וציידות חרקים. במהלך שעות היום, ציפורים אלו עומדות זקופות על גזעי עצים ומשתלבות בהם לחלוטין הודות להסוואה מושלמת שגורמת להן להיראות כמו חלק מהגזע עצמו. הן אפילו מטילות ביצה בודדת ישירות על ראש הגזע. בשל קולותיהן המצמררים ומראם המסתורי, הן זכו לשמות כמו 'ציפור רפאים' בשפות שונות באמריקה הלטינית.",
+      "body": [],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Northern_potoo_%28Nyctibius_jamaicensis_mexicanus%29_Orange_Walk.jpg/960px-Northern_potoo_%28Nyctibius_jamaicensis_mexicanus%29_Orange_Walk.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Potoo"
+      ],
+      "imageCredit": {
+        "url": "https://commons.wikimedia.org/wiki/File:Northern_potoo_(Nyctibius_jamaicensis_mexicanus)_Orange_Walk.jpg"
+      }
+    },
+    {
+      "id": "cc4b6fe5e64535748baf",
+      "date": "2026-12-08",
+      "topic": "Bioluminescence",
+      "category": "ידע כללי",
+      "title": "הקסם המדעי של יצירת אור בטבע",
+      "fact": "ביולומינסנציה היא תופעה שבה אור מופק על ידי אורגניזם כתוצאה מתגובה כימית, והיא מתרחשת במגוון רחב של יצורים כמו דגים ימיים, פטריות וחרקים יבשתיים כמו גחליליות. תהליך זה מתרחש כאשר אנזים הנקרא לוציפראז מזרז את חמצון המצע שנקרא לוציפרין, מה שיוצר פליטת אור נראה. תופעה זו התפתחה באופן עצמאי לפחות 94 פעמים בהיסטוריה האבולוציונית כדי לסייע לבעלי החיפוש אחר מזון, הסוואה או משיכת בני זוג.",
+      "teaser": "ביולומינסנציה היא תופעה שבה אור מופק על ידי אורגניזם כתוצאה מתגובה כימית, והיא מתרחשת במגוון רחב של יצורים כמו דגים ימיים, פטריות וחרקים יבשתיים כמו גחליליות. תהליך זה מתרחש כאשר אנזים הנקרא לוציפראז מזרז את חמצון המצע שנקרא לוציפרין, מה שיוצר פליטת אור נראה. תופעה זו התפתחה באופן עצמאי לפחות 94 פעמים בהיסטוריה האבולוציונית כדי לסייע לבעלי החיפוש אחר מזון, הסוואה או משיכת בני זוג.",
+      "body": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Photinus_pyralis_Firefly_glowing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bioluminescence"
+      ],
+      "imageCredit": {
+        "url": "https://commons.wikimedia.org/wiki/File:Photinus_pyralis_Firefly_glowing.jpg"
       }
     }
   ],
