@@ -33,8 +33,7 @@ body {
   min-height: 100dvh;
   background: var(--deep);
   color: var(--ink);
-  font-family: -apple-system, BlinkMacSystemFont,
-    "Arial", sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, Arial, sans-serif;
   -webkit-tap-highlight-color: transparent;
 }
 
@@ -43,19 +42,9 @@ body {
   inset: 0;
   z-index: -1;
   background:
-    radial-gradient(
-      ellipse at 85% 5%,
-      var(--glow), transparent 48%
-    ),
-    radial-gradient(
-      ellipse at 0% 65%,
-      var(--mid), transparent 65%
-    ),
-    linear-gradient(
-      150deg,
-      var(--mid),
-      var(--deep) 80%
-    );
+    radial-gradient(ellipse at 85% 5%, var(--glow), transparent 48%),
+    radial-gradient(ellipse at 0% 65%, var(--mid), transparent 65%),
+    linear-gradient(150deg, var(--mid), var(--deep) 80%);
 }
 
 main {
@@ -63,16 +52,14 @@ main {
   max-width: 560px;
   min-height: 100dvh;
   margin: auto;
-  padding:
-    calc(25px + env(safe-area-inset-top))
-    19px
-    calc(24px + env(safe-area-inset-bottom));
+  padding: calc(25px + env(safe-area-inset-top)) 19px calc(24px + env(safe-area-inset-bottom));
   display: flex;
   flex-direction: column;
   align-items: center;
 }
 
 header {
+  position: relative;
   width: 100%;
   text-align: center;
   padding: 5px 0 22px;
@@ -94,15 +81,130 @@ header {
   margin: 12px 0 0;
 }
 
+#menu {
+  position: absolute;
+  top: 10px;
+  right: 0;
+  padding: 8px;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+#menu svg {
+  width: 25px;
+  height: 25px;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  fill: none;
+}
+
+#shade {
+  position: fixed;
+  inset: 0;
+  background: #00000080;
+  z-index: 99;
+}
+
+#panel {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(340px, 88vw);
+  background: #073A68;
+  color: white;
+  padding: calc(28px + env(safe-area-inset-top)) 22px calc(25px + env(safe-area-inset-bottom));
+  overflow-y: auto;
+  z-index: 100;
+  box-shadow: -10px 0 40px #00000040;
+}
+
+#panel h3 {
+  font-size: 23px;
+  margin: 12px 0;
+}
+
+#panel p {
+  font-size: 14px;
+  color: #cce9ff;
+  line-height: 1.6;
+}
+
+#panel label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 13px 0;
+  font-size: 16px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+#panel input {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  border: 1px solid #ffffff80;
+  border-radius: 5px;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+#panel input:checked {
+  background: #49E1E8;
+  border-color: #49E1E8;
+}
+
+#panel input:checked::after {
+  content: "";
+  width: 12px;
+  height: 6px;
+  border-left: 3px solid #073A68;
+  border-bottom: 3px solid #073A68;
+  transform: rotate(-45deg);
+}
+
+#panel hr {
+  border: 0;
+  border-top: 1px solid #ffffff30;
+}
+
+#closeMenu {
+  float: left;
+  background: transparent;
+  color: white;
+  border: 0;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+#saveInterests {
+  width: 100%;
+  padding: 15px;
+  margin-top: 12px;
+  border: 0;
+  border-radius: 30px;
+  background: #49E1E8;
+  color: #073A68;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
 #fact {
   width: 100%;
   background: #ffffff;
   color: #17212c;
   border-radius: 25px;
   overflow: hidden;
-  box-shadow:
-    0 20px 55px #00000025,
-    0 2px 8px #00000012;
+  box-shadow: 0 20px 55px #00000025, 0 2px 8px #00000012;
   touch-action: pan-y;
 }
 
@@ -137,13 +239,12 @@ header {
   position: absolute;
   bottom: 15px;
   right: 15px;
-  color: #ffffff;
+  color: white;
   background: var(--accent);
   padding: 8px 15px;
   border-radius: 30px;
   font-size: 12px;
   font-weight: 600;
-  box-shadow: 0 4px 15px #00000018;
 }
 
 .image-wrap.no-image {
@@ -186,7 +287,7 @@ h2 {
 .sources {
   display: flex;
   flex-wrap: wrap;
-  gap: 18px;
+  gap: 14px;
   padding-top: 15px;
   border-top: 1px solid #edf0f3;
 }
@@ -222,7 +323,7 @@ main:not(.started) .actions {
   padding: 18px 15px;
   border: none;
   border-radius: 50px;
-  background: #ffffff;
+  background: white;
   color: var(--accent);
   font-family: inherit;
   font-size: 18px;
@@ -253,9 +354,7 @@ main:not(.started) .actions {
 }
 
 button {
-  transition:
-    transform .18s ease,
-    opacity .18s ease;
+  transition: transform .18s ease, opacity .18s ease;
 }
 
 button:active {
@@ -286,6 +385,18 @@ footer {
   text-align: center;
 }
 
+#installAjna {
+  display: block;
+  margin: 12px auto 24px;
+  padding: 12px 24px;
+  border: 1px solid currentColor;
+  border-radius: 30px;
+  background: #ffffff18;
+  color: var(--ink);
+  font-size: 14px;
+  cursor: pointer;
+}
+
 @media (prefers-reduced-motion: reduce) {
   * {
     animation: none !important;
@@ -302,10 +413,19 @@ footer {
 <main id="app">
 
 <header>
+
+  <button id="menu" aria-label="תחומי עניין" aria-expanded="false">
+    <svg viewBox="0 0 24 24">
+      <path d="M3 6h18M3 12h18M3 18h18"/>
+    </svg>
+  </button>
+
   <div class="logo" dir="ltr">AJNA</div>
+
   <p class="subtitle">
     העולם מעניין יותר ממה שנדמה לך.
   </p>
+
 </header>
 
 <article id="fact" hidden aria-live="polite">
@@ -316,21 +436,32 @@ footer {
   </div>
 
   <div class="content">
+
     <p class="eyebrow">תגיד, אתה יודע ש...</p>
+
     <h2 id="title"></h2>
+
     <p id="description"></p>
 
     <div class="sources">
+
       <a id="source" target="_blank"
-        rel="noopener noreferrer" hidden>
-        מקור המידע
+         rel="noopener noreferrer" hidden>
+        לקריאה נוספת במקור
+      </a>
+
+      <a id="originalSource" target="_blank"
+         rel="noopener noreferrer" hidden>
+        המקור באנגלית
       </a>
 
       <a id="credit" target="_blank"
-        rel="noopener noreferrer" hidden>
+         rel="noopener noreferrer" hidden>
         קרדיט לתמונה
       </a>
+
     </div>
+
   </div>
 
 </article>
@@ -340,7 +471,7 @@ footer {
   <div class="navigation">
 
     <button class="arrow" id="previous"
-      aria-label="העובדה הקודמת" disabled>
+            aria-label="העובדה הקודמת" disabled>
       <svg viewBox="0 0 24 24">
         <path d="M9 5l7 7-7 7"/>
       </svg>
@@ -351,7 +482,7 @@ footer {
     </button>
 
     <button class="arrow" id="next"
-      aria-label="העובדה הבאה">
+            aria-label="העובדה הבאה">
       <svg viewBox="0 0 24 24">
         <path d="M15 5l-7 7 7 7"/>
       </svg>
@@ -369,109 +500,88 @@ footer {
 
 </main>
 
+<div id="shade" hidden></div>
+
+<aside id="panel" aria-label="תחומי העניין שלי" hidden>
+
+  <button id="closeMenu" aria-label="סגירה">×</button>
+
+  <h3>תחומי העניין שלי</h3>
+
+  <p>בחר את הנושאים שתרצה לגלות.</p>
+
+  <label>
+    כל הנושאים
+    <input type="checkbox" id="allInterests">
+  </label>
+
+  <hr>
+
+  <div id="interestOptions"></div>
+
+  <p id="interestCount"></p>
+
+  <button id="saveInterests">
+    שמירת העדפות
+  </button>
+
+</aside>
+
+<button id="installAjna" hidden>
+  ↓ התקנת AJNA
+</button>
+
 <script>
 
 const $ = id => document.getElementById(id);
 
 const themes = {
+
   space: {
     name: "חלל",
-    colors: [
-      "#100D2C",
-      "#38246F",
-      "#9D70F5",
-      "#ffffff",
-      "#eee5ff",
-      "#6540a6"
-    ]
-  },
-
-  spirit: {
-    name: "רוחניות",
-    colors: [
-      "#DCE5EF",
-      "#B9D0E4",
-      "#F9FAFF",
-      "#253b50",
-      "#40586c",
-      "#456d8c"
-    ]
+    colors: ["#100D2C","#38246F","#9D70F5","#ffffff","#eee5ff","#6540a6"]
   },
 
   science: {
     name: "מדע וטכנולוגיה",
-    colors: [
-      "#073A68",
-      "#087EB5",
-      "#49E1E8",
-      "#ffffff",
-      "#e6f7ff",
-      "#086b91"
-    ]
+    colors: ["#073A68","#087EB5","#49E1E8","#ffffff","#e6f7ff","#086b91"]
   },
 
   nature: {
     name: "טבע ובעלי חיים",
-    colors: [
-      "#084B36",
-      "#15966B",
-      "#9CE6A1",
-      "#ffffff",
-      "#e8fff2",
-      "#087553"
-    ]
+    colors: ["#084B36","#15966B","#9CE6A1","#ffffff","#e8fff2","#087553"]
+  },
+
+  spirit: {
+    name: "רוחניות",
+    colors: ["#DCE5EF","#B9D0E4","#F9FAFF","#253b50","#40586c","#456d8c"]
   },
 
   history: {
     name: "היסטוריה וגאוגרפיה",
-    colors: [
-      "#481323",
-      "#9B2943",
-      "#E58D65",
-      "#ffffff",
-      "#ffede6",
-      "#922d45"
-    ]
+    colors: ["#481323","#9B2943","#E58D65","#ffffff","#ffede6","#922d45"]
   },
 
   sport: {
     name: "ספורט",
-    colors: [
-      "#891E29",
-      "#D93B35",
-      "#FF9254",
-      "#ffffff",
-      "#fff0e9",
-      "#b32932"
-    ]
+    colors: ["#891E29","#D93B35","#FF9254","#ffffff","#fff0e9","#b32932"]
   },
 
   economy: {
     name: "כלכלה וכסף",
-    colors: [
-      "#A06B16",
-      "#E9B52D",
-      "#FFE58A",
-      "#352505",
-      "#493609",
-      "#85600e"
-    ]
+    colors: ["#A06B16","#E9B52D","#FFE58A","#352505","#493609","#85600e"]
   },
 
   mind: {
     name: "פסיכולוגיה ותודעה",
-    colors: [
-      "#23376D",
-      "#5377BC",
-      "#A9CBF5",
-      "#ffffff",
-      "#edf4ff",
-      "#405c99"
-    ]
+    colors: ["#23376D","#5377BC","#A9CBF5","#ffffff","#edf4ff","#405c99"]
   }
+
 };
 
-function getTheme(article) {
+const interestKeys = Object.keys(themes);
+
+function getCategory(article) {
 
   const category = article.category || "";
 
@@ -480,47 +590,56 @@ function getTheme(article) {
     article.title
   ].filter(Boolean).join(" ");
 
+  if (/^(Potoo|Bioluminescence)$/i.test(article.topic || "")) {
+    return "nature";
+  }
+
+  if (/^(Pioneer plaque|Fast radio burst)$/i.test(article.topic || "")) {
+    return "space";
+  }
+
+  if (/^Voynich manuscript$/i.test(article.topic || "")) {
+    return "history";
+  }
+
   if (
     /אסטרונומיה|^חלל$/.test(category) ||
     (
       /מדע|חלל|ידע כללי/.test(category) &&
-      /space|astronom|galax|planet|saturn|jupiter|nebula|black hole|moon|cosmolog|חלל|גלקס|כוכב|שבתאי|צדק|ירח|חור שחור|יקום|ערפילית/i
-        .test(topic)
+      /space|astronom|galax|planet|saturn|jupiter|nebula|black hole|moon|cosmolog|חלל|גלקס|כוכב|שבתאי|צדק|ירח|חור שחור|יקום|ערפילית/i.test(topic)
     )
-  ) return themes.space;
+  ) return "space";
 
   if (/רוחניות|צ.אקרות/.test(category)) {
-    return themes.spirit;
+    return "spirit";
   }
 
   if (/ספורט|כדורגל/.test(category)) {
-    return themes.sport;
+    return "sport";
   }
 
   if (/טבע|בעלי חיים|סביבה/.test(category)) {
-    return themes.nature;
+    return "nature";
   }
 
-  if (
-    /היסטוריה|גאוגרפיה|גיאוגרפיה|תרבויות|מסורות|גאולוגיה|גיאולוגיה/
-      .test(category)
-  ) return themes.history;
+  if (/היסטוריה|גאוגרפיה|גיאוגרפיה|תרבויות|מסורות|גאולוגיה|גיאולוגיה/.test(category)) {
+    return "history";
+  }
 
   if (/כלכלה|כסף/.test(category)) {
-    return themes.economy;
+    return "economy";
   }
 
-  if (
-    /פסיכולוגיה|מוח|תודעה|פילוסופיה/
-      .test(category)
-  ) return themes.mind;
+  if (/פסיכולוגיה|מוח|תודעה|פילוסופיה/.test(category)) {
+    return "mind";
+  }
 
-  return themes.science;
+  return "science";
 }
 
 function applyTheme(article) {
 
-  const theme = getTheme(article);
+  const theme = themes[getCategory(article)];
 
   const keys = [
     "--deep",
@@ -532,8 +651,9 @@ function applyTheme(article) {
   ];
 
   keys.forEach((key, i) => {
-    document.documentElement.style
-      .setProperty(key, theme.colors[i]);
+    document.documentElement.style.setProperty(
+      key, theme.colors[i]
+    );
   });
 
   document.querySelector(
@@ -552,7 +672,6 @@ function loadHistory(key) {
     return new Set(
       Array.isArray(value) ? value : []
     );
-
   } catch {
     return new Set();
   }
@@ -579,12 +698,175 @@ function saveHistory(article) {
       "ajnaSeenIds",
       JSON.stringify([...seenIds])
     );
-
   } catch {}
 }
 
-function safeUrl(value) {
+let interests = new Set(interestKeys);
+
+try {
+
+  const saved = JSON.parse(
+    localStorage.getItem("ajnaInterests")
+  );
+
+  if (Array.isArray(saved)) {
+
+    const valid = saved.filter(
+      key => interestKeys.includes(key)
+    );
+
+    if (valid.length) {
+      interests = new Set(valid);
+    }
+  }
+
+} catch {}
+
+let draftInterests = new Set(interests);
+
+const session = [];
+
+let position = -1;
+let busy = false;
+let renderVersion = 0;
+
+function refreshInterests() {
+
+  $("allInterests").checked =
+    draftInterests.size === interestKeys.length;
+
+  $("allInterests").indeterminate =
+    draftInterests.size > 0 &&
+    draftInterests.size < interestKeys.length;
+
+  $("interestOptions")
+    .querySelectorAll("input")
+    .forEach(input => {
+      input.checked =
+        draftInterests.has(input.value);
+    });
+
+  $("interestCount").textContent =
+    draftInterests.size +
+    " מתוך " +
+    interestKeys.length +
+    " נושאים פעילים";
+
+  $("saveInterests").disabled =
+    draftInterests.size === 0;
+}
+
+interestKeys.forEach(key => {
+
+  const label = document.createElement("label");
+
+  label.textContent = themes[key].name;
+
+  const input = document.createElement("input");
+
+  input.type = "checkbox";
+  input.value = key;
+
+  input.addEventListener("change", () => {
+
+    if (input.checked) {
+      draftInterests.add(key);
+    } else {
+      draftInterests.delete(key);
+    }
+
+    refreshInterests();
+  });
+
+  label.appendChild(input);
+
+  $("interestOptions").appendChild(label);
+});
+
+function openMenu() {
+
+  if (busy) return;
+
+  draftInterests = new Set(interests);
+
+  refreshInterests();
+
+  $("shade").hidden = false;
+  $("panel").hidden = false;
+
+  $("menu").setAttribute(
+    "aria-expanded", "true"
+  );
+}
+
+function closeMenu() {
+
+  $("shade").hidden = true;
+  $("panel").hidden = true;
+
+  $("menu").setAttribute(
+    "aria-expanded", "false"
+  );
+}
+
+$("menu").addEventListener("click", openMenu);
+
+$("closeMenu").addEventListener("click", closeMenu);
+
+$("shade").addEventListener("click", closeMenu);
+
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape") closeMenu();
+});
+
+$("allInterests").addEventListener("change", event => {
+
+  draftInterests = new Set(
+    event.target.checked ? interestKeys : []
+  );
+
+  refreshInterests();
+});
+
+$("saveInterests").addEventListener("click", () => {
+
+  if (!draftInterests.size || busy) return;
+
+  const changed = interestKeys.some(
+    key => interests.has(key) !== draftInterests.has(key)
+  );
+
+  interests = new Set(draftInterests);
+
   try {
+    localStorage.setItem(
+      "ajnaInterests",
+      JSON.stringify([...interests])
+    );
+  } catch {}
+
+  closeMenu();
+
+  if (!changed) return;
+
+  session.length = 0;
+  position = -1;
+
+  $("fact").hidden = true;
+
+  $("app").classList.remove("started");
+
+  $("status").textContent = "";
+
+  updateButtons();
+
+  discover();
+});
+
+function safeUrl(value) {
+
+  try {
+
     const url = new URL(value);
 
     return url.protocol === "https:"
@@ -608,9 +890,11 @@ function getText(article) {
   ) return article.teaser.trim();
 
   if (Array.isArray(article.body)) {
+
     return article.body
       .filter(x => typeof x === "string")
-      .join("\n\n").trim();
+      .join("\n\n")
+      .trim();
   }
 
   return typeof article.body === "string"
@@ -631,19 +915,24 @@ async function getArticle() {
   const data = await response.json();
 
   const articles = [
+
     ...(Array.isArray(data.articles)
       ? data.articles : []),
 
     ...(Array.isArray(data.reserve)
       ? data.reserve : [])
+
   ];
 
-  const available = articles.filter(a =>
-    a &&
-    typeof a.title === "string" &&
-    getText(a) &&
-    !seen.has(a.title) &&
-    !seenIds.has(String(a.id || ""))
+  const available = articles.filter(article =>
+
+    article &&
+    typeof article.title === "string" &&
+    getText(article) &&
+    interests.has(getCategory(article)) &&
+    !seen.has(article.title) &&
+    !seenIds.has(String(article.id || ""))
+
   );
 
   if (!available.length) {
@@ -668,18 +957,147 @@ function setLink(element, value) {
   }
 }
 
-const session = [];
+const hebrewSourceCache = new Map();
 
-let position = -1;
-let busy = false;
+async function getHebrewSource(original) {
+
+  const url = new URL(original);
+
+  if (url.hostname === "he.wikipedia.org") {
+    return original;
+  }
+
+  if (
+    url.hostname !== "en.wikipedia.org" ||
+    !url.pathname.startsWith("/wiki/")
+  ) return "";
+
+  if (hebrewSourceCache.has(original)) {
+    return hebrewSourceCache.get(original);
+  }
+
+  const title = decodeURIComponent(
+    url.pathname.slice(6)
+  );
+
+  const api = new URL(
+    "https://en.wikipedia.org/w/api.php"
+  );
+
+  api.search = new URLSearchParams({
+
+    action: "query",
+    prop: "langlinks",
+    lllang: "he",
+    llprop: "url",
+    titles: title,
+    redirects: "1",
+    format: "json",
+    origin: "*"
+
+  });
+
+  const response = await fetch(api);
+
+  if (!response.ok) return "";
+
+  const data = await response.json();
+
+  const page = Object.values(
+    data.query?.pages || {}
+  )[0];
+
+  const result = safeUrl(
+    page?.langlinks?.[0]?.url
+  );
+
+  if (
+    result &&
+    new URL(result).hostname === "he.wikipedia.org"
+  ) {
+
+    hebrewSourceCache.set(original, result);
+
+    return result;
+  }
+
+  hebrewSourceCache.set(original, "");
+
+  return "";
+}
+
+async function renderSource(article, version) {
+
+  const source = (Array.isArray(article.sources)
+    ? article.sources : [])
+    .find(item => safeUrl(
+      typeof item === "string"
+        ? item : item?.url
+    ));
+
+  const original = safeUrl(
+    typeof source === "string"
+      ? source : source?.url
+  );
+
+  setLink($("originalSource"), "");
+
+  setLink($("source"), original);
+
+  $("source").textContent =
+    "לקריאה נוספת במקור";
+
+  if (!original) return;
+
+  const hostname = new URL(original).hostname;
+
+  if (hostname === "he.wikipedia.org") {
+
+    $("source").textContent =
+      "לקריאה נוספת בעברית";
+
+    return;
+  }
+
+  if (hostname !== "en.wikipedia.org") return;
+
+  $("source").textContent =
+    "לקריאה נוספת באנגלית";
+
+  try {
+
+    const hebrew = await getHebrewSource(original);
+
+    if (version !== renderVersion) return;
+
+    if (hebrew) {
+
+      setLink($("source"), hebrew);
+
+      $("source").textContent =
+        "לקריאה נוספת בעברית";
+
+      setLink($("originalSource"), original);
+    }
+
+  } catch {}
+}
 
 function updateButtons() {
-  $("previous").disabled = busy || position <= 0;
+
+  $("menu").disabled = busy;
+
+  $("previous").disabled =
+    busy || position <= 0;
+
   $("next").disabled = busy;
+
   $("discover").disabled = busy;
 }
 
 function render(article) {
+
+  const version = ++renderVersion;
 
   applyTheme(article);
 
@@ -693,6 +1111,7 @@ function render(article) {
   const image = safeUrl(article.image);
 
   photo.hidden = !image;
+
   photo.alt = article.title;
 
   $("imageWrap").classList.toggle(
@@ -700,6 +1119,7 @@ function render(article) {
   );
 
   photo.onerror = () => {
+
     photo.hidden = true;
 
     $("imageWrap").classList.add(
@@ -713,13 +1133,7 @@ function render(article) {
     photo.removeAttribute("src");
   }
 
-  const source = article.sources?.[0];
-
-  setLink(
-    $("source"),
-    typeof source === "string"
-      ? source : source?.url
-  );
+  renderSource(article, version);
 
   setLink(
     $("credit"),
@@ -774,9 +1188,12 @@ async function discover() {
   } catch (error) {
 
     $("status").textContent =
+
       error.message === "EMPTY"
-        ? "קראת את כל התוכן הזמין. גילויים חדשים יתווספו בקרוב."
-        : "לא הצלחנו לטעון תוכן. אפשר לנסות שוב.";
+
+      ? "אין כרגע עובדות חדשות בנושאים שבחרת. אפשר לשנות תחומי עניין או לחזור בהמשך."
+
+      : "לא הצלחנו לטעון תוכן. אפשר לנסות שוב.";
 
   } finally {
 
@@ -811,132 +1228,104 @@ function next() {
   }
 }
 
-$("discover").addEventListener(
-  "click", discover
-);
+$("discover").addEventListener("click", discover);
 
-$("previous").addEventListener(
-  "click", previous
-);
+$("previous").addEventListener("click", previous);
 
-$("next").addEventListener(
-  "click", next
-);
+$("next").addEventListener("click", next);
 
 let startX = 0;
 let startY = 0;
 
-$("fact").addEventListener(
-  "touchstart", e => {
+$("fact").addEventListener("touchstart", event => {
 
-    startX = e.changedTouches[0].clientX;
+  startX = event.changedTouches[0].clientX;
 
-    startY = e.changedTouches[0].clientY;
+  startY = event.changedTouches[0].clientY;
 
-  }, { passive: true }
-);
+}, { passive: true });
 
-$("fact").addEventListener(
-  "touchend", e => {
+$("fact").addEventListener("touchend", event => {
 
-    const dx =
-      e.changedTouches[0].clientX - startX;
+  const dx =
+    event.changedTouches[0].clientX - startX;
 
-    const dy =
-      e.changedTouches[0].clientY - startY;
+  const dy =
+    event.changedTouches[0].clientY - startY;
 
-    if (
-      Math.abs(dx) > 75 &&
-      Math.abs(dx) > Math.abs(dy) * 1.5
-    ) {
+  if (
+    Math.abs(dx) > 75 &&
+    Math.abs(dx) > Math.abs(dy) * 1.5
+  ) {
 
-      if (dx < 0) {
-        next();
-      } else {
-        previous();
-      }
+    if (dx < 0) {
+      next();
+    } else {
+      previous();
     }
+  }
 
-  }, { passive: true }
-);
+}, { passive: true });
 
 updateButtons();
 
-</script>
- 
-<style>
-#installAjna {
-  display: block;
-  margin: 12px auto 24px;
-  padding: 12px 24px;
-  border: 1px solid #ffffff66;
-  border-radius: 30px;
-  background: #ffffff18;
-  color: white;
-  font-size: 14px;
-  cursor: pointer;
-}
-#installAjna[hidden] {
-  display: none;
-}
-</style>
+let installPrompt = null;
 
-<button id="installAjna" hidden>
-  ↓ התקנת AJNA
-</button>
+const standalone =
+  window.navigator.standalone ||
+  window.matchMedia(
+    "(display-mode: standalone)"
+  ).matches;
 
-<script>
-(() => {
-  const button =
-    document.getElementById("installAjna");
+$("installAjna").hidden = !!standalone;
 
-  let installPrompt = null;
+window.addEventListener(
+  "beforeinstallprompt", event => {
 
-  const standalone =
-    window.navigator.standalone ||
-    window.matchMedia(
-      "(display-mode: standalone)"
-    ).matches;
+    event.preventDefault();
 
-  if (!standalone) {
-    button.hidden = false;
+    installPrompt = event;
+  }
+);
+
+$("installAjna").addEventListener("click", async () => {
+
+  if (installPrompt) {
+
+    await installPrompt.prompt();
+
+    installPrompt = null;
+
+    return;
   }
 
-  window.addEventListener(
-    "beforeinstallprompt", event => {
-      event.preventDefault();
-      installPrompt = event;
-    }
-  );
+  const ios =
+    /iPhone|iPad|iPod/i.test(navigator.userAgent) ||
+    (
+      navigator.platform === "MacIntel" &&
+      navigator.maxTouchPoints > 1
+    );
 
-  button.addEventListener("click", async () => {
-    if (installPrompt) {
-      await installPrompt.prompt();
-      installPrompt = null;
-      return;
-    }
+  if (ios) {
 
-    const ios =
-      /iPhone|iPad|iPod/i.test(navigator.userAgent);
+    alert(
+      "פתחו את AJNA בספארי, לחצו על שיתוף ובחרו הוסף למסך הבית."
+    );
 
-    if (ios) {
-      alert(
-        "פתחו את AJNA בספארי, לחצו על שיתוף ובחרו הוסף למסך הבית."
-      );
-    } else {
-      alert(
-        "פתחו את AJNA בכרום, לחצו על שלוש הנקודות ובחרו התקנת אפליקציה או הוסף למסך הבית."
-      );
-    }
-  });
+  } else {
 
-  window.addEventListener(
-    "appinstalled", () => {
-      button.hidden = true;
-    }
-  );
-})();
+    alert(
+      "פתחו את AJNA בכרום, לחצו על שלוש הנקודות ובחרו התקנת אפליקציה או הוסף למסך הבית."
+    );
+  }
+});
+
+window.addEventListener("appinstalled", () => {
+
+  $("installAjna").hidden = true;
+});
+
 </script>
- 
+
 </body>
 </html>
