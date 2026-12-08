@@ -3,163 +3,377 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="theme-color" content="#0c1826">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#20252a">
+<link rel="apple-touch-icon" href="./icon.png">
 <title>AJNA</title>
+
 <style>
-* { box-sizing: border-box; }
+:root {
+  --bg: #20252a;
+  --surface: #30383e;
+  --accent: #a6c7d4;
+  --text: #f6f5f2;
+  --muted: #c0c8cc;
+}
+
+* {
+  box-sizing: border-box;
+}
 
 body {
   margin: 0;
-  min-height: 100vh;
-  background: radial-gradient(
-    ellipse at top, #164653, #0c1826 70%
-  );
-  color: #f0ffff;
-  font-family: system-ui, sans-serif;
+  min-height: 100dvh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont,
+    "Arial", sans-serif;
+  transition: background .5s ease;
+  -webkit-tap-highlight-color: transparent;
 }
 
 main {
-  max-width: 550px;
+  width: 100%;
+  max-width: 540px;
   margin: auto;
-  padding: 35px 20px;
+  padding: calc(28px + env(safe-area-inset-top))
+    22px calc(25px + env(safe-area-inset-bottom));
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header {
   text-align: center;
+  width: 100%;
 }
 
 .logo {
-  font-size: 38px;
-  font-weight: 800;
-  letter-spacing: 10px;
-  color: #67e1d7;
+  font-family: Georgia, serif;
+  font-size: 42px;
+  font-weight: 500;
+  letter-spacing: 12px;
+  padding-left: 12px;
+  color: var(--text);
 }
 
 .subtitle {
-  color: #a0c6cc;
+  color: var(--muted);
   font-size: 15px;
+  line-height: 1.7;
+  margin: 12px 0 24px;
 }
 
 #fact {
-  margin-top: 30px;
-  background: #142c3b;
-  border-radius: 25px;
+  width: 100%;
+  border-radius: 22px;
   overflow: hidden;
-  text-align: right;
+  background: var(--surface);
+  border: 1px solid #ffffff15;
+  box-shadow: 0 12px 30px #00000020;
+  transition: background .5s ease;
+  touch-action: pan-y;
+}
+
+#fact[hidden] {
+  display: none;
+}
+
+#fact.enter {
+  animation: slideIn .35s ease both;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.image-wrap {
+  position: relative;
 }
 
 #photo {
+  display: block;
   width: 100%;
   height: 240px;
   object-fit: cover;
 }
 
+#photo[hidden] {
+  display: none;
+}
+
+#category {
+  position: absolute;
+  right: 15px;
+  bottom: 15px;
+  padding: 8px 14px;
+  border-radius: 30px;
+  color: #fff;
+  background: #182023e8;
+  font-size: 12px;
+}
+
 .content {
-  padding: 24px;
+  padding: 24px 22px;
+}
+
+.eyebrow {
+  color: var(--accent);
+  font-size: 13px;
+  margin: 0 0 12px;
 }
 
 h2 {
   font-size: 26px;
   line-height: 1.4;
-  margin: 0 0 14px;
+  font-weight: 700;
+  margin: 0 0 15px;
 }
 
 #description {
+  color: var(--text);
+  opacity: .92;
   font-size: 17px;
   line-height: 1.9;
-  color: #d9eeee;
+  white-space: pre-line;
+  margin: 0 0 20px;
 }
 
-#source {
-  color: #75ded5;
+#source, #credit {
+  display: inline-block;
+  color: var(--accent);
   font-size: 12px;
+  text-decoration: underline;
+  margin-left: 15px;
+}
+
+#source[hidden], #credit[hidden] {
+  display: none;
+}
+
+.actions {
+  width: 100%;
+  text-align: center;
+  margin-top: 26px;
+}
+
+main:not(.started) .actions {
+  margin-top: auto;
+  margin-bottom: auto;
+  padding: 65px 0;
 }
 
 #discover {
-  width: 155px;
-  height: 155px;
-  margin: 40px auto 25px;
-  border-radius: 50%;
-  border: 1px solid #70e5db;
-  background: radial-gradient(
-    circle at 35% 20%, #229fa6, #075767
-  );
-  color: white;
-  font-size: 21px;
-  font-weight: bold;
+  font-family: inherit;
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--bg);
+  background: var(--accent);
+  border: none;
+  border-radius: 50px;
+  padding: 17px 28px;
+  min-width: 240px;
   cursor: pointer;
-  box-shadow:
-    0 0 0 9px #1c4958,
-    0 0 45px #1b9a9a55;
-  transition: transform .2s;
+  transition: background .4s,
+    color .4s, transform .15s;
 }
 
 #discover:active {
-  transform: scale(.94);
+  transform: scale(.96);
 }
 
 #discover:disabled {
-  opacity: .5;
+  opacity: .55;
 }
 
 #status {
-  color: #a0c6cc;
-  font-size: 14px;
+  min-height: 22px;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.6;
 }
 
-.spark {
-  font-size: 34px;
-  display: block;
-  margin-bottom: 6px;
+footer {
+  margin-top: auto;
+  padding-top: 20px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
 }
 </style>
 </head>
 
 <body>
-<main>
+<main id="app">
 
-<div class="logo" dir="ltr">AJNA</div>
-
-<p class="subtitle">
-  תמיד יש עוד משהו לגלות.
-</p>
+<header>
+  <div class="logo" dir="ltr">AJNA</div>
+  <p class="subtitle">
+    העולם מעניין יותר ממה שנדמה לך.
+  </p>
+</header>
 
 <article id="fact" hidden aria-live="polite">
 
-  <img id="photo" alt="">
+  <div class="image-wrap">
+    <img id="photo" alt="">
+    <span id="category"></span>
+  </div>
 
   <div class="content">
+    <p class="eyebrow">תגיד, אתה יודע ש...</p>
     <h2 id="title"></h2>
     <p id="description"></p>
+
     <a id="source" target="_blank"
-       rel="noopener noreferrer">מקור המידע</a>
+       rel="noopener noreferrer" hidden>
+      מקור המידע
+    </a>
+
+    <a id="credit" target="_blank"
+       rel="noopener noreferrer" hidden>
+      קרדיט לתמונה
+    </a>
   </div>
 
 </article>
 
-<button id="discover">
-  <span class="spark">✦</span>
-  תפתיע אותי
-</button>
+<div class="actions">
+  <button id="discover">
+    תגיד, אתה יודע ש...
+  </button>
+  <p id="status" role="status"></p>
+</div>
 
-<p id="status">
-  לחיצה אחת. גילוי חדש.
-</p>
+<footer>
+  תמיד יש עוד משהו לגלות.
+</footer>
 
 </main>
 
 <script>
-
-const API_URL = "";
-
 const $ = id => document.getElementById(id);
 
-let seen = [];
+const themes = [
+  {
+    match: /ספורט|כדורגל/,
+    colors: ["#192720","#2a3930","#b2c7a0","#c5d1c4"]
+  },
+  {
+    match: /טבע|בעלי חיים|סביבה/,
+    colors: ["#20302b","#30423a","#a8c5a7","#c3d0c5"]
+  },
+  {
+    match: /חלל|אסטרונומיה/,
+    colors: ["#252333","#353346","#c0b5db","#d0c9dc"]
+  },
+  {
+    match: /היסטוריה|תרבויות|מסורות/,
+    colors: ["#39262c","#4b333a","#dbb0b5","#e0c7ca"]
+  },
+  {
+    match: /כלכלה|כסף/,
+    colors: ["#27332e","#37443c","#d4c69e","#d0d5c8"]
+  },
+  {
+    match: /גאוגרפיה|גיאוגרפיה|גאולוגיה|גיאולוגיה/,
+    colors: ["#392d25","#4a3b30","#dfb68d","#d9cbbd"]
+  },
+  {
+    match: /רוחניות|צ'אקרות/,
+    colors: ["#322b3c","#44394e","#c9b5d8","#d6cbdc"]
+  },
+  {
+    match: /פסיכולוגיה|מוח|תודעה/,
+    colors: ["#26353d","#364852","#aecbd8","#c4d3da"]
+  },
+  {
+    match: /פילוסופיה/,
+    colors: ["#302e2b","#403d38","#cfc0a9","#d5cec2"]
+  },
+  {
+    match: /גוף האדם|רפואה/,
+    colors: ["#38292c","#49373a","#dcb3b7","#ddc9cc"]
+  },
+  {
+    match: /מדע|המצאות|תגליות|טכנולוגיה/,
+    colors: ["#20343c","#2c4650","#a3d1d8","#c1d7db"]
+  }
+];
 
-try {
-  seen = JSON.parse(
-    localStorage.getItem("ajnaSeen") || "[]"
+function applyTheme(category) {
+  const theme = themes.find(
+    t => t.match.test(category)
   );
-} catch {}
+
+  const colors = theme?.colors ||
+    ["#20252a","#30383e","#a6c7d4","#c0c8cc"];
+
+  const root = document.documentElement;
+
+  ["--bg","--surface","--accent","--muted"]
+    .forEach((key, i) => {
+      root.style.setProperty(key, colors[i]);
+    });
+
+  document.querySelector(
+    'meta[name="theme-color"]'
+  ).content = colors[0];
+}
+
+function loadHistory(key) {
+  try {
+    const value = JSON.parse(
+      localStorage.getItem(key) || "[]"
+    );
+
+    return new Set(
+      Array.isArray(value) ? value : []
+    );
+  } catch {
+    return new Set();
+  }
+}
+
+const seen = loadHistory("ajnaSeen");
+const seenIds = loadHistory("ajnaSeenIds");
+
+function saveHistory(article) {
+  seen.add(article.title);
+
+  if (article.id) {
+    seenIds.add(String(article.id));
+  }
+
+  try {
+    localStorage.setItem(
+      "ajnaSeen",
+      JSON.stringify([...seen])
+    );
+
+    localStorage.setItem(
+      "ajnaSeenIds",
+      JSON.stringify([...seenIds])
+    );
+  } catch {}
+}
 
 function safeUrl(value) {
   try {
@@ -171,158 +385,177 @@ function safeUrl(value) {
   }
 }
 
-async function getFact() {
-
-  if (API_URL) {
-
-    const response = await fetch(API_URL, {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json"
-      },
-      body: JSON.stringify({
-        seen: seen.slice(-100)
-      })
-    });
-
-    if (!response.ok) {
-      throw new Error("API unavailable");
-    }
-
-    return await response.json();
+function getText(article) {
+  if (typeof article.fact === "string" &&
+      article.fact.trim()) {
+    return article.fact.trim();
   }
 
+  if (typeof article.teaser === "string" &&
+      article.teaser.trim()) {
+    return article.teaser.trim();
+  }
+
+  if (Array.isArray(article.body)) {
+    return article.body
+      .filter(x => typeof x === "string")
+      .join("\n\n").trim();
+  }
+
+  return typeof article.body === "string"
+    ? article.body.trim() : "";
+}
+
+async function getArticle() {
   const response = await fetch(
     "./content/articles.json",
-    { cache: "no-cache" }
+    { cache: "no-store" }
   );
 
   if (!response.ok) {
-    throw new Error("Content unavailable");
+    throw new Error("LOAD");
   }
 
   const data = await response.json();
 
   const articles = [
-    ...(data.articles || []),
-    ...(data.reserve || [])
+    ...(Array.isArray(data.articles)
+      ? data.articles : []),
+    ...(Array.isArray(data.reserve)
+      ? data.reserve : [])
   ];
 
-  const available = articles.filter(
-    a => a.title && !seen.includes(a.title)
+  const available = articles.filter(a =>
+    a &&
+    typeof a.title === "string" &&
+    getText(a) &&
+    !seen.has(a.title) &&
+    !seenIds.has(String(a.id || ""))
   );
 
   if (!available.length) {
     throw new Error("EMPTY");
   }
 
-  const a = available[
+  return available[
     Math.floor(Math.random() * available.length)
   ];
-
-  const text = [
-    a.fact,
-    a.body?.[0]
-  ].filter(Boolean).join(" ");
-
-  const sentences =
-    text.match(/[^.!?]+[.!?]+|[^.!?]+$/g)
-    || [text];
-
-  let description = "";
-
-  for (const sentence of sentences) {
-
-    if (
-      description &&
-      (description + sentence)
-      .trim().split(/\s+/).length > 110
-    ) break;
-
-    description += sentence + " ";
-
-    if (
-      description.trim().split(/\s+/).length >= 55
-    ) break;
-  }
-
-  return {
-    title: a.title,
-    description: description.trim(),
-    image: a.image,
-    source: typeof a.sources?.[0] === "string"
-      ? a.sources[0]
-      : a.sources?.[0]?.url
-  };
 }
 
+function setLink(element, value) {
+  const url = safeUrl(value);
+  element.hidden = !url;
+
+  if (url) {
+    element.href = url;
+  } else {
+    element.removeAttribute("href");
+  }
+}
+
+let busy = false;
+
 async function discover() {
+  if (busy) return;
 
-  const button = $("discover");
-
-  button.disabled = true;
-
-  $("status").textContent =
-    "מחפש משהו מעניין...";
+  busy = true;
+  $("discover").disabled = true;
+  $("status").textContent = "רגע, מחפש משהו מעניין...";
 
   try {
+    const article = await getArticle();
 
-    const fact = await getFact();
+    const category = article.category || "ידע כללי";
 
-    if (!fact.title || !fact.description) {
-      throw new Error("Invalid fact");
-    }
+    applyTheme(category);
 
-    $("title").textContent = fact.title;
+    $("category").textContent = category;
+    $("title").textContent = article.title;
+    $("description").textContent = getText(article);
 
-    $("description").textContent =
-      fact.description;
+    const image = safeUrl(article.image);
+    const photo = $("photo");
 
-    const image = safeUrl(fact.image);
+    photo.hidden = !image;
+    photo.alt = article.title;
 
-    $("photo").hidden = !image;
-
-    $("photo").onerror = () => {
-      $("photo").hidden = true;
+    photo.onerror = () => {
+      photo.hidden = true;
     };
 
-    if (image) $("photo").src = image;
+    if (image) {
+      photo.src = image;
+    } else {
+      photo.removeAttribute("src");
+    }
 
-    const source = safeUrl(fact.source);
+    const source = article.sources?.[0];
 
-    $("source").hidden = !source;
+    setLink(
+      $("source"),
+      typeof source === "string"
+        ? source : source?.url
+    );
 
-    if (source) $("source").href = source;
+    setLink(
+      $("credit"),
+      article.imageCredit?.url
+    );
 
-    $("fact").hidden = false;
+    $("app").classList.add("started");
 
-    seen.push(fact.title);
+    const card = $("fact");
 
-    try {
-      localStorage.setItem(
-        "ajnaSeen",
-        JSON.stringify(seen)
-      );
-    } catch {}
+    card.hidden = false;
+    card.classList.remove("enter");
 
-    $("status").textContent =
-      "כל לחיצה היא גילוי חדש.";
+    void card.offsetWidth;
+
+    card.classList.add("enter");
+
+    saveHistory(article);
+
+    $("status").textContent = "";
+
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
 
   } catch (error) {
-
     $("status").textContent =
       error.message === "EMPTY"
-      ? "קראת את כל העובדות הזמינות כרגע."
-      : "לא הצלחנו לטעון עובדה. נסה שוב.";
-
+      ? "קראת את כל התוכן הזמין. גילויים חדשים יתווספו בקרוב."
+      : "לא הצלחנו לטעון תוכן. אפשר לנסות שוב.";
   } finally {
-    button.disabled = false;
+    busy = false;
+    $("discover").disabled = false;
   }
 }
 
 $("discover").addEventListener(
   "click", discover
 );
+
+let startX = 0;
+let startY = 0;
+
+$("fact").addEventListener("touchstart", e => {
+  startX = e.changedTouches[0].clientX;
+  startY = e.changedTouches[0].clientY;
+}, { passive: true });
+
+$("fact").addEventListener("touchend", e => {
+  const dx = e.changedTouches[0].clientX - startX;
+  const dy = e.changedTouches[0].clientY - startY;
+
+  if (
+    Math.abs(dx) > 75 &&
+    Math.abs(dx) > Math.abs(dy) * 1.5
+  ) {
+    discover();
+  }
+}, { passive: true });
 
 </script>
 </body>
