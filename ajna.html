@@ -863,5 +863,80 @@ $("fact").addEventListener(
 updateButtons();
 
 </script>
+ 
+<style>
+#installAjna {
+  display: block;
+  margin: 12px auto 24px;
+  padding: 12px 24px;
+  border: 1px solid #ffffff66;
+  border-radius: 30px;
+  background: #ffffff18;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+#installAjna[hidden] {
+  display: none;
+}
+</style>
+
+<button id="installAjna" hidden>
+  ↓ התקנת AJNA
+</button>
+
+<script>
+(() => {
+  const button =
+    document.getElementById("installAjna");
+
+  let installPrompt = null;
+
+  const standalone =
+    window.navigator.standalone ||
+    window.matchMedia(
+      "(display-mode: standalone)"
+    ).matches;
+
+  if (!standalone) {
+    button.hidden = false;
+  }
+
+  window.addEventListener(
+    "beforeinstallprompt", event => {
+      event.preventDefault();
+      installPrompt = event;
+    }
+  );
+
+  button.addEventListener("click", async () => {
+    if (installPrompt) {
+      await installPrompt.prompt();
+      installPrompt = null;
+      return;
+    }
+
+    const ios =
+      /iPhone|iPad|iPod/i.test(navigator.userAgent);
+
+    if (ios) {
+      alert(
+        "פתחו את AJNA בספארי, לחצו על שיתוף ובחרו הוסף למסך הבית."
+      );
+    } else {
+      alert(
+        "פתחו את AJNA בכרום, לחצו על שלוש הנקודות ובחרו התקנת אפליקציה או הוסף למסך הבית."
+      );
+    }
+  });
+
+  window.addEventListener(
+    "appinstalled", () => {
+      button.hidden = true;
+    }
+  );
+})();
+</script>
+ 
 </body>
 </html>
