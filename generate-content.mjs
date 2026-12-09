@@ -638,7 +638,7 @@ async function main() {
 
   const today = localDate();
 
-  const launchMode = today === LAUNCH_DATE;
+  const launchMode = articles.length < LAUNCH_TARGET;
 
   const todayCount = articles.filter(
     a => a.date === today
@@ -728,6 +728,12 @@ async function main() {
       ${JSON.stringify(totalCategoryCounts)}
 
       Prioritize underrepresented categories.
+    Include fascinating sports topics from football,
+    basketball, tennis, athletics, swimming,
+    cycling, motorsport and Olympic history.
+    Aim for balanced representation across all
+    eight categories, including at least 18 sports
+    facts in the first 150 facts.
 
       Choose surprising mechanisms,
       historical events and discoveries.
