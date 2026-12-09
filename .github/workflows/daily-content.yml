@@ -4,7 +4,7 @@ name: AJNA - Generate Facts
 on:
   workflow_dispatch:
   schedule:
-    - cron: '15 3,9,15,21 * * *'
+    - cron: '*/20 * * * *'
 
 permissions:
   contents: write
@@ -16,7 +16,7 @@ concurrency:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
 
     steps:
       - uses: actions/checkout@v4
@@ -25,26 +25,253 @@ jobs:
         with:
           node-version: '24'
 
-      - name: Check code
+      - name: Upgrade AJNA
+        run: |
+          python3 <<'PY'
+          from pathlib import Path
+
+          p = Path("generate-content.mjs")
+          s = p.read_text()
+
+          s = s.replace(
+              'const launchMode = today === LAUNCH_DATE;',
+              'const launchMode = articles.length < LAUNCH_TARGET;'
+          )
+
+          s = s.replace(
+              'const LAUNCH_RUN_LIMIT = 40;',
+              'const LAUNCH_RUN_LIMIT = 40;'
+          )
+
+          s = s.replace(
+              'Prioritize underrepresented categories.',
+              '''Prioritize underrepresented categories.
+              Include fascinating sports topics from football,
+              basketball, tennis, athletics, swimming,
+              cycling, motorsport and Olympic history.
+              Aim for balanced representation across all
+              eight categories, including at least 18 sports
+              facts in the first 150 facts.'''
+          )
+
+          p.write_text(s)
+
+          p = Path("ajna.html")
+          s = p.read_text()
+
+          if 'id="archiveBtn"' not in s:
+              s = s.replace(
+                  '</header>',
+                  '''<button id="archiveBtn"
+                  style="margin-top:18px;padding:10px 25px;
+                  border:1px solid currentColor;
+                  border-radius:25px;background:transparent;
+                  color:inherit;font-size:15px">
+                  הארכיון שלי
+                  </button>
+                  </header>
+
+                  <section id="archiveView" hidden
+                  style="width:100%;padding:18px;
+                  background:#ffffff;color:#17212c;
+                  border-radius:22px;margin-bottom:20px">
+
+                  <button id="closeArchive"
+                  style="border:0;background:#073A68;
+                  color:white;padding:10px 18px;
+                  border-radius:20px">חזרה לגילוי</button>
+
+                  <h2>הארכיון שלי</h2>
+                  <p>כל העובדות שכבר קראת</p>
+
+                  <input id="archiveSearch"
+                  placeholder="חיפוש עובדות..."
+                  style="width:100%;padding:12px;
+                  border:1px solid #ccc;border-radius:12px;
+                  font-size:16px">
+
+                  <select id="archiveCategory"
+                  style="width:100%;padding:12px;
+                  margin:12px 0;border-radius:12px">
+                  <option value="">כל הנושאים</option>
+                  </select>
+
+                  <div id="archiveList"></div>
+                  </section>''',
+                  1
+              )
+
+              script = '''
+              const archiveBtn = $("archiveBtn");
+              const archiveView = $("archiveView");
+              let archiveArticles = [];
+
+              function drawArchive() {
+                const list = $("archiveList");
+                list.replaceChildren();
+
+                const q = $("archiveSearch").value
+                  .trim().toLowerCase();
+
+                const cat = $("archiveCategory").value;
+
+                const matches = archiveArticles.filter(a =>
+                  (!cat || getCategory(a) === cat) &&
+                  (!q || (a.title + " " + getText(a))
+                    .toLowerCase().includes(q))
+                );
+
+                if (!matches.length) {
+                  list.textContent = "אין עובדות מתאימות בארכיון.";
+                  return;
+                }
+
+                for (const a of matches) {
+                  const details = document.createElement("details");
+                  details.style.cssText =
+                    "padding:15px 0;border-bottom:1px solid #ddd";
+
+                  const title = document.createElement("summary");
+                  title.textContent = a.title;
+                  title.style.cssText =
+                    "font-weight:bold;cursor:pointer;line-height:1.6";
+
+                  const category = document.createElement("p");
+                  category.textContent = themes[getCategory(a)].name;
+                  category.style.color = "#087EB5";
+
+                  details.append(title, category);
+
+                  const image = safeUrl(a.image);
+
+                  if (image) {
+                    const img = document.createElement("img");
+                    img.src = image;
+                    img.loading = "lazy";
+                    img.alt = a.title;
+                    img.style.cssText =
+                      "width:100%;border-radius:12px";
+                    img.onerror = () => img.remove();
+                    details.append(img);
+                  }
+
+                  const body = document.createElement("p");
+                  body.textContent = getText(a);
+                  body.style.cssText =
+                    "line-height:1.9;white-space:pre-line";
+
+                  details.append(body);
+
+                  for (const source of a.sources || []) {
+                    const url = safeUrl(
+                      typeof source === "string"
+                        ? source : source.url
+                    );
+                    if (!url) continue;
+
+                    const link = document.createElement("a");
+                    link.href = url;
+                    link.target = "_blank";
+                    link.rel = "noopener noreferrer";
+                    link.textContent = "לקריאה במקור";
+                    details.append(link);
+                    break;
+                  }
+
+                  list.append(details);
+                }
+              }
+
+              for (const key of interestKeys) {
+                const option = document.createElement("option");
+                option.value = key;
+                option.textContent = themes[key].name;
+                $("archiveCategory").append(option);
+              }
+
+              archiveBtn.addEventListener("click", async () => {
+                if (busy) return;
+
+                archiveView.hidden = false;
+                $("fact").hidden = true;
+                document.querySelector(".actions").hidden = true;
+                $("archiveList").textContent = "טוען ארכיון...";
+
+                try {
+                  const response = await fetch(
+                    "./content/articles.json",
+                    {cache: "no-store"}
+                  );
+
+                  if (!response.ok) throw new Error("LOAD");
+
+                  const data = await response.json();
+
+                  archiveArticles = [
+                    ...(data.articles || []),
+                    ...(data.reserve || [])
+                  ].filter(a =>
+                    seen.has(a.title) ||
+                    seenIds.has(String(a.id || ""))
+                  ).reverse();
+
+                  drawArchive();
+                } catch {
+                  $("archiveList").textContent =
+                    "לא הצלחנו לטעון את הארכיון. נסה שוב.";
+                }
+              });
+
+              $("archiveSearch").addEventListener(
+                "input", drawArchive
+              );
+
+              $("archiveCategory").addEventListener(
+                "change", drawArchive
+              );
+
+              $("closeArchive").addEventListener("click", () => {
+                archiveView.hidden = true;
+                document.querySelector(".actions").hidden = false;
+
+                if (position >= 0) {
+                  render(session[position]);
+                }
+              });
+              '''
+
+              s = s.replace(
+                  '</script>',
+                  script + '</script>',
+                  1
+              )
+
+              p.write_text(s)
+          PY
+
+      - name: Check generator
         run: node --check generate-content.mjs
 
-      - name: Generate facts
-        id: generation
-        continue-on-error: true
+      - name: Generate verified facts
         env:
           GEMINI_API_KEY: ${{ secrets.AJNA_FREE_GEMINI_API_KEY || secrets.GEMINI_API_KEY }}
+        continue-on-error: true
+        id: generate
         run: node generate-content.mjs
 
-      - name: Save facts
+      - name: Save AJNA updates
+        if: always()
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add content/articles.json
+          git config user.name "AJNA Bot"
+          git config user.email "ajna-bot@users.noreply.github.com"
+
+          git add generate-content.mjs ajna.html content/articles.json
+
           if ! git diff --cached --quiet; then
-            git commit -m "AJNA: New facts"
+            git commit -m "AJNA: verified facts and archive update"
             git push
           fi
 
-      - name: Check generation
-        if: steps.generation.outcome == 'failure'
+      - name: Report generation failure
+        if: steps.generate.outcome == 'failure'
         run: exit 1
