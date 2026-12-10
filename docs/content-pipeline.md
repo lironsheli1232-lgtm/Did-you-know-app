@@ -40,3 +40,9 @@ The library and discovery screen share a short-lived cache. The personal archive
 - [Wikipedia copyright and reuse](https://en.wikipedia.org/wiki/Wikipedia:Copyrights)
 - [Wikimedia Commons file licensing](https://commons.wikimedia.org/wiki/Commons:Licensing)
 - [USGS public GeoJSON feeds](https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php)
+
+## Five newly researched facts per category
+
+The remaining 44 previously verified items were published on 10 December 2026. The original queue now has zero unpublished items. The former GitHub Actions publication schedule is retired; the workflow remains available for on-demand verification.
+
+The daily editorial batch supplies newly written and verified candidates for the current Asia/Jerusalem calendar day. Pass a JSON array to `node generate-content.mjs --fresh-batch /path/to/drafts.json`. Each record has a category key, a unique topic, Hebrew title and fact, pinned source URLs, `createdOn`, and `evidence.checkedOn`, `evidence.anchor` and `evidence.sourceRevision`. Editorial research must confirm the cited claims before filling these fields. The publisher checks the two dates, deduplicates against the archive, limits each category to five, and outputs the actual daily category counts. A retry on the same day fills remaining places. After pushing to main, run the live verification workflow with `verify_only=true` and report any shortfall.

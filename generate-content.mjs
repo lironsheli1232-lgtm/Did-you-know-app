@@ -50,7 +50,7 @@ function registry(database) {
   return {seen,remember};
 }
 
-export function publish(database, queue, {now = new Date(), bootstrap = false, limit, origin = "editorial"} = {}) {
+export function publish(database, queue, {now = new Date(), bootstrap = false, limit, origin = "editorial", perCategory} = {}) {
   if (!Array.isArray(database?.articles) || !Array.isArray(queue)) throw new Error("Invalid AJNA database or queue");
   const today = isoDay(now);
   const existing = database.articles.filter(isFact);
@@ -90,10 +90,17 @@ export function publish(database, queue, {now = new Date(), bootstrap = false, l
   for (const item of existing) counts.set(item.category,(counts.get(item.category) || 0)+1);
   const added = [];
   const eligible = available.length;
+  const daily = new Map();
+  for (const item of existing.filter(item=>item.date===today)) {
+    daily.set(item.category,(daily.get(item.category)||0)+1);
+  }
   while (added.length < budget && available.length) {
     available.sort((a,b)=>(counts.get(a.category)||0)-(counts.get(b.category)||0));
-    const item = available.shift();
+    const index = perCategory === undefined ? 0 : available.findIndex(x=>(daily.get(x.category)||0)<perCategory);
+    if (index < 0) break;
+    const [item] = available.splice(index,1);
     added.push(item);
+    daily.set(item.category,(daily.get(item.category)||0)+1);
     counts.set(item.category,(counts.get(item.category)||0)+1);
   }
   return {added,rejected,eligible,queued:available.length,budget,
@@ -143,20 +150,36 @@ async function cachedFeed(cache) {
   return {payload,requests:1};
 }
 
+export function publishFresh(database, candidates, now = new Date()) {
+  if (!Array.isArray(candidates)) throw new Error("Invalid fresh fact batch");
+  const today = isoDay(now);
+  const todayOnly = candidates.filter(item=>item?.createdOn === today && item.evidence?.checkedOn === today);
+  const result = publish(database,todayOnly,{now,limit:40,perCategory:5,origin:"daily-editorial"});
+  if (todayOnly.length !== candidates.length) result.rejected["not-created-and-checked-today"]=candidates.length-todayOnly.length;
+  result.byCategory = Object.fromEntries(Object.values(categories).map(category=>[category,
+    result.database.articles.filter(item=>isFact(item) && item.date===today && item.category===category).length]));
+  return result;
+}
+
 async function main() {
   const file=resolve(process.env.AJNA_DATABASE || "content/articles.json");
   const database=JSON.parse(await readFile(file,"utf8"));
-  const evidence=JSON.parse(await readFile("editorial/verified-facts.json","utf8"));
   const now=new Date();
   const today=isoDay(now);
-  const flags=new Set(process.argv.slice(2));
-  const opts={now,bootstrap:flags.has("--bootstrap"), ...(flags.has("--publish-one") ? {limit:1} : {})};
-  let result=publish(database,evidence,opts);
+  const args=process.argv.slice(2);
+  const flags=new Set(args);
+  const freshAt=args.indexOf("--fresh-batch");
+  const fresh=freshAt !== -1;
+  if (fresh && !args[freshAt+1]) throw new Error("A fresh-batch JSON file is required");
+  const evidence=JSON.parse(await readFile(fresh ? args[freshAt+1] : "editorial/verified-facts.json","utf8"));
+  const opts={now,bootstrap:flags.has("--bootstrap"),
+    ...(flags.has("--drain") ? {limit:evidence.length} : flags.has("--publish-one") ? {limit:1} : {})};
+  let result=fresh ? publishFresh(database,evidence,now) : publish(database,evidence,opts);
   let externalRequests=0;
   let sourceFailure=null;
   const lastLive=database.articles.filter(a=>a.provenance?.kind==="usgs").map(a=>a.date).sort().at(-1);
   const canFetch = !lastLive || Date.parse(today)-Date.parse(lastLive)>=7*86400000;
-  if (!flags.has("--offline") && result.budget && !result.queued && canFetch && !result.added.length) {
+  if (!fresh && !flags.has("--drain") && !flags.has("--offline") && result.budget && !result.queued && canFetch && !result.added.length) {
     try {
       externalRequests=1;
       const response=await cachedFeed(process.env.AJNA_FEED_CACHE);
@@ -173,7 +196,7 @@ async function main() {
   const report={geminiRequests:0,externalRequests,added:result.added.length,
     rejected:result.rejected,retainedForLater:result.queued,
     facts:result.database.articles.filter(isFact).length,articles:result.database.articles.filter(a=>!isFact(a)).length,
-    total:result.database.articles.length,sourceFailure};
+    total:result.database.articles.length,sourceFailure,...(result.byCategory ? {byCategory:result.byCategory} : {})};
   console.log(JSON.stringify(report));
   if (sourceFailure) process.exitCode=1;
 }

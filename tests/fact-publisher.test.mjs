@@ -62,3 +62,19 @@ test("all checked editorial candidates have Hebrew text and a pinned source",asy
   assert.ok(queue.length>=127);
   assert.equal(new Set(result.added.map(a=>a.category)).size,8);
 });
+
+test("daily publication caps each topic category and rejects items from a prior day",async()=>{
+  const {publishFresh}=await import("../generate-content.mjs");
+  const keys=["science","nature","spirit","history","sport","money","mind","space"];
+  const createdOn="2026-12-11";
+  const candidates=keys.flatMap((category,i)=>Array.from({length:6},(_,j)=>{
+    const row=item(100+i*10+j);
+    return {...row,category,createdOn,evidence:{...row.evidence,checkedOn:createdOn}};
+  }));
+  candidates.push({...item(500),createdOn:"2026-12-10"});
+  const first=publishFresh(base,candidates,now);
+  assert.equal(first.added.length,40);
+  assert.deepEqual(Object.values(first.byCategory),Array(8).fill(5));
+  assert.equal(first.rejected["not-created-and-checked-today"],1);
+  assert.equal(publishFresh(first.database,candidates,now).added.length,0);
+});

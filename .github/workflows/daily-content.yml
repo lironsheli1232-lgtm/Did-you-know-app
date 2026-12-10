@@ -10,8 +10,6 @@ on:
         description: Check the live archive without publishing another item
         type: boolean
         default: false
-  schedule:
-    - cron: '25 5 * * *'
 permissions:
   contents: write
   pages: write
@@ -39,7 +37,7 @@ jobs:
           set -euo pipefail
           git config user.name 'AJNA Bot'
           git config user.email 'ajna-bot@users.noreply.github.com'
-          args=()
+          args=(--offline)
           if [ "$PUBLISH_ONE" = true ]; then args+=(--publish-one); fi
           for attempt in 1 2 3; do
             git fetch origin main
