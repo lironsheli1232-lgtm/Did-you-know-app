@@ -8,7 +8,7 @@ const MODEL = process.env.GEMINI_MODEL
   || "gemini-3.5-flash-lite";
 
 const LAUNCH_DATE = "2026-12-08";
-const LAUNCH_TARGET = 150;
+const LAUNCH_TARGET = 160;
 const DAILY_TARGET = 20;
 const RUN_LIMIT = 10;
 const LAUNCH_RUN_LIMIT = 10;
@@ -54,6 +54,15 @@ const BACKUP = [
   ["Taoism", 2],
   ["Zen", 2],
   ["Yoga", 2],
+  ["Derinkuyu underground city", 3],
+  ["East African Rift", 3],
+  ["Kiribati", 3],
+  ["Mansa Musa", 3],
+  ["Indus Valley Civilisation", 3],
+  ["Aral Sea", 3],
+  ["Zealandia", 3],
+  ["Baarle-Hertog", 3],
+  ["Year Without a Summer", 3],
   ["Silk Road", 3],
   ["Antikythera mechanism", 3],
   ["Pompeii", 3],
@@ -641,25 +650,15 @@ async function main() {
 
   const today = localDate();
 
-  const launchMode = articles.length < LAUNCH_TARGET;
-
-  const todayCount = articles.filter(
-    a => a.date === today
-  ).length;
-
-  const target = Math.max(
-    0,
-    Math.min(
-
-      launchMode
-        ? LAUNCH_RUN_LIMIT
-        : RUN_LIMIT,
-
-      launchMode
-        ? LAUNCH_TARGET - articles.length
-        : DAILY_TARGET - todayCount
-    )
-  );
+  const launchMode = today === "2026-12-10";
+  const todayCount = articles.filter(a => a.date === today).length;
+  const remaining = category => {
+    const all = articles.filter(a => categoryOf(a.category, a.topic) === category);
+    const daily = all.filter(a => a.date === today).length;
+    return launchMode ? Math.max(0, 20 - all.length)
+      : Math.max(0, 5 - daily, 20 - all.length);
+  };
+  const target = Math.min(RUN_LIMIT, CATEGORIES.reduce((n,c) => n + remaining(c), 0));
 
   console.log(
     "Mode:",
@@ -734,9 +733,7 @@ async function main() {
     Include fascinating sports topics from football,
     basketball, tennis, athletics, swimming,
     cycling, motorsport and Olympic history.
-    Aim for balanced representation across all
-    eight categories, including at least 18 sports
-    facts in the first 150 facts.
+    Prioritize categories with remaining quota: ${JSON.stringify(Object.fromEntries(CATEGORIES.map(c => [c, remaining(c)])))}.
 
       Choose surprising mechanisms,
       historical events and discoveries.
@@ -870,9 +867,7 @@ async function main() {
     );
 
     if (
-      (categoryCounts[category] || 0)
-      + (selected[category] || 0)
-      >= categoryLimit
+      (selected[category] || 0) >= remaining(category)
     ) {
 
       continue;
@@ -1126,6 +1121,7 @@ async function main() {
       for (const { fact, ref } of candidates) {
 
         if (added >= target) break;
+        if (remaining(ref.category) <= 0) continue;
 
         if (localDate() !== today) break;
 
