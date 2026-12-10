@@ -290,16 +290,16 @@
   {
     "topic": "Arctic tern",
     "category": "nature",
-    "title": "הציפור שנעה בין שני קצוות העולם",
-    "fact": "שחפית הקוטב מקננת בצפון הרחוק ונודדת עד לאזור אנטארקטיקה. המסלול השנתי שלה מחבר אזורים שבהם עונות הקיץ מתרחשות בזמנים הפוכים.",
+    "title": "מעקב אחר שחפיות חשף מסלולים שונים בין אוכלוסיות",
+    "fact": "במחקרים שהתבססו על מעקב אחר שחפיות קוטביות, המרחק הממוצע הלוך ושוב היה כ־71 אלף קילומטרים אצל שחפיות שקיננו באיסלנד ובגרינלנד, לעומת כ־49 אלף אצל שחפיות שקיננו בהולנד. המסלול תלוי גם במקום שממנו יוצאים.",
     "sources": [
       "https://en.wikipedia.org/w/index.php?oldid=1383677899"
     ],
     "evidence": {
       "sourceRevision": 1383677899,
-      "anchor": "Antarctic",
+      "anchor": "70,900",
       "title": "Arctic tern",
-      "excerpt": "ar as it migrates along a convoluted route from its northern breeding grounds to the Antarctic coast for the southern summer and back again about six months later. Recent studies have shown average annual round-trip lengths ",
+      "excerpt": "x months later. Recent studies have shown average annual round-trip lengths of about 70,900 km (38,300 nmi) for birds nesting in Iceland and Greenland, and about 48,700 km (26,300 nmi) for birds nesting in the Netherlands",
       "checkedOn": "2026-12-10"
     }
   },

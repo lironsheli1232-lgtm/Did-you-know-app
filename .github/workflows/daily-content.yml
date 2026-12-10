@@ -6,6 +6,10 @@ on:
         description: Publish one verified item now for a release check
         type: boolean
         default: false
+      verify_only:
+        description: Check the live archive without publishing another item
+        type: boolean
+        default: false
   schedule:
     - cron: '25 5 * * *'
 permissions:
@@ -27,6 +31,7 @@ jobs:
           node-version: '24'
       - name: Publish against the current archive
         id: commit
+        if: inputs.verify_only != true
         env:
           PUBLISH_ONE: ${{ inputs.publish_one }}
           AJNA_FEED_CACHE: ${{ runner.temp }}/ajna-feed.json
@@ -48,6 +53,7 @@ jobs:
             git commit -m 'AJNA: publish verified facts'
             if git push origin HEAD:main; then
               echo 'changed=true' >> "$GITHUB_OUTPUT"
+              echo "Saved on main at $(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
               exit 0
             fi
             sleep "$attempt"
@@ -58,4 +64,15 @@ jobs:
         if: steps.commit.outputs.changed == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq '.status'
+        run: |
+          latest=$(gh api "repos/$GITHUB_REPOSITORY/pages/builds/latest" --jq '[.commit,.status]|join(" ")' || true)
+          revision="$(git rev-parse HEAD)"
+          case "$latest" in
+            "$revision built"|"$revision building"|"$revision queued") ;;
+            *) gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq '.status' ;;
+          esac
+      - name: Verify matching content is served publicly
+        if: steps.commit.outputs.changed == 'true' || inputs.verify_only == true
+        run: |
+          set -euo pipefail
+          node scripts/verify-publication.mjs | tee -a "$GITHUB_STEP_SUMMARY"

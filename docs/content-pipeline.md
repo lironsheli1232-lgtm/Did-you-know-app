@@ -28,6 +28,10 @@ Release accounting before the live pipeline test: 181 editorial drafts, 172 elig
 
 The daily workflow publishes up to two prechecked items. If the queue is exhausted, the workflow can publish at most one newly reviewed USGS earthquake fact per seven days, based on the event's recorded time, magnitude and depth, without inferred damage or causation. The public summary is retrieved at most once per workflow run and retries reuse the snapshot. No suitably documented event means no publication. Broader topic variety after the editorial queue is exhausted requires replenishing the queue.
 
+The live workflow smoke test in run [48634402904](https://github.com/lironsheli1232-lgtm/Did-you-know-app/actions/runs/48634402904) appended one additional queued fact using zero generation or source calls. Main then contained 151 short facts and 10 full articles, with 44 verified entries left in the publishing queue. The workflow now checks the deployed public JSON against the committed contents after a publication. Routine Pages reachability checks are counted separately from content APIs.
+
+The library and discovery screen share a short-lived cache. The personal archive still uses reading history. A full-library scope lets readers browse every available entry, with category/search filters and pagination. Full article paragraphs are available from both discovery and the archive.
+
 ## Sources
 
 - [9 December generation run](https://github.com/lironsheli1232-lgtm/Did-you-know-app/actions/runs/48329932348)
