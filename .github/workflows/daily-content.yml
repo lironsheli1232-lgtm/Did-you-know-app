@@ -1,80 +1,61 @@
-name: AJNA - Generate Facts
+name: AJNA - Publish verified facts
 on:
   workflow_dispatch:
+    inputs:
+      publish_one:
+        description: Publish one verified item now for a release check
+        type: boolean
+        default: false
   schedule:
-    - cron: '*/20 * * * *'
+    - cron: '25 5 * * *'
 permissions:
   contents: write
+  pages: write
 concurrency:
   group: ajna-facts
   cancel-in-progress: false
 jobs:
-  generate:
+  publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-      - name: Apply category targets
-        run: |
-          python3 <<'PY'
-          from pathlib import Path
-          p = Path('generate-content.mjs')
-          s = p.read_text()
-          if 'const remaining = category =>' not in s:
-              start = s.index('  const launchMode =')
-              end = s.index('  console.log(\n    "Mode:"', start)
-              s = s[:start] + '''  const launchMode = today === "2026-12-10";
-            const todayCount = articles.filter(a => a.date === today).length;
-            const remaining = category => {
-              const all = articles.filter(a => categoryOf(a.category, a.topic) === category);
-              const daily = all.filter(a => a.date === today).length;
-              return launchMode ? Math.max(0, 20 - all.length)
-                : Math.max(0, 5 - daily, 20 - all.length);
-            };
-            const target = Math.min(RUN_LIMIT, CATEGORIES.reduce((n,c) => n + remaining(c), 0));
-
-          ''' + s[end:]
-              old = '(categoryCounts[category] || 0)\n      + (selected[category] || 0)\n      >= categoryLimit'
-              assert old in s
-              s = s.replace(old, '(selected[category] || 0) >= remaining(category)')
-              old = '        if (added >= target) break;'
-              assert old in s
-              s = s.replace(old, old + '\n        if (remaining(ref.category) <= 0) continue;')
-              s = s.replace('  ["Silk Road", 3],', '''  ["Derinkuyu underground city", 3],
-            ["East African Rift", 3],
-            ["Kiribati", 3],
-            ["Mansa Musa", 3],
-            ["Indus Valley Civilisation", 3],
-            ["Aral Sea", 3],
-            ["Zealandia", 3],
-            ["Baarle-Hertog", 3],
-            ["Year Without a Summer", 3],
-            ["Silk Road", 3],''')
-              s = s.replace('Aim for balanced representation across all\n    eight categories, including at least 18 sports\n    facts in the first 150 facts.', 'Prioritize categories with remaining quota: ${JSON.stringify(Object.fromEntries(CATEGORIES.map(c => [c, remaining(c)])))}.')
-              s = s.replace('const LAUNCH_TARGET = 150;', 'const LAUNCH_TARGET = 160;')
-              p.write_text(s)
-          PY
-      - name: Check generator
-        run: node --check generate-content.mjs
-      - name: Generate verified facts
-        id: generate
-        continue-on-error: true
+      - name: Publish against the current archive
+        id: commit
         env:
-          GEMINI_API_KEY: ${{ secrets.AJNA_FREE_GEMINI_API_KEY || secrets.GEMINI_API_KEY }}
-        run: node generate-content.mjs
-      - name: Save progress
-        if: always()
+          PUBLISH_ONE: ${{ inputs.publish_one }}
+          AJNA_FEED_CACHE: ${{ runner.temp }}/ajna-feed.json
         run: |
+          set -euo pipefail
           git config user.name 'AJNA Bot'
           git config user.email 'ajna-bot@users.noreply.github.com'
-          git add generate-content.mjs content/articles.json
-          if ! git diff --cached --quiet; then
-            git commit -m 'AJNA: category targets and verified facts'
-            git push
-          fi
-      - name: Report generation failure
-        if: steps.generate.outcome == 'failure'
-        run: exit 1
+          args=()
+          if [ "$PUBLISH_ONE" = true ]; then args+=(--publish-one); fi
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            node generate-content.mjs "${args[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
+            if git diff --quiet -- content/articles.json; then
+              echo 'changed=false' >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            git add content/articles.json
+            git commit -m 'AJNA: publish verified facts'
+            if git push origin HEAD:main; then
+              echo 'changed=true' >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            sleep "$attempt"
+          done
+          echo 'Archive changed during all publication attempts' >&2
+          exit 1
+      - name: Request GitHub Pages rebuild after bot publication
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq '.status'

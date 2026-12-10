@@ -1,0 +1,44 @@
+{
+  "sourceRequests": 56,
+  "checked": 181,
+  "eligible": 172,
+  "rejected": [
+    [
+      "Velcro",
+      "evidence-anchor-not-found"
+    ],
+    [
+      "Honey bee dance",
+      "evidence-anchor-not-found"
+    ],
+    [
+      "Inca rope bridge",
+      "evidence-anchor-not-found"
+    ],
+    [
+      "Yom Kippur",
+      "evidence-anchor-not-found"
+    ],
+    [
+      "Goal-line technology",
+      "evidence-anchor-not-found"
+    ],
+    [
+      "Decathlon",
+      "evidence-anchor-not-found"
+    ],
+    [
+      "Marathon at the 1904 Summer Olympics",
+      "evidence-anchor-not-found"
+    ],
+    [
+      "Tiebreak",
+      "evidence-anchor-not-found"
+    ],
+    [
+      "Photo finish",
+      "evidence-anchor-not-found"
+    ]
+  ],
+  "checkedAt": "2026-12-10T19:55:12.810663+00:00"
+}

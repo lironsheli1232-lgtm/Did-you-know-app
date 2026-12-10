@@ -446,9 +446,15 @@ footer {
         border-radius:20px">חזרה לגילוי</button>
 
         <h2>הארכיון שלי</h2>
-        <p>כל העובדות שכבר קראת</p>
+        <label for="archiveScope">מה להציג</label>
+        <select id="archiveScope"
+        style="width:100%;padding:12px;margin:8px 0 12px;border-radius:12px">
+        <option value="seen">התוכן שקראתי</option>
+        <option value="all">כל העובדות והכתבות</option>
+        </select>
 
         <input id="archiveSearch"
+        aria-label="חיפוש בארכיון"
         placeholder="חיפוש עובדות..."
         style="width:100%;padding:12px;
         border:1px solid #ccc;border-radius:12px;
@@ -460,6 +466,7 @@ footer {
         <option value="">כל הנושאים</option>
         </select>
 
+        <p id="archiveCount" role="status"></p>
         <div id="archiveList"></div>
         </section>
 
@@ -477,6 +484,10 @@ footer {
     <h2 id="title"></h2>
 
     <p id="description"></p>
+    <details id="fullArticle" hidden>
+      <summary>קריאת הכתבה המלאה</summary>
+      <div id="articleBody"></div>
+    </details>
 
     <div class="sources">
 
@@ -912,7 +923,13 @@ function safeUrl(value) {
   }
 }
 
+function articleImage(article) {
+  return article.editorial?.hideImage ? "" : safeUrl(article.image);
+}
+
 function getText(article) {
+
+  if (article.editorial?.text) return article.editorial.text;
 
   if (
     typeof article.fact === "string" &&
@@ -936,28 +953,48 @@ function getText(article) {
     ? article.body.trim() : "";
 }
 
-async function getArticle() {
+let lastLibrary = null;
+let libraryUpdatedAt = 0;
+let libraryRequest = null;
 
-  const response = await fetch(
-    "./content/articles.json",
-    { cache: "no-store" }
-  );
-
-  if (!response.ok) {
-    throw new Error("LOAD");
+async function loadLibrary() {
+  if (lastLibrary && Date.now() - libraryUpdatedAt < 300000) return lastLibrary;
+  if (!libraryRequest) {
+    libraryRequest = (async () => {
+      try {
+        const response = await fetch("./content/articles.json",{cache:"no-store"});
+        if (!response.ok) throw new Error("LOAD");
+        const data = await response.json();
+        if (!Array.isArray(data.articles)) throw new Error("LOAD");
+        const used = new Set();
+        lastLibrary = [...data.articles,...(Array.isArray(data.reserve) ? data.reserve : [])]
+          .filter(article => {
+            if (!article || typeof article.title !== "string" || !getText(article)) return false;
+            const key = article.id || article.title;
+            if (used.has(key)) return false;
+            used.add(key);
+            return true;
+          });
+        libraryUpdatedAt = Date.now();
+        return lastLibrary;
+      } catch (error) {
+        if (lastLibrary) return lastLibrary;
+        throw error;
+      } finally {
+        libraryRequest = null;
+      }
+    })();
   }
+  return libraryRequest;
+}
 
-  const data = await response.json();
+function fullParagraphs(article) {
+  return (Array.isArray(article.body) ? article.body : [article.body])
+    .filter(text => typeof text === "string" && text.trim());
+}
 
-  const articles = [
-
-    ...(Array.isArray(data.articles)
-      ? data.articles : []),
-
-    ...(Array.isArray(data.reserve)
-      ? data.reserve : [])
-
-  ];
+async function getArticle() {
+  const articles = await loadLibrary();
 
   const available = articles.filter(article =>
 
@@ -1141,9 +1178,19 @@ function render(article) {
   $("description").textContent =
     getText(article);
 
+  const articleBody = $("articleBody");
+  const paragraphs = fullParagraphs(article);
+  articleBody.replaceChildren(...paragraphs.map(text => {
+    const line = document.createElement("p");
+    line.textContent = text;
+    return line;
+  }));
+  $("fullArticle").open = false;
+  $("fullArticle").hidden = !paragraphs.length;
+
   const photo = $("photo");
 
-  const image = safeUrl(article.image);
+  const image = articleImage(article);
 
   photo.hidden = !image;
 
@@ -1172,7 +1219,7 @@ function render(article) {
 
   setLink(
     $("credit"),
-    article.imageCredit?.url
+    image ? article.imageCredit?.url : ""
   );
 
   $("app").classList.add("started");
@@ -1363,10 +1410,17 @@ window.addEventListener("appinstalled", () => {
 
     const archiveBtn = $("archiveBtn");
     const archiveView = $("archiveView");
-    let archiveArticles = [];
+    let archiveArticles = null;
+    let archiveLimit = 25;
+
+    function resetArchive() {
+      archiveLimit = 25;
+      drawArchive();
+    }
 
     function drawArchive() {
       const list = $("archiveList");
+      if (!archiveArticles) return;
       list.replaceChildren();
 
       const q = $("archiveSearch").value
@@ -1374,18 +1428,21 @@ window.addEventListener("appinstalled", () => {
 
       const cat = $("archiveCategory").value;
 
+      const all = $("archiveScope").value === "all";
       const matches = archiveArticles.filter(a =>
+        (all || seen.has(a.title) || seenIds.has(String(a.id || ""))) &&
         (!cat || getCategory(a) === cat) &&
         (!q || (a.title + " " + getText(a))
           .toLowerCase().includes(q))
       );
 
+      $("archiveCount").textContent = `${matches.length} תוצאות`;
       if (!matches.length) {
-        list.textContent = "אין עובדות מתאימות בארכיון.";
+        list.textContent = "אין פריטים מתאימים בארכיון.";
         return;
       }
 
-      for (const a of matches) {
+      for (const a of matches.slice(0,archiveLimit)) {
         const details = document.createElement("details");
         details.style.cssText =
           "padding:15px 0;border-bottom:1px solid #ddd";
@@ -1401,7 +1458,7 @@ window.addEventListener("appinstalled", () => {
 
         details.append(title, category);
 
-        const image = safeUrl(a.image);
+        const image = articleImage(a);
 
         if (image) {
           const img = document.createElement("img");
@@ -1415,7 +1472,8 @@ window.addEventListener("appinstalled", () => {
         }
 
         const body = document.createElement("p");
-        body.textContent = getText(a);
+        body.textContent = fullParagraphs(a).join("\n\n") || getText(a);
+        details.addEventListener("toggle",() => { if (details.open) saveHistory(a); });
         body.style.cssText =
           "line-height:1.9;white-space:pre-line";
 
@@ -1439,6 +1497,17 @@ window.addEventListener("appinstalled", () => {
 
         list.append(details);
       }
+      if (matches.length > archiveLimit) {
+        const more = document.createElement("button");
+        more.textContent = "פריטים נוספים";
+        more.addEventListener("click",() => {
+          archiveLimit += 25;
+          drawArchive();
+          const next = list.querySelectorAll("summary")[archiveLimit-25];
+          next?.focus();
+        });
+        list.append(more);
+      }
     }
 
     for (const key of interestKeys) {
@@ -1457,23 +1526,8 @@ window.addEventListener("appinstalled", () => {
       $("archiveList").textContent = "טוען ארכיון...";
 
       try {
-        const response = await fetch(
-          "./content/articles.json",
-          {cache: "no-store"}
-        );
-
-        if (!response.ok) throw new Error("LOAD");
-
-        const data = await response.json();
-
-        archiveArticles = [
-          ...(data.articles || []),
-          ...(data.reserve || [])
-        ].filter(a =>
-          seen.has(a.title) ||
-          seenIds.has(String(a.id || ""))
-        ).reverse();
-
+        archiveArticles = [...await loadLibrary()].reverse();
+        archiveLimit = 25;
         drawArchive();
       } catch {
         $("archiveList").textContent =
@@ -1482,13 +1536,14 @@ window.addEventListener("appinstalled", () => {
     });
 
     $("archiveSearch").addEventListener(
-      "input", drawArchive
+      "input", resetArchive
     );
 
     $("archiveCategory").addEventListener(
-      "change", drawArchive
+      "change", resetArchive
     );
 
+    $("archiveScope").addEventListener("change",resetArchive);
     $("closeArchive").addEventListener("click", () => {
       archiveView.hidden = true;
       document.querySelector(".actions").hidden = false;

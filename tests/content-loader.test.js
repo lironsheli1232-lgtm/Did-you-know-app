@@ -133,3 +133,11 @@ test("handles an empty shared database", () => {
   assert.equal(result.selectedCount, 0);
   assert.equal(result.hasEnoughArticles, false);
 });
+
+test("accepts a sourced short fact without a selected image", () => {
+  const fact = {...article("short"),body:[],fact:"עובדה קצרה"};
+  delete fact.image;
+  assert.equal(loader.validateArticle(fact),true);
+  delete fact.fact;
+  assert.equal(loader.validateArticle(fact),false);
+});

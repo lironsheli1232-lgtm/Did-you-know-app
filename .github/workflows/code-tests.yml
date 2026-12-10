@@ -37,7 +37,7 @@ jobs:
         run: |
           node --check content-loader.js
           node --check tests/content-loader.test.js
-          node --test tests/personalization.test.js tests/content-loader.test.js
+          node --test tests/*.test.js tests/*.test.mjs
 
 
       - name: Run offline integration checks

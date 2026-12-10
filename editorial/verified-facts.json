@@ -1,0 +1,2754 @@
+[
+  {
+    "topic": "Optical fibre",
+    "category": "science",
+    "title": "איך אור נשאר בתוך סיב אופטי?",
+    "fact": "בסיב אופטי האור מונחה לאורך ליבה שקופה, בזכות ההבדל בין מקדם השבירה של הליבה לזה של המעטפת. כך אפשר להעביר אותות גם לאורך סיב שאינו ישר.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1387338390"
+    ],
+    "evidence": {
+      "sourceRevision": 1387338390,
+      "anchor": "total internal reflection",
+      "title": "Optical fiber",
+      "excerpt": "ial with a lower index of refraction. Light is kept in the core by the phenomenon of total internal reflection which causes the fiber to act as a waveguide. Fibers that support many propagation paths or transverse modes are called multi-mod",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Quartz clock",
+    "category": "science",
+    "title": "הגביש שנותן לשעון קצב",
+    "fact": "שעון קוורץ נעזר במתנד שמבוסס על גביש קוורץ. המעגל סופר תנודות בתדירות קבועה ומתרגם אותן לקצב שממנו אפשר למדוד שניות.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1356301729"
+    ],
+    "evidence": {
+      "sourceRevision": 1356301729,
+      "anchor": "oscillator",
+      "title": "Quartz clock",
+      "excerpt": "Quartz clocks and quartz watches are timepieces that use an electronic oscillator regulated by a quartz crystal to keep time. The crystal oscillator, controlled by the resonant mechanical vibrations of the quart",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Polarized 3D system",
+    "category": "science",
+    "title": "שתי תמונות על אותו מסך",
+    "fact": "בקולנוע תלת־ממדי מקוטב, כל עדשה במשקפיים מעבירה תמונה שקוטבה בצורה שונה. כל עין רואה זווית מעט אחרת, והמוח משתמש בהבדל כדי לחוש עומק.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1385296661"
+    ],
+    "evidence": {
+      "sourceRevision": 1385296661,
+      "anchor": "polarized light",
+      "title": "Polarized 3D system",
+      "excerpt": "Using polarized light to create a 3D image Circularly polarized 3D glasses in front of an LCD (Liquid Crystal Display) tablet with a quarter-wave retar",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Hydrogen fuel cell",
+    "category": "science",
+    "title": "כשהחשמל נוצר בתגובה כימית",
+    "fact": "תא דלק מימני מפיק חשמל מתגובה אלקטרוכימית בין מימן לחמצן. בתא עצמו נוצרים גם מים וחום, ולכן כדאי להבחין בין פליטות התא לבין האופן שבו המימן הופק.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1389723727"
+    ],
+    "evidence": {
+      "sourceRevision": 1389723727,
+      "anchor": "electrochemical",
+      "title": "Fuel cell",
+      "excerpt": "A fuel cell is an electrochemical cell that converts the chemical energy of a fuel (often hydrogen) and an oxidizing agent (often oxygen) into electricity through ",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Piezoelectricity",
+    "category": "science",
+    "title": "מתח חשמלי מלחיצה",
+    "fact": "בחומרים פיאזואלקטריים מסוימים, לחץ מכני יוצר הפרש מטען חשמלי. קיימת גם התופעה ההפוכה: הפעלת שדה חשמלי יכולה לעוות מעט את החומר.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390542987"
+    ],
+    "evidence": {
+      "sourceRevision": 1390542987,
+      "anchor": "mechanical stress",
+      "title": "Piezoelectricity",
+      "excerpt": "and biological matter such as bone, DNA, and various proteins—in response to applied mechanical stress. The piezoelectric effect results from the linear electromechanical interaction between the mechanical and electrical states in c",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Superconductivity",
+    "category": "science",
+    "title": "מוליכות בלי התנגדות",
+    "fact": "מתחת לטמפרטורה קריטית, חומרים מוליכי־על יכולים להוליך זרם ללא התנגדות חשמלית. הם גם דוחים שדה מגנטי מתוך החומר בתנאים המתאימים, תופעה הקרויה אפקט מייסנר.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390699964"
+    ],
+    "evidence": {
+      "sourceRevision": 1390699964,
+      "anchor": "Meissner effect",
+      "title": "Superconductivity",
+      "excerpt": "nomenon which can only be explained by quantum mechanics. It is characterized by the Meissner effect, the complete cancellation of the magnetic field in the interior of the superconductor during its transitions into the supercondu",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Tyndall effect",
+    "category": "science",
+    "title": "אלומת אור בתוך הנוזל",
+    "fact": "אפקט טינדל הוא פיזור אור על ידי חלקיקים זעירים בתערובת. הפיזור מסביר מדוע אפשר לראות את נתיב האלומה מהצד, גם כשהנוזל נראה כמעט שקוף.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390049894"
+    ],
+    "evidence": {
+      "sourceRevision": 1390049894,
+      "anchor": "light scattering",
+      "title": "Tyndall effect",
+      "excerpt": "The Tyndall effect is light scattering by particles in a colloid such as a very fine suspension (a sol). Also known as Tyndall scattering, it is similar to Rayleigh sca",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "QR code",
+    "category": "science",
+    "title": "מדוע קוד מרובע שורד כתם?",
+    "fact": "בקוד QR יש מידע עודף לתיקון שגיאות. סורק יכול לשחזר מידע גם כשחלק מהקוד מוסתר, כל עוד הנזק אינו חורג ממה שרמת התיקון מאפשרת.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390061805"
+    ],
+    "evidence": {
+      "sourceRevision": 1390061805,
+      "anchor": "error correction",
+      "title": "QR code",
+      "excerpt": " corners, readable by imaging devices like cameras, and processed using Reed–Solomon error correction until the image can be appropriately interpreted. The required data is then extracted from patterns that are present in both the ",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Near-field communication",
+    "category": "science",
+    "title": "מה מיוחד בהצמדת הטלפון?",
+    "fact": "NFC היא תקשורת אלחוטית בטווח קצר מאוד. הקרבה מאפשרת גם לטלפון לקרוא תג תואם פסיבי, בלי שהתג יזדקק לסוללה משלו.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390200707"
+    ],
+    "evidence": {
+      "sourceRevision": 1390200707,
+      "anchor": "short-range",
+      "title": "Near-field communication",
+      "excerpt": "smission, as well as Bluetooth and wireless technology. Design[edit] NFC is a set of short-range wireless technologies, typically requiring a separation of 10 cm (3+7⁄8 in) or less. NFC operates at 13.56 MHz on ISO/IEC 18000-3",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Phonograph",
+    "category": "science",
+    "title": "כשהקול נחרט בחומר",
+    "fact": "פונוגרף מקליט קול באמצעות חריץ שמייצג את תנודות הצליל. בזמן השמעה, מחט עוקבת אחר החריץ וממירה את תנועתה בחזרה לתנודות שיוצרות קול.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390651575"
+    ],
+    "evidence": {
+      "sourceRevision": 1390651575,
+      "anchor": "groove",
+      "title": "Phonograph",
+      "excerpt": "n waveforms are recorded as corresponding physical deviations of a helical or spiral groove engraved, etched, incised, or impressed into the surface of a rotating cylinder or disc, called a record. To recreate the sound, ",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Pinhole camera",
+    "category": "science",
+    "title": "תמונה בלי עדשה",
+    "fact": "מצלמת נקב יוצרת תמונה בעזרת חור קטן בתיבה חשוכה. קרניים מכל נקודה עוברות דרך החור אל הקיר שמולו, ולכן מתקבלת שם תמונה הפוכה.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1387625065"
+    ],
+    "evidence": {
+      "sourceRevision": 1387625065,
+      "anchor": "inverted image",
+      "title": "Pinhole camera",
+      "excerpt": "all hole in one side. Light from a scene passes through the aperture and projects an inverted image on the opposite side of the box, which is known as the camera obscura effect. The size of the images depends on the distance betw",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Legion of Merit",
+    "category": "history",
+    "title": "עיטור בארבע דרגות",
+    "fact": "עיטור לגיון ההצטיינות האמריקאי הוא עיטור צבאי שניתן גם לאנשי צבא ממדינות זרות. הוא יוצא דופן בכך שאפשר להעניק אותו בכמה דרגות.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1386184505"
+    ],
+    "evidence": {
+      "sourceRevision": 1386184505,
+      "anchor": "degrees",
+      "title": "Legion of Merit",
+      "excerpt": "edal of Honor), and the only United States military decoration that may be issued in degrees (much like an order of chivalry or certain orders of merit), although the degrees including a neck ribbon are only awarded to non",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Stereolithography",
+    "category": "science",
+    "title": "הדפסה שמתקשה באור",
+    "fact": "בסטריאוליתוגרפיה, אור מקשה שרף נוזלי בצורה מבוקרת. בנייה של שכבה אחר שכבה הופכת את הדגם הדיגיטלי לעצם תלת־ממדי.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1389643478"
+    ],
+    "evidence": {
+      "sourceRevision": 1389643478,
+      "anchor": "resin",
+      "title": "Stereolithography",
+      "excerpt": "also known as vat photopolymerisation, optical fabrication, photo-solidification, or resin printing) is a form of 3D printing technology used for creating models, prototypes, patterns, and production parts in a layer-by-",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Ferrofluid",
+    "category": "science",
+    "title": "נוזל שמגיב למגנט",
+    "fact": "פרונוזל מכיל חלקיקים מגנטיים זעירים המפוזרים בנוזל. הוא נשאר נוזלי, אבל שדה מגנטי יכול למשוך ולעצב אותו, למשל לצורת גבשושיות מחודדות.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1386919113"
+    ],
+    "evidence": {
+      "sourceRevision": 1386919113,
+      "anchor": "magnetic field",
+      "title": "Ferrofluid",
+      "excerpt": " colloidal mixture, forming a separate clump of magnetic dust when exposed to strong magnetic fields. The magnetic attraction of tiny nanoparticles is weak enough that the surfactant's van der Waals force is sufficient to prevent",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Water hammer",
+    "category": "science",
+    "title": "למה צינור דופק כשסוגרים ברז?",
+    "fact": "עצירה פתאומית של מים בצינור יכולה ליצור גל לחץ שנע לאורך הצינור. תופעת הלם המים נשמעת לפעמים כמכה, ובמערכות גדולות היא עלולה גם להזיק לציוד.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1376481548"
+    ],
+    "evidence": {
+      "sourceRevision": 1376481548,
+      "anchor": "pressure surge",
+      "title": "Hydraulic shock",
+      "excerpt": "Hydraulic shock (colloquial: water hammer; fluid hammer) is the pressure surge or wave caused when a fluid in motion is forced to stop or change direction suddenly. It is caused by the sudden momentum change ",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Reed switch",
+    "category": "science",
+    "title": "מתג שמופעל בלי מגע",
+    "fact": "במתג ריד, שדה מגנטי מפעיל זוג מגעים בתוך מעטפת. אפשר להצמיד מגנט לדלת ולהשתמש במתג כדי לזהות פתיחה בלי שמנגנון הדלת ייגע במתג.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1374761304"
+    ],
+    "evidence": {
+      "sourceRevision": 1374761304,
+      "anchor": "magnetic field",
+      "title": "Reed switch",
+      "excerpt": "The reed switch is an electromechanical switch operated by an applied magnetic field. It was invented in 1922 by professor Valentin Kovalenkov at the Petrograd Electrotechnical University, and later evolved at Bell",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Thermochromism",
+    "category": "science",
+    "title": "צבע שמספר על הטמפרטורה",
+    "fact": "חומרים תרמוכרומיים משנים צבע בתגובה לשינוי בטמפרטורה. בספל כזה, הנוזל החם מחמם תחילה את הדופן, ורק אז החומר שבציפוי משנה את מראהו.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1379439712"
+    ],
+    "evidence": {
+      "sourceRevision": 1379439712,
+      "anchor": "change color",
+      "title": "Thermochromism",
+      "excerpt": "Thermochromism is the property of substances to change color due to a change in temperature. A mood ring is an example of this property used in a consumer product, although thermochromism al",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Seahorse",
+    "category": "nature",
+    "title": "אצל סוסוני ים הזכר נושא את העוברים",
+    "fact": "נקבת סוסון הים מעבירה ביצים לכיס הדגירה של הזכר. העוברים מתפתחים בכיס, ובסוף תקופת ההתפתחות הזכר משחרר ממנו את הצאצאים.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1388151936"
+    ],
+    "evidence": {
+      "sourceRevision": 1388151936,
+      "anchor": "pouch",
+      "title": "Seahorse",
+      "excerpt": "l behavior § Seahorse Seahorse life-cycle The male seahorse is equipped with a brood pouch on the ventral, or front-facing, side of the tail. When mating, the female seahorse deposits up to 1,500 eggs in the male's pouch",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Arctic tern",
+    "category": "nature",
+    "title": "הציפור שנעה בין שני קצוות העולם",
+    "fact": "שחפית הקוטב מקננת בצפון הרחוק ונודדת עד לאזור אנטארקטיקה. המסלול השנתי שלה מחבר אזורים שבהם עונות הקיץ מתרחשות בזמנים הפוכים.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1383677899"
+    ],
+    "evidence": {
+      "sourceRevision": 1383677899,
+      "anchor": "Antarctic",
+      "title": "Arctic tern",
+      "excerpt": "ar as it migrates along a convoluted route from its northern breeding grounds to the Antarctic coast for the southern summer and back again about six months later. Recent studies have shown average annual round-trip lengths ",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Wombat",
+    "category": "nature",
+    "title": "גללים בצורת קובייה",
+    "fact": "וומבטים ידועים בגללים בעלי צורה קובייתית. הצורה נוצרת במעי, וקשורה לאופן שבו אזורים בעלי תכונות שונות בדופן מתכווצים סביב החומר המתייבש.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1388163887"
+    ],
+    "evidence": {
+      "sourceRevision": 1388163887,
+      "anchor": "cube",
+      "title": "Wombat",
+      "excerpt": "ences as minor inconveniences to be gone through or under. Wombats leave distinctive cube-shaped faeces. As wombats arrange these feces to mark territories and attract mates, it is believed that the cubic shape makes th",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Axolotl",
+    "category": "nature",
+    "title": "דו־חי ששומר על זימי הנעורים",
+    "fact": "האקסולוטל מגיע לבגרות מינית בלי לעבור את גלגול הגוף המלא שמאפיין דו־חיים רבים. לכן הוא שומר בבגרותו על זימים חיצוניים ונשאר במים.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1388982722"
+    ],
+    "evidence": {
+      "sourceRevision": 1388982722,
+      "anchor": "neoteny",
+      "title": "Axolotl",
+      "excerpt": "lotls retain their external gills when they mature into adulthood. This is a type of neoteny. Axolotls have wide heads and lidless eyes. Their limbs are underdeveloped and possess long, thin digits. Three pairs of external",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Platypus",
+    "category": "nature",
+    "title": "יונק שבוקע מביצה",
+    "fact": "הברווזן הוא יונק שמטיל ביצים. הצאצאים בוקעים מהן וניזונים מחלב, שמופרש דרך העור במקום דרך פטמות.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1385840908"
+    ],
+    "evidence": {
+      "sourceRevision": 1385840908,
+      "anchor": "egg-laying",
+      "title": "Platypus",
+      "excerpt": "chus anatinus), sometimes referred to as the duck-billed platypus, is a semiaquatic, egg-laying mammal endemic to eastern Australia, including Tasmania. The platypus is the sole living representative of the family Ornithorhyn",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Kingfisher",
+    "category": "nature",
+    "title": "צלילה אחרי דג",
+    "fact": "שלדגים רבים לוכדים דגים בצלילה מן האוויר, לעיתים אחרי תצפית מענף. למרות השם, משפחת השלדגיים כוללת גם מינים שניזונים מטרף שאינו דגים.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1378290105"
+    ],
+    "evidence": {
+      "sourceRevision": 1378290105,
+      "anchor": "fish",
+      "title": "Kingfisher",
+      "excerpt": "Kingfishers are a family, the Alcedinidae, of small to medium-sized, brightly coloured birds in the order Coraciiformes. They have a cosmo",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Termite",
+    "category": "nature",
+    "title": "קן שמאוורר גם בלי מאוורר",
+    "fact": "תלוליות של מיני טרמיטים מסוימים כוללות תעלות שמאפשרות חילופי אוויר עם הסביבה. המבנה מסייע לווסת את התנאים במושבה בלי שכל הטרמיטים יחיו בתוך החלק שנראה מעל הקרקע.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390721145"
+    ],
+    "evidence": {
+      "sourceRevision": 1390721145,
+      "anchor": "mound",
+      "title": "Termite",
+      "excerpt": "t cycling, plant growth, and consequently surrounding biodiversity through the large mounds constructed by certain species. Termites have several impacts on humans, both positive and negative. They are a delicacy in the ",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Leafcutter ant",
+    "category": "nature",
+    "title": "חקלאות מתחת לאדמה",
+    "fact": "נמלים גוזרות עלים מביאות חלקי צמחים לקן ומשתמשות בהם כמצע לגידול פטרייה. הפטרייה היא מרכיב מזון חשוב למושבה, ועלים טריים הם חומר הגלם שלה.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1388129188"
+    ],
+    "evidence": {
+      "sourceRevision": 1388129188,
+      "anchor": "fung",
+      "title": "Leafcutter ant",
+      "excerpt": "Leafcutter ants are several species of fungus-growing ants that share the behaviour of cutting leaves which they carry back to their nests to farm fungus. Next to humans, le",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Venus flytrap",
+    "category": "nature",
+    "title": "הצמח שסוגר מלכודת בהדרגה",
+    "fact": "מלכודת של דיונאת הזבובים נסגרת בעקבות גירוי חוזר של שערות חישה בתוך העלה. המנגנון מפחית את הסיכוי לסגירה בעקבות מגע בודד, למשל של טיפת גשם.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1386905518"
+    ],
+    "evidence": {
+      "sourceRevision": 1386905518,
+      "anchor": "trigger hairs",
+      "title": "Venus flytrap",
+      "excerpt": "m the prey's movements ultimately trigger the \"jaws\" to shut via tiny hairs (called \"trigger hairs\" or \"sensitive hairs\") on their inner surfaces. Additionally, when an insect or spider touches one of these hairs, the trap prepa",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Bombardier beetle",
+    "category": "nature",
+    "title": "איך חיפושית מגינה על עצמה בהתזה?",
+    "fact": "חיפושיות מפציצות מתיזות תערובת תגובתית לעבר איום. חומרים שאוחסנו בבלוטות מתערבבים ומגיבים בתא ייעודי, והתגובה יוצרת התזה חמה.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1386180804"
+    ],
+    "evidence": {
+      "sourceRevision": 1386180804,
+      "anchor": "chemical reaction",
+      "title": "Bombardier beetle",
+      "excerpt": " some of the catalases that exist in most cells make the process more efficient. The chemical reaction produces heat and pressure, and some beetles exploit the latter to push out the chemicals onto the skin; this is the case in the ",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Wood frog",
+    "category": "nature",
+    "title": "הצפרדע ששורדת קרח בגוף",
+    "fact": "צפרדע היער מסוגלת לשרוד כשחלק מנוזלי גופה קופאים. חומרים כמו גלוקוז מסייעים להגן על התאים במהלך הקיפאון עד שמזג האוויר מתחמם.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1388750055"
+    ],
+    "evidence": {
+      "sourceRevision": 1388750055,
+      "anchor": "freezing",
+      "title": "Wood frog",
+      "excerpt": "ormancy close to the surface in soil and/or leaf litter, wood frogs can tolerate the freezing of their blood and other tissues. Urea is accumulated in tissues in preparation for overwintering, and liver glycogen is converte",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Portuguese man o' war",
+    "category": "nature",
+    "title": "היצור הצף שהוא מושבה",
+    "fact": "אניית הקרב הפורטוגלית נראית כמו מדוזה אחת, אבל היא מושבה של יחידות המחוברות זו לזו. היחידות מתמחות בתפקידים כמו ציפה, רבייה ולכידת מזון.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390659013"
+    ],
+    "evidence": {
+      "sourceRevision": 1390659013,
+      "anchor": "colonial",
+      "title": "Portuguese man o' war",
+      "excerpt": "the Portuguese man o' war is in fact a siphonophore. Like all siphonophores, it is a colonial organism, made up of many smaller units called zooids. Although they are morphologically quite different, all of the zooids in a ",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Coral bleaching",
+    "category": "nature",
+    "title": "מה נעלם כשהאלמוג מלבין?",
+    "fact": "בתנאי עקה, למשל כשהמים חמים מדי, אלמוגים עלולים לאבד את האצות הסימביונטיות שבתוכם ולהלבין. אלמוג מולבן עדיין יכול להיות חי, אך הוא איבד מקור אנרגיה חשוב.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390412456"
+    ],
+    "evidence": {
+      "sourceRevision": 1390412456,
+      "anchor": "symbiotic",
+      "title": "Coral bleaching",
+      "excerpt": "Coral bleaching is the process where corals become white due to loss of symbiotic algae and photosynthetic pigments. This loss of pigment can be caused by various stressors, such as changes in water temperature,",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Diatom",
+    "category": "nature",
+    "title": "אצות עם קירות עשויי צורן",
+    "fact": "צורניות הן אצות מיקרוסקופיות שמעטפת התא של רבות מהן בנויה מחומר צורני. למעטפות יש צורות ודגמים עדינים, שאפשר להבחין בהם במיקרוסקופ.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390413371"
+    ],
+    "evidence": {
+      "sourceRevision": 1390413371,
+      "anchor": "silica",
+      "title": "Diatom",
+      "excerpt": "ed. The unique feature of diatoms is that they are surrounded by a cell wall made of silica (hydrated silicon dioxide), called a frustule. These frustules produce structural coloration, prompting them to be described as \"",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Mantis shrimp",
+    "category": "nature",
+    "title": "מכה שיוצרת בועת קוויטציה",
+    "fact": "סרטני גמל־שלמה מסוימים מכים בטרף בתנועה מהירה מאוד. התנועה יכולה ליצור במים בועות קוויטציה, וקריסתן מוסיפה פגיעה לצד המכה עצמה.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390688702"
+    ],
+    "evidence": {
+      "sourceRevision": 1390688702,
+      "anchor": "cavitation",
+      "title": "Mantis shrimp",
+      "excerpt": "-filled bubbles in the water between the appendage and the striking surface—known as cavitation bubbles. The collapse of these cavitation bubbles produces measurable forces on their prey in addition to the instantaneous force",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Pando (tree)",
+    "category": "nature",
+    "title": "יער גזעים עם מערכת שורשים משותפת",
+    "fact": "פאנדו ביוטה הוא מושבה של צפצפות רעדניות. הגזעים נראים כמו עצים נפרדים, אולם הם חלק ממערכת שורשים משותפת של אותו שיבוט.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1389482194"
+    ],
+    "evidence": {
+      "sourceRevision": 1389482194,
+      "anchor": "root system",
+      "title": "Pando (tree)",
+      "excerpt": "individual trees but are genetically identical parts of a single tree connected by a root system that spans 42.8 ha (106 acres). As a multi-stem tree, Pando is the world's largest tree by measures of weight, landmass and speci",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Mycorrhiza",
+    "category": "nature",
+    "title": "שותפות שנמצאת בשורש",
+    "fact": "מיקוריזה היא שותפות בין פטרייה לשורש צמח. במקרים רבים הפטרייה מסייעת לצמח בקליטת חומרי הזנה, ובתמורה הצמח מספק לה תרכובות פחמן.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1383329194"
+    ],
+    "evidence": {
+      "sourceRevision": 1383329194,
+      "anchor": "symbiotic",
+      "title": "Mycorrhiza",
+      "excerpt": " 'fungus' and ῥίζα (rhíza) 'root'; pl. mycorrhizae, mycorrhiza, or mycorrhizas) is a symbiotic association between a fungus and a plant, in which fungal hyphae and plant roots become interconnected and form an interface on t",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Synchronous rotation",
+    "category": "space",
+    "title": "למה רואים כמעט תמיד אותו צד של הירח?",
+    "fact": "זמן הסיבוב של הירח סביב צירו שווה בקירוב לזמן ההקפה שלו סביב כדור הארץ. לכן אותו צד פונה אלינו רוב הזמן, אף שהירח ממשיך להסתובב.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1386821020"
+    ],
+    "evidence": {
+      "sourceRevision": 1386821020,
+      "anchor": "Tidal locking",
+      "title": "Tidal locking",
+      "excerpt": "Tidal locking between a pair of co-orbiting astronomical bodies occurs when one of the bodies reaches a state where there is no longer any net ",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Olympus Mons",
+    "category": "space",
+    "title": "הר הגעש הענק של מאדים",
+    "fact": "אולימפוס מונס הוא הר געש עצום על מאדים. הוא מסוג מגן, ולכן במקום פסגה צרה ותלולה הוא משתרע על שטח גדול בשיפועים מתונים יחסית.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1389550128"
+    ],
+    "evidence": {
+      "sourceRevision": 1389550128,
+      "anchor": "shield volcano",
+      "title": "Olympus Mons",
+      "excerpt": "Olympus Mons (; Latin for 'Mount Olympus') is a large shield volcano on Mars. As measured by the Mars Orbiter Laser Altimeter (MOLA), it is 21.287 kilometres (69,840 ft) high, about 2.5 times the el",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Enceladus",
+    "category": "space",
+    "title": "סילונים של קרח מהירח של שבתאי",
+    "fact": "באזור הקוטב הדרומי של אנקלדוס נצפו סילונים עשירים באדי מים ובחלקיקי קרח. התצפיות בסילונים הן חלק מהראיות לקיומו של אוקיינוס מתחת לפני הירח.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390644606"
+    ],
+    "evidence": {
+      "sourceRevision": 1390644606,
+      "anchor": "Water Vapor",
+      "title": "Enceladus",
+      "excerpt": ". S2CID 42050327. 1 2 3 Hansen, Candice J.; Esposito, L.; et al. (2006). \"Enceladus' Water Vapor Plume\". Science. 311 (5766): 1422–5. Bibcode:2006Sci...311.1422H. doi:10.1126/science.1121254. PMID 16527971. S2CID 2954801. 1 2 ",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Europa (moon)",
+    "category": "space",
+    "title": "האוקיינוס החבוי באירופה",
+    "fact": "אירופה, אחד מירחי צדק, מכוסה קרח. כמה סוגי מדידות תומכים באפשרות שמתחת למעטפת הקפואה יש אוקיינוס של מים נוזליים.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390517207"
+    ],
+    "evidence": {
+      "sourceRevision": 1390517207,
+      "anchor": "ocean",
+      "title": "Europa (moon)",
+      "excerpt": "the Solar System. The apparent youth and smoothness of the surface is due to a water ocean beneath the surface, which could conceivably harbor extraterrestrial life. The predominant model suggests that heat from tidal fl",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Venus",
+    "category": "space",
+    "title": "יום סיבוב ארוך משנה",
+    "fact": "לנוגה דרוש יותר זמן להשלים סיבוב סביב צירו מאשר להקיף את השמש. זו השוואה בין תקופת הסיבוב ביחס לכוכבים ובין השנה של נוגה.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390698773"
+    ],
+    "evidence": {
+      "sourceRevision": 1390698773,
+      "anchor": "rotation period",
+      "title": "Venus",
+      "excerpt": "3 g/cmSurface gravity8.87 m/s (0.904 g0)Escape velocity10.36 km/s (6.44 mi/s)Synodic rotation period−116.75 d (retrograde) 1 Venus solar daySidereal rotation period−243.0226 d (retrograde)Equatorial rotation velocity1.81 m/sAxial ",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Titan (moon)",
+    "category": "space",
+    "title": "אגמים של מתאן",
+    "fact": "על טיטאן, הירח הגדול של שבתאי, יש אגמים וימים של פחמימנים נוזליים, בעיקר מתאן ואתאן. בטמפרטורות השוררות שם, חומרים אלה יכולים להישאר נוזליים על פני השטח.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390572698"
+    ],
+    "evidence": {
+      "sourceRevision": 1390572698,
+      "anchor": "methane",
+      "title": "Titan (moon)",
+      "excerpt": "ssible cryovolcanoes have been found. The atmosphere of Titan is mainly nitrogen and methane; minor components lead to the formation of hydrocarbon clouds and heavy organonitrogen haze. Its climate, including wind and rain",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Great Red Spot",
+    "category": "space",
+    "title": "סערה שמוכרת דורות",
+    "fact": "הכתם האדום הגדול של צדק הוא סערה ענקית ומתמשכת. צורתו, גודלו וגונו משתנים, ולכן התמונות שלו מתקופות שונות אינן מציגות תמיד אותו כתם בדיוק.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390646883"
+    ],
+    "evidence": {
+      "sourceRevision": 1390646883,
+      "anchor": "storm",
+      "title": "Great Red Spot",
+      "excerpt": "e region in the atmosphere of the planet Jupiter, producing the largest anticyclonic storm in the Solar System. It is the most recognizable feature on Jupiter owing to its red-orange color, whose origin is due to a sunbu",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Rings of Saturn",
+    "category": "space",
+    "title": "טבעות שעשויות מהמון חתיכות",
+    "fact": "טבעות שבתאי מורכבות מחלקיקים רבים המקיפים את כוכב הלכת, בעיקר חלקיקי קרח עם חומר סלעי ואבק. הן נראות מרחוק כמשטח רציף, אבל אינן דיסקה מוצקה.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1385082993"
+    ],
+    "evidence": {
+      "sourceRevision": 1385082993,
+      "anchor": "water ice",
+      "title": "Rings of Saturn",
+      "excerpt": " planet, ranging from micrometers to meters in size, and are made almost entirely of water ice, with a trace component of rocky material. Though light reflected from the rings increases Saturn's apparent brightness, they are",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Neptune",
+    "category": "space",
+    "title": "כוכב לכת שנחזה בחישוב",
+    "fact": "קיומו של נפטון נחזה באמצעות חישובים של סטיות במסלול אורנוס. התצפית שזיהתה אותו ב־1846 נערכה אחרי שחישובים אלה הצביעו על האזור שבו כדאי לחפש.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390556573"
+    ],
+    "evidence": {
+      "sourceRevision": 1390556573,
+      "anchor": "Uranus",
+      "title": "Neptune",
+      "excerpt": " planet, and the densest giant planet. It is 17 times the mass of Earth. Compared to Uranus, its neighbouring ice giant, Neptune is slightly smaller, but more massive and dense. Being composed primarily of gases and liqui",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Ceres (dwarf planet)",
+    "category": "space",
+    "title": "כוכב לכת ננסי בין מאדים לצדק",
+    "fact": "קרס מקיף את השמש בחגורת האסטרואידים שבין מאדים לצדק. לאחר שהתגלה הוא תואר ככוכב לכת, ובהמשך סווג כאסטרואיד וככוכב לכת ננסי.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390260717"
+    ],
+    "evidence": {
+      "sourceRevision": 1390260717,
+      "anchor": "asteroid belt",
+      "title": "Ceres (dwarf planet)",
+      "excerpt": "Ceres (minor-planet number 1) is a dwarf planet in the main asteroid belt between the orbits of Mars and Jupiter. It was the first object identified in the asteroid belt, discovered on 1 January 1801 by ",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Gravitational lens",
+    "category": "space",
+    "title": "איך גלקסיה מכופפת אור?",
+    "fact": "מסה גדולה, למשל צביר גלקסיות, מעקמת את נתיב האור שמגיע מעצם רחוק יותר. לעיתים אותה גלקסיה מרוחקת נראית בכמה תמונות סביב העדשה הכבידתית.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1385305847"
+    ],
+    "evidence": {
+      "sourceRevision": 1385305847,
+      "anchor": "multiple images",
+      "title": "Gravitational lens",
+      "excerpt": "he light source as it would be seen if there were no lens, while white spots are the multiple images of the source (see Einstein ring). A gravitational lens is matter, such as a cluster of galaxies or a point particle, in sufficie",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Pulsar",
+    "category": "space",
+    "title": "מגדלור שמסתובב בחלל",
+    "fact": "פולסר הוא כוכב נייטרונים מסתובב שפולט אלומות קרינה. כשאלומה חולפת מול כדור הארץ אנחנו יכולים למדוד פעימה, כפי שרואים הבזק בכל פעם שאורו של מגדלור פונה אלינו.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390506478"
+    ],
+    "evidence": {
+      "sourceRevision": 1390506478,
+      "anchor": "neutron star",
+      "title": "Pulsar",
+      "excerpt": "A pulsar (pulsating star, on the model of quasar) is a highly magnetized rotating neutron star that emits beams of electromagnetic radiation out of its magnetic poles. This radiation can be observed only when a beam of emiss",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Solar eclipse",
+    "category": "space",
+    "title": "למה ליקוי חמה לא מתרחש בכל מולד ירח?",
+    "fact": "ליקוי חמה יכול לקרות כשהירח החדש עובר מול השמש. מסלול הירח נטוי ביחס למסלול כדור הארץ, ולכן ברוב חודשי השנה הירח עובר מעל השמש או מתחתיה בשמיים.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1385612665"
+    ],
+    "evidence": {
+      "sourceRevision": 1385612665,
+      "anchor": "orbital plane",
+      "title": "Solar eclipse",
+      "excerpt": "y every six months, during the eclipse season in its new moon phase, when the Moon's orbital plane is closest to the plane of Earth's orbit. In a total eclipse, the disk of the Sun is fully obscured by the Moon. In partial and a",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Escape velocity",
+    "category": "space",
+    "title": "המהירות הדרושה כדי לא לחזור",
+    "fact": "מהירות מילוט היא המהירות המזערית שגוף צריך בנקודה מסוימת כדי שיוכל להתרחק מכוח הכבידה בלי דחף נוסף. הערך תלוי במסה של הגוף שממנו יוצאים ובמרחק ממנו.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390130264"
+    ],
+    "evidence": {
+      "sourceRevision": 1390130264,
+      "anchor": "minimum speed",
+      "title": "Escape velocity",
+      "excerpt": "In celestial mechanics, escape velocity or escape speed is the minimum speed needed for an object to escape from contact with or orbit of a primary body, assuming: Ballistic trajectory – no other forces are",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Hill sphere",
+    "category": "space",
+    "title": "עד היכן מגיע השלטון הכבידתי של כוכב לכת?",
+    "fact": "ספירת היל מתארת בקירוב אזור שבו כוכב לכת יכול להחזיק לוויינים מול השפעת הכבידה של גוף גדול יותר, כמו השמש. היא משמשת נקודת מוצא להבנת מסלולי ירחים.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1389885038"
+    ],
+    "evidence": {
+      "sourceRevision": 1389885038,
+      "anchor": "gravitational",
+      "title": "Hill sphere",
+      "excerpt": "In celestial mechanics, the Hill sphere is a common model for the calculation of a gravitational sphere of influence. It is the most commonly used model to calculate the spatial extent of gravitational influence of an astronom",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Kármán line",
+    "category": "space",
+    "title": "הגבול המקובל בין האטמוספרה לחלל",
+    "fact": "קו קרמן מוגדר בדרך כלל בגובה מאה קילומטרים מעל פני הים. האטמוספרה אינה נגמרת שם בבת אחת, ולכן מדובר בגבול מוסכמי ולא בשכבה חדה.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390650497"
+    ],
+    "evidence": {
+      "sourceRevision": 1390650497,
+      "anchor": "100",
+      "title": "Kármán line",
+      "excerpt": "I (Fédération aéronautique internationale) defines the Kármán line at an altitude of 100 kilometres (54 nautical miles; 62 miles; 328,084 feet) above mean sea level. While named after Theodore von Kármán, who calculate",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Zodiacal light",
+    "category": "space",
+    "title": "אור השחר שיכול להופיע גם בלילה",
+    "fact": "אור גלגל המזלות הוא זוהר חלש שנוצר מפיזור אור שמש על חלקיקי אבק במערכת השמש. בתנאי חושך טובים הוא נראה לפעמים כיתד אור לפני הזריחה או אחרי השקיעה.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1389657066"
+    ],
+    "evidence": {
+      "sourceRevision": 1389657066,
+      "anchor": "dust",
+      "title": "Zodiacal light",
+      "excerpt": "seen before sunrise) is a faint glow of diffuse sunlight scattered by interplanetary dust. Brighter around the Sun, it appears in a particularly dark night sky to extend from the Sun's direction in a roughly triangular ",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Solar sail",
+    "category": "space",
+    "title": "החללית שמפליגה על אור",
+    "fact": "מפרש שמש נעזר בלחץ שמפעילה קרינת השמש על משטח גדול ומחזיר אור. הדחף קטן, אך אפשר לצבור שינוי במהירות לאורך זמן בלי לשרוף דלק לשם כך.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1388642373"
+    ],
+    "evidence": {
+      "sourceRevision": 1388642373,
+      "anchor": "radiation pressure",
+      "title": "Solar sail",
+      "excerpt": "ghtsails, light sails, and photon sails) are a method of spacecraft propulsion using radiation pressure exerted by sunlight on large surfaces. A number of spaceflight missions to test solar propulsion and navigation have been propose",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Rosetta Stone",
+    "category": "history",
+    "title": "צו אחד בשלושה כתבים",
+    "fact": "אבן רוזטה נושאת נוסחים של אותו צו בכתב חרטומים, בכתב דמוטי וביוונית עתיקה. ההשוואה ליוונית סייעה לחוקרים לפענח את כתב החרטומים המצרי.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390210511"
+    ],
+    "evidence": {
+      "sourceRevision": 1390210511,
+      "anchor": "Demotic",
+      "title": "Rosetta Stone",
+      "excerpt": "V Epiphanes. The top and middle texts are in Ancient Egyptian using hieroglyphic and Demotic scripts, respectively, while the bottom is in Ancient Greek. The decree has only minor differences across the three versions, mak",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Great Fire of London",
+    "category": "history",
+    "title": "אש ששינתה את לונדון",
+    "fact": "השרפה הגדולה של לונדון החלה בספטמבר 1666 במאפייה בפודינג ליין. היא החריבה חלקים נרחבים מהעיר, והבנייה מחדש שינתה את מראה הרחובות והבניינים.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1388482073"
+    ],
+    "evidence": {
+      "sourceRevision": 1388482073,
+      "anchor": "Pudding Lane",
+      "title": "Great Fire of London",
+      "excerpt": "lthough some historians have challenged this belief. The fire started in a bakery in Pudding Lane shortly after midnight on Sunday 2 September and spread rapidly. The main firefighting technique of the time was the creation of ",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Panama Canal",
+    "category": "history",
+    "title": "הספינות שעולות על ההר",
+    "fact": "בתעלת פנמה, תאי שיט מעלים ספינות לגובה אגם גאטון ואז מורידים אותן בחזרה לגובה הים. כך המעבר נעזר באגם מלאכותי במקום להיות תעלה שטוחה לכל אורכו.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1389142235"
+    ],
+    "evidence": {
+      "sourceRevision": 1389142235,
+      "anchor": "Gatun Lake",
+      "title": "Panama Canal",
+      "excerpt": "between the Atlantic Ocean and the Pacific Ocean. Locks at each end lift ships up to Gatun Lake, an artificial fresh water lake 26 meters (85 ft) above sea level, created by damming the Chagres River and Lake Alajuela to redu",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Potala Palace",
+    "category": "history",
+    "title": "הארמון שנבנה מעל להסה",
+    "fact": "ארמון פוטאלה שימש מעון לדלאי לאמה בלהסה. המתחם כולל את הארמון הלבן ואת הארמון האדום, ששימשו לתפקידים שונים בחיי השלטון והדת.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1388900357"
+    ],
+    "evidence": {
+      "sourceRevision": 1388900357,
+      "anchor": "White Palace",
+      "title": "Potala Palace",
+      "excerpt": "svara, or Chenrezi. The Dalai Lama and his government moved into the Potrang Karpo ('White Palace') in 1649. The Potala was used as a winter palace by the Dalai Lama from that time. Construction lasted until 1694, some twelve y",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Sutton Hoo",
+    "category": "history",
+    "title": "קבר בצורת ספינה",
+    "fact": "בסאטון הו שבאנגליה נמצא קבר אנגלו־סקסי שהוטמן בתוך ספינה. עץ הספינה התפרק ברובו, אבל העקבות שהותיר בקרקע והחפצים שנקברו בה סיפקו עדות למבנה ולקבורה.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1387054649"
+    ],
+    "evidence": {
+      "sourceRevision": 1387054649,
+      "anchor": "ship burial",
+      "title": "Sutton Hoo",
+      "excerpt": "chaeologists have excavated the site since the discovery of a previously undisturbed ship burial containing a wealth of artifacts in 1938. Sutton Hoo illuminates the culture of the Anglo-Saxons during a period that lacks histo",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Pompeii",
+    "category": "history",
+    "title": "עיר שנקברה תחת אפר",
+    "fact": "בשנת 79 לספירה התפרץ וזוב וכיסה את פומפיי בחומר געשי. הכיסוי קבר מבנים וחפצים, ושימר פרטים רבים מחיי העיר הרומית שנחשפו בחפירות.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1389967946"
+    ],
+    "evidence": {
+      "sourceRevision": 1389967946,
+      "anchor": "79 AD",
+      "title": "Pompeii",
+      "excerpt": "to 6 m (13 to 20 ft) of volcanic ash and pumice in the eruption of Mount Vesuvius in 79 AD. Largely preserved under the ash, Pompeii offers a snapshot of Roman life, frozen at the moment it was buried, as well as insight",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Year Without a Summer",
+    "category": "history",
+    "title": "השנה שבה הקיץ לא הגיע",
+    "fact": "בשנת 1816 אירעו בכמה אזורים בעולם תנאי קיץ קרים ויבולים נפגעו. אחד הגורמים המרכזיים היה התפרצות טמבורה בשנה הקודמת, שפלטה לאטמוספרה חומר שהשפיע על האקלים.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1388044651"
+    ],
+    "evidence": {
+      "sourceRevision": 1388044651,
+      "anchor": "Tambora",
+      "title": "Year Without a Summer",
+      "excerpt": "ly was predominantly a volcanic winter event caused by the massive eruption of Mount Tambora in the Dutch East Indies (modern-day Indonesia) in April 1815. This eruption was the largest in at least 1,300 years (after the h",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Roman concrete",
+    "category": "history",
+    "title": "החומר שבנה נמלים עתיקים",
+    "fact": "רומאים יצרו בטון מתערובות שכללו סיד ואפר געשי. סוגים מסוימים אפשרו לבנות מבנים בסביבה ימית, ושרידים של חלק מהם שרדו עד ימינו.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1389393634"
+    ],
+    "evidence": {
+      "sourceRevision": 1389393634,
+      "anchor": "volcanic ash",
+      "title": "Roman concrete",
+      "excerpt": "es. Analysis of the material piles showed that builders had mixed quicklime with dry volcanic ash before adding water. This provided archaeological evidence for hot mixing, a technique previously inferred from the composition o",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Terracotta Army",
+    "category": "history",
+    "title": "צבא חרס שנקבר ליד קיסר",
+    "fact": "צבא הטרקוטה הוא אוסף דמויות חרס שנקבר לצד מתחם הקבר של צ'ין שה־חואנג, הקיסר הראשון של סין המאוחדת. הוא כולל לוחמים, סוסים ומרכבות.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1384682282"
+    ],
+    "evidence": {
+      "sourceRevision": 1384682282,
+      "anchor": "Qin Shi Huang",
+      "title": "Terracotta Army",
+      "excerpt": "The Terracotta Army is a collection of terracotta sculptures depicting the armies of Qin Shi Huang, the first emperor of China. It is a form of funerary art buried with the emperor in 210–209 BCE in his mausoleum with the purpos",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Nazca lines",
+    "category": "history",
+    "title": "ציורים בגודל של שדה",
+    "fact": "בקווי נסקה שבפרו, היוצרים הסירו חלוקים כהים כדי לחשוף קרקע בהירה מתחתם. הניגוד יצר קווים ודמויות ענק, ובהן צורות של בעלי חיים.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1389784291"
+    ],
+    "evidence": {
+      "sourceRevision": 1389784291,
+      "anchor": "pebbles",
+      "title": "Nazca lines",
+      "excerpt": "0 AD by people making depressions or shallow incisions in the desert floor, removing pebbles and leaving different-colored dirt exposed. There are two major phases of the Nazca lines, Paracas phase, from 400 to 200 BC, and",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Operation Mincemeat",
+    "category": "history",
+    "title": "מסמכים מזויפים על חוף ספרד",
+    "fact": "במלחמת העולם השנייה ניסו הבריטים להטעות את גרמניה לגבי יעד פלישה באירופה. במבצע קציצה נעשה שימוש במסמכים מזויפים שנישאו על גופה שהושארה ליד חופי ספרד.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390373668"
+    ],
+    "evidence": {
+      "sourceRevision": 1390373668,
+      "anchor": "Spain",
+      "title": "Operation Mincemeat",
+      "excerpt": "ean, General Dwight D. Eisenhower, the body was transported to the southern coast of Spain by submarine and released close to shore, where it was picked up the following morning by a Spanish fisherman. The nominally neut",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Baarle-Hertog",
+    "category": "history",
+    "title": "הגבול שעובר בתוך רחובות ובתים",
+    "fact": "בבארלה קיימות מובלעות בלגיות בתוך הולנד ומובלעות הולנדיות בתוך חלק מהן. קווי הגבול חוצים רחובות ואפילו בניינים, ומשקפים הסדרי בעלות היסטוריים.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1375646116"
+    ],
+    "evidence": {
+      "sourceRevision": 1375646116,
+      "anchor": "enclave",
+      "title": "Baarle-Hertog",
+      "excerpt": "(2.89 square miles). Geography[edit] Border with Baarle-Nassau[edit] Map showing the enclaves of Baarle-Hertog Baarle-Hertog is noted for its complicated borders with Baarle-Nassau, Netherlands. The border's complexity res",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Zanzibar Revolution",
+    "category": "history",
+    "title": "המהפכה ששינתה את זנזיבר",
+    "fact": "בינואר 1964 הופל הסולטאן של זנזיבר במהפכה. בהמשך אותה שנה זנזיבר התאחדה עם טנגניקה, והאיחוד קיבל את השם טנזניה.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1388111715"
+    ],
+    "evidence": {
+      "sourceRevision": 1388111715,
+      "anchor": "Tanganyika",
+      "title": "Zanzibar Revolution",
+      "excerpt": " an ethnically diverse state consisting of a number of islands off the east coast of Tanganyika. Formally separated from German East Africa in 1890, it had become fully independent in 1963, with responsibility for its own def",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Lascaux",
+    "category": "history",
+    "title": "אמנות קדומה במערה בצרפת",
+    "fact": "מערת לאסקו מוכרת בזכות ציורי בעלי החיים שעל קירותיה. המערה המקורית נסגרה למבקרים כדי להגן על הציורים, ובהמשך הוקמו העתקים שאפשר לבקר בהם.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1388210324"
+    ],
+    "evidence": {
+      "sourceRevision": 1388210324,
+      "anchor": "replica",
+      "title": "Lascaux",
+      "excerpt": "ce 1963, as their condition was quickly deteriorating, but there are now a number of replicas.",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Chesapeake Bay impact crater",
+    "category": "history",
+    "title": "מכתש קבור מתחת למפרץ",
+    "fact": "מתחת לאזור מפרץ צ'ספיק נמצא מכתש פגיעה עתיק. חלק גדול ממנו קבור כיום במשקעים, ולכן צורתו אינה נראית על פני השטח כפי שנראה מכתש פתוח.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1389005670"
+    ],
+    "evidence": {
+      "sourceRevision": 1389005670,
+      "anchor": "crater",
+      "title": "Chesapeake Bay impact crater",
+      "excerpt": "The Chesapeake Bay impact crater is a buried impact crater, located beneath the mouth of the Chesapeake Bay, United States. It was formed by a bolide that struck ",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Rapa Nui National Park",
+    "category": "history",
+    "title": "איך פסלים עצומים הגיעו אל החוף?",
+    "fact": "באי הפסחא פזורים פסלי מואי, ורבים מהם נחצבו בסלע של מחצבת ראנו ראראקו. הפסלים הועברו ממנה למקומות שונים באי, לעיתים אל במות אבן ליד החוף.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1379659238"
+    ],
+    "evidence": {
+      "sourceRevision": 1379659238,
+      "anchor": "Rano Raraku",
+      "title": "Rapa Nui National Park",
+      "excerpt": " Hanga Roa and Mataveri International Airport, the ruins at Orongo and the quarry at Rano Raraku. It marks major ahus with moai. Geographically isolated, the island forms the eastern geographic and cultural boundary of Polynes",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Mohenjo-daro",
+    "category": "history",
+    "title": "עיר קדומה עם תעלות ניקוז",
+    "fact": "במוהנג'ו־דארו שבעמק האינדוס נחשפו תעלות ניקוז ומתקני רחצה. התשתיות מאפשרות לראות כיצד תכנון עירוני וטיפול במים השתלבו בעיר לפני אלפי שנים.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390303556"
+    ],
+    "evidence": {
+      "sourceRevision": 1390303556,
+      "anchor": "drainage",
+      "title": "Mohenjo-daro",
+      "excerpt": "h the excavations done so far, over 700 wells are present at Mohenjo-daro, alongside drainage and bathing systems. This number is unheard of when compared to other civilisations at the time, such as Egypt or Mesopotamia, an",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Shinto",
+    "category": "spirit",
+    "title": "שער שמסמן מקום מקודש",
+    "fact": "במסורת השינטו ביפן, שער טוריאי מסמן בדרך כלל כניסה למתחם מקודש. אפשר לפגוש שערים כאלה במקדשים, אך גם במקומות טבע שנחשבים בעלי משמעות דתית.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390314529"
+    ],
+    "evidence": {
+      "sourceRevision": 1390314529,
+      "anchor": "torii",
+      "title": "Shinto",
+      "excerpt": "Religion from Japan For other uses, see Shinto (disambiguation). The torii gateway to the Itsukushima Shrine in Hiroshima Prefecture, Japan, one of the most famous examples in the country. Torii mark the ",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Tibetan prayer flag",
+    "category": "spirit",
+    "title": "דגלי תפילה שתלויים ברוח",
+    "fact": "במסורות טיבטיות תולים דגלי תפילה צבעוניים שעליהם מודפסים סמלים ותפילות. לפי המסורת, הרוח נושאת את הברכות שמסמלים הדגלים אל הסביבה.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390358830"
+    ],
+    "evidence": {
+      "sourceRevision": 1390358830,
+      "anchor": "Wind",
+      "title": "Prayer flag",
+      "excerpt": "). Lung ta prayer flags hang along a mountain path in Nepal. Close-up of a Lung ta (\"Wind Horse\") prayer flag, Ladakh, India A Tibetan prayer flag is a colorful rectangular cloth, often found strung along trails and pea",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Labyrinth",
+    "category": "spirit",
+    "title": "שביל אחד במקום מבוך",
+    "fact": "במסורת של מבוכי הליכה המשמשים להתבוננות, יש בדרך כלל מסלול יחיד אל המרכז. ההולכים אינם נדרשים לפתור חידה או לבחור בין הסתעפויות; עצם ההליכה היא מוקד התרגול.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1374358255"
+    ],
+    "evidence": {
+      "sourceRevision": 1374358255,
+      "anchor": "unicursal",
+      "title": "Labyrinth",
+      "excerpt": "Cretan coins occasionally exhibit branching (multicursal) patterns, the single-path (unicursal) seven-course \"Classical\" design without branching or dead ends became associated with the Labyrinth on coins as early as 430 BC,",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Prayer wheel",
+    "category": "spirit",
+    "title": "גלגל תפילה מסתובב",
+    "fact": "במסורות בודהיסטיות טיבטיות משתמשים בגלגלי תפילה שבתוכם או עליהם כתובות מנטרות. סיבוב הגלגל נחשב במסורת לצורה של תפילה או דקלום.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1389084300"
+    ],
+    "evidence": {
+      "sourceRevision": 1389084300,
+      "anchor": "mantra",
+      "title": "Prayer wheel",
+      "excerpt": "are common in Tibet and areas where Tibetan culture is predominant. Traditionally, a mantra is written in Ranjana script or Tibetan script, on the outside of the wheel. The mantra Om mani padme hum is most commonly used, ",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Upanayana",
+    "category": "spirit",
+    "title": "טקס חניכה וחוט מקודש",
+    "fact": "אופנאינה הוא טקס חניכה שקיים בחלק מן המסורות ההינדיות. באחד המנהגים המזוהים איתו עונדים חוט מקודש, המזוהה עם המעבר ללימוד ולמחויבות דתית.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1387453543"
+    ],
+    "evidence": {
+      "sourceRevision": 1387453543,
+      "anchor": "sacred thread",
+      "title": "Upanayana",
+      "excerpt": "is widely discussed in ancient Samskṛta texts of Hinduism and varies regionally. The sacred thread or yajñopavīta (also referred to as Janeu, Jandhyam, Pūṇūl, Muñja, and Janivara Yonya) has become one of the most important ident",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Langar (Sikhism)",
+    "category": "spirit",
+    "title": "סעודה פתוחה לקהילה",
+    "fact": "לנגר הוא המטבח הקהילתי של הגורדווארה הסיקית. הוא מגיש אוכל ללא תשלום, ומקובל לסעוד יחד בלי להבחין במעמד, בדת או במוצא.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1384290476"
+    ],
+    "evidence": {
+      "sourceRevision": 1384290476,
+      "anchor": "community kitchen",
+      "title": "Langar (Sikhism)",
+      "excerpt": "In Sikhism, a langar (Punjabi: ਲੰਗਰ, pronunciation: [lʌŋɾ], 'kitchen') is the community kitchen of a gurdwara, which serves meals to all free of charge, regardless of religion, caste, gender, economic status, or ethnicity. Pe",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Zazen",
+    "category": "spirit",
+    "title": "מדיטציה בישיבה במסורת הזן",
+    "fact": "זאזן הוא תרגול מדיטציה בישיבה במסורות הזן. יש שיטות ששמות דגש על הנשימה, ואחרות על ישיבה ותשומת לב ללא התמקדות בעצם מסוים.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1378527275"
+    ],
+    "evidence": {
+      "sourceRevision": 1378527275,
+      "anchor": "Sitting",
+      "title": "Zazen",
+      "excerpt": "a (344–413) translated a work termed Zuòchán sānmèi jīng (A Manual on the Samādhi of Sitting Meditation) and the Chinese Tiantai master Zhiyi (538–597 CE) wrote some very influential works on sitting meditation. The meanin",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Om",
+    "category": "spirit",
+    "title": "ההברה המופיעה בתפילות ובמנטרות",
+    "fact": "אוֹם היא הברה מקודשת שמופיעה בהינדואיזם ובמסורות נוספות שהתפתחו בהודו. היא נאמרת לעיתים בתחילת מנטרה או במהלך תרגול דתי ומדיטטיבי.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1386128903"
+    ],
+    "evidence": {
+      "sourceRevision": 1386128903,
+      "anchor": "sacred",
+      "title": "Om",
+      "excerpt": "Aum; ; Sanskrit: ॐ, ओं, ओम्, romanized: Oṃ, ISO 15919: Ōṁ) is a polysemous symbol, a sacred sound, seed syllable, mantra, and invocation in Buddhism, Hinduism, Jainism and Sikhism. Its written form is the most important s",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Tasbih",
+    "category": "spirit",
+    "title": "חרוזים לספירת דברי שבח",
+    "fact": "במסורת האסלאמית משתמשים לעיתים במחרוזת מִסְבַּחַה כדי לספור חזרות של נוסחי שבח לאל. אפשר לספור גם באצבעות, כך שהמחרוזת היא כלי עזר ולא תנאי לתרגול.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1385413850"
+    ],
+    "evidence": {
+      "sourceRevision": 1385413850,
+      "anchor": "Beads",
+      "title": "Tasbih",
+      "excerpt": "ah Salawat Peace be upon him Shahadah Hallelujah References[edit] ↑ \"Is Using Prayer Beads An Innovation? - SeekersHub Answers\". 2009-09-11. Retrieved 2016-09-28. ↑ al-Razi in his Mukhtar al-Sihah ↑ 37:159, Quran Surah A",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Whirling dervish",
+    "category": "spirit",
+    "title": "סיבוב כחלק מטקס סופי",
+    "fact": "במסורת המוולווית הסופית, סיבוב הגוף משמש חלק מטקס הסמאע. הסיבוב מתקיים לצד מוזיקה ומחוות מוסדרות, בהקשר של דבקות דתית.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1383516530"
+    ],
+    "evidence": {
+      "sourceRevision": 1383516530,
+      "anchor": "Mevlevi",
+      "title": "Mevlevi Order",
+      "excerpt": "The Mevlevi Order or Mawlawiyya (Turkish: Mevlevilik; Persian: طریقت مولویه) is a Sufi order that originated in Konya, Turkey (formerly capit",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Anzac Day",
+    "category": "spirit",
+    "title": "למה הטקס מתחיל עם שחר?",
+    "fact": "באוסטרליה ובניו זילנד נערכים ביום אנזא״ק טקסי זיכרון בשעות השחר. העיתוי נקשר לנחיתה בגליפולי בתחילת הבוקר ב־25 באפריל 1915.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390675637"
+    ],
+    "evidence": {
+      "sourceRevision": 1390675637,
+      "anchor": "Dawn",
+      "title": "Anzac Day",
+      "excerpt": "o participate in the merge discussion to help us reach consensus. ANZAC DayANZAC Day Dawn Service at Kings Park, Western Australia, 25 April 2009, 94th anniversary.Also calledMāori: Rā o Ngā HōiaObserved byas public hol",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Kumbh Mela",
+    "category": "spirit",
+    "title": "התכנסות שמתחלפת בין אתרים",
+    "fact": "קומבה מלה היא עלייה לרגל הינדית שמתקיימת במחזורים בכמה אתרים בהודו. טבילה בנהר היא אחד המנהגים המרכזיים בהתכנסות, ויש לה משמעות דתית עבור המשתתפים.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1389279263"
+    ],
+    "evidence": {
+      "sourceRevision": 1389279263,
+      "anchor": "pilgrimage",
+      "title": "Kumbh Mela",
+      "excerpt": " Mēlā, pronounced [kʊˈmbʱᵊ melaː]; lit. 'festival of the Sacred Pitcher') is a Hindu pilgrimage, celebrated every four or twelve years, correlated with the partial or full revolution of Jupiter. These are held at four locatio",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Wesak",
+    "category": "spirit",
+    "title": "יום שמציין תחנות בחיי בודהה",
+    "fact": "וסאק הוא חג בודהיסטי שבמסורות רבות מציין את לידתו, הארתו ומותו של בודהה. מועד החג קשור ללוח הירח ומשתנה בין מסורות ומדינות.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390674359"
+    ],
+    "evidence": {
+      "sourceRevision": 1390674359,
+      "anchor": "enlightenment",
+      "title": "Vesak",
+      "excerpt": "is among the most important Buddhist festivals. The festival commemorates the birth, enlightenment (Pali: Nibbāna, Sanskrit: Nirvāṇa), and death (Parinirvāna) of Gautama Buddha in Theravada, Tibetan Buddhism, and Navayana. The n",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Diwali",
+    "category": "spirit",
+    "title": "חג של מנורות קטנות",
+    "fact": "במהלך דיוואלי נהוג להדליק נרות ומנורות קטנות, בעיקר מנורות שמן. החג מוכר במסורות שונות בדרום אסיה, והסיפורים הדתיים המזוהים איתו משתנים לפי הקהילה והאזור.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1388103325"
+    ],
+    "evidence": {
+      "sourceRevision": 1388103325,
+      "anchor": "lamps",
+      "title": "Diwali",
+      "excerpt": " festival, celebrants illuminate their homes, temples and workspaces with diyas (oil lamps), candles, and lanterns. Hindus, in particular, have a ritual oil bath at dawn on each day of the festival. Diwali is also marked",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Japanese tea ceremony",
+    "category": "spirit",
+    "title": "כשהכנת תה היא טקס שלם",
+    "fact": "בטקס התה היפני מכינים ומגישים מאצ'ה לפי סדר תנועות וכללים מוסכמים. למפגש יש גם זיקה היסטורית לבודהיזם של זן, לצד היבטים של אירוח ואסתטיקה.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1384042598"
+    ],
+    "evidence": {
+      "sourceRevision": 1384042598,
+      "anchor": "matcha",
+      "title": "Japanese tea ceremony",
+      "excerpt": " (茶の湯, 'hot water for tea'). The ceremony focuses on the presentation and serving of matcha (抹茶), powdered green tea; this procedure is called temae (点前). Much less commonly, Japanese tea practice uses leaf tea, primarily",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Iconostasis",
+    "category": "spirit",
+    "title": "קיר איקונות בכנסייה אורתודוקסית",
+    "fact": "האיקונוסטאזיס הוא מחיצה מעוטרת באיקונות שמפרידה בכנסיות מזרחיות בין אזור המזבח לבין החלל שבו נמצא הקהל. פתחים במחיצה משמשים במועדים שונים במהלך התפילה.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1384150378"
+    ],
+    "evidence": {
+      "sourceRevision": 1384150378,
+      "anchor": "sanctuary",
+      "title": "Iconostasis",
+      "excerpt": "ονοστάσιον) is a wall of icons and religious paintings, separating the nave from the sanctuary in a church. Iconostasis also refers to a portable icon stand that can be placed anywhere within a church. The iconostasis evolve",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Offside (association football)",
+    "category": "sport",
+    "title": "אפשר לעמוד בנבדל בלי לעבור עבירה",
+    "fact": "עמידה בעמדת נבדל בכדורגל אינה עבירה בפני עצמה. מה שקובע הוא אם השחקן נעשה מעורב במהלך אחרי שחבר לקבוצתו שיחק בכדור.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1389933987"
+    ],
+    "evidence": {
+      "sourceRevision": 1389933987,
+      "anchor": "offence",
+      "title": "Offside (association football)",
+      "excerpt": "sually, but not necessarily, the goalkeeper). Being in an offside position is not an offence in itself, but a player so positioned when the ball is played by a teammate can be judged guilty of an offside offence if they re",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Panenka (penalty kick)",
+    "category": "sport",
+    "title": "פנדל שמחכה לקפיצה של השוער",
+    "fact": "בבעיטת פננקה שולחים את הכדור בהקפצה רכה למרכז השער, מתוך ציפייה שהשוער יזנק לאחד הצדדים. הבעיטה נקראת על שם אנטונין פננקה, שביצע אותה בגמר אליפות אירופה ב־1976.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1387797551"
+    ],
+    "evidence": {
+      "sourceRevision": 1387797551,
+      "anchor": "1976",
+      "title": "Panenka (penalty kick)",
+      "excerpt": "a when he scored the winning goal in the penalty shootout that decided the UEFA Euro 1976 final in Belgrade, beating West German goalkeeper Sepp Maier to claim the title for the Czechoslovakia national team. The techniq",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Slapshot",
+    "category": "sport",
+    "title": "איך מקל הוקי אוגר אנרגיה?",
+    "fact": "בחבטת סלאפשוט בהוקי קרח המקל פוגע בקרח לפני הדיסקית ומתכופף. כשהמקל מתיישר, חלק מן האנרגיה שנאגרה בכיפוף מועבר לדיסקית.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1347653052"
+    ],
+    "evidence": {
+      "sourceRevision": 1347653052,
+      "anchor": "bend",
+      "title": "Slapshot",
+      "excerpt": "The player violently \"slaps\" the ice slightly behind the puck and uses his weight to bend the stick, storing energy into it like a spring. This bending of the stick gives the slapshot its speed. Like a bow and arrow, th",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Curling",
+    "category": "sport",
+    "title": "מה המטאטא משנה בקרלינג?",
+    "fact": "טאטוא הקרח לפני האבן משנה את תנאי המגע שלה במשטח. כך שחקני קרלינג יכולים להשפיע על מידת העיקול ועל המרחק שהאבן תחליק.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390052311"
+    ],
+    "evidence": {
+      "sourceRevision": 1390052311,
+      "anchor": "Sweeping",
+      "title": "Curling",
+      "excerpt": "eepers using brooms or brushes, who move alongside it and sweep the ice in its path. Sweeping reduces friction, allowing the stone to travel farther and in a straighter line, with less curl. This is known as the Thin Film M",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Four-minute mile",
+    "category": "sport",
+    "title": "מרוץ ששבר מחסום סמלי",
+    "fact": "ב־6 במאי 1954 רץ רוג'ר בניסטר מייל בפחות מארבע דקות באוקספורד. הוא קבע 3:59.4 והיה הראשון שהישגו מתחת למחסום הזה הוכר רשמית.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1389469614"
+    ],
+    "evidence": {
+      "sourceRevision": 1389469614,
+      "anchor": "Bannister",
+      "title": "Four-minute mile",
+      "excerpt": "km/h). The first four-minute mile is usually attributed to the English athlete Roger Bannister, who ran it in 1954 at age 25 in 3:59.4. The mile record has since been lowered by 17.34 seconds. According to World Athletics st",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Shot clock",
+    "category": "sport",
+    "title": "השעון שנועד לקצר התקפות",
+    "fact": "ליגת ה־NBA הכניסה לשימוש שעון זריקות של 24 שניות ב־1954. הוא מגביל את משך ההתקפה לפני ניסיון זריקה ומונע מקבוצה להחזיק בכדור ללא הגבלת זמן.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390744253"
+    ],
+    "evidence": {
+      "sourceRevision": 1390744253,
+      "anchor": "1954",
+      "title": "Shot clock",
+      "excerpt": "aining in the period of play. The shot clock was originally introduced in the NBA in 1954 as a way to increase scoring and reduce stalling tactics that were commonly used before its inception. It has been credited with ",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Three-point field goal",
+    "category": "sport",
+    "title": "מה קורה כשדורכים על קשת השלוש?",
+    "fact": "בכדורסל, זריקה מזכה בשלוש נקודות אם השחקן זורק מחוץ לקשת השלוש. דריכה על הקו בזמן הזינוק לזריקה משאירה את הניסיון בתחום שתי הנקודות.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1389797560"
+    ],
+    "evidence": {
+      "sourceRevision": 1389797560,
+      "anchor": "line",
+      "title": "Three-point field goal",
+      "excerpt": "ey, or triple) is a field goal in a basketball game made from beyond the three-point line, a designated arc surrounding the basket. A successful basket is worth three points, in contrast to the two points awarded for fi",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Hawk-Eye",
+    "category": "sport",
+    "title": "כמה מצלמות עוזרות להכריע בקו?",
+    "fact": "מערכת עין הנץ מחשבת את מסלול הכדור בעזרת תמונות מכמה מצלמות. בטניס אפשר להשתמש בנתונים האלה כדי לקבוע אם נקודת המגע הייתה מחוץ לקו או בתוכו.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390720765"
+    ],
+    "evidence": {
+      "sourceRevision": 1390720765,
+      "anchor": "camera",
+      "title": "Hawk-Eye",
+      "excerpt": "fore wicket decisions in cricket. It works via the use of up to ten high-performance cameras, normally positioned on the underside of the stadium roof, which track the ball from different angles. The video from the camera",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Freestyle swimming",
+    "category": "sport",
+    "title": "הסגנון החופשי לא מחייב חתירה",
+    "fact": "במשחה חופשי שחיינים רשאים בדרך כלל לבחור את סגנון השחייה. רובם בוחרים בחתירה בגלל מהירותה, ובמשחה מעורב חלים כללים מיוחדים על קטע החופשי.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390603370"
+    ],
+    "evidence": {
+      "sourceRevision": 1390603370,
+      "anchor": "front crawl",
+      "title": "Freestyle swimming",
+      "excerpt": "o known as the mile. The term 'freestyle stroke' is sometimes used as a synonym for 'front crawl', as the front crawl is the fastest surface swimming stroke. It is now the most common stroke used in freestyle competitions. The",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Speed climbing",
+    "category": "sport",
+    "title": "אותה דרך לקיר בכל תחרות",
+    "fact": "בטיפוס מהירות תחרותי משתמשים במסלול תקני על קיר בגובה 15 מטר. המיקום הקבוע של האחיזות מאפשר להשוות זמנים מתחרויות שונות.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1380448300"
+    ],
+    "evidence": {
+      "sourceRevision": 1380448300,
+      "anchor": "15",
+      "title": "Speed climbing",
+      "excerpt": "ed by the International Federation of Sport Climbing (World Climbing) takes place on 15-metre (49 ft) artificial walls. Competitors climb a 5-degree overhanging IFSC-certified wall, with an auto-belaying system from t",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "High jump",
+    "category": "sport",
+    "title": "יותר גבוה אחרי תוצאה זהה",
+    "fact": "בקפיצה לגובה, אם שני מתחרים עברו אותו גובה אחרון, מספר הניסיונות הכושלים יכול להכריע ביניהם. זהו אחד השלבים בכללי ההכרעה במקרה של שוויון.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1389277651"
+    ],
+    "evidence": {
+      "sourceRevision": 1389277651,
+      "anchor": "Tie",
+      "title": "High jump",
+      "excerpt": "ion. The victory goes to the jumper who clears the greatest height during the final. Tie breaking[edit] If two or more jumpers tie for any place, the tie-breakers are: 1) the fewest misses at the height at which the ti",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Track cycling",
+    "category": "sport",
+    "title": "למה מסלול אופניים נטוי בפניות?",
+    "fact": "במסלולי ולודרום הפניות משופעות. השיפוע מאפשר לרוכבים לנווט בפנייה במהירות גבוהה יותר על ידי שינוי האופן שבו הכוחות פועלים על האופניים והרוכב.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1389006846"
+    ],
+    "evidence": {
+      "sourceRevision": 1389006846,
+      "anchor": "banked",
+      "title": "Track cycling",
+      "excerpt": "Track cycling is a bicycle racing sport usually held on specially built banked tracks or velodromes using purpose-designed track bicycles.",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Total Football",
+    "category": "sport",
+    "title": "שחקנים שמחליפים תפקידים",
+    "fact": "בכדורגל טוטאלי, שחקן שעוזב את עמדתו יכול לקבל כיסוי משחקן אחר שעובר אליה. הרעיון תלוי בתיאום וביכולת של שחקנים למלא תפקידים שונים במהלך המשחק.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1378067266"
+    ],
+    "evidence": {
+      "sourceRevision": 1378067266,
+      "anchor": "position",
+      "title": "Total Football",
+      "excerpt": " can take over the role of any other player in a team. A player who moves out of his position is replaced by another from his team, thus retaining the team's intended organizational structure. In this fluid system, no outfi",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Paralympic Games",
+    "category": "sport",
+    "title": "ממפגש שיקום לאירוע ספורט עולמי",
+    "fact": "משחקי סטוק מנדוויל, שנערכו בבריטניה ב־1948, היו שלב חשוב בהתפתחות הספורט הפראלימפי. הם נולדו מתוך פעילות ספורטיבית במסגרת שיקום נפגעי חוט שדרה.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1389105845"
+    ],
+    "evidence": {
+      "sourceRevision": 1389105845,
+      "anchor": "Stoke Mandeville",
+      "title": "Paralympic Games",
+      "excerpt": "io in 1943 and won a silver medal in the dressage event in the 1952 Summer Olympics. Stoke Mandeville Games[edit] The first organized athletic event for athletes with disabilities that coincided with the Olympic Games took place on",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Compound interest",
+    "category": "money",
+    "title": "ריבית שצומחת גם על הריבית",
+    "fact": "בריבית דריבית, הריבית שנצברה מצטרפת לסכום שעליו מחשבים את הריבית הבאה. ככל שמספר התקופות גדל, ההבדל לעומת ריבית פשוטה יכול להצטבר.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1377563152"
+    ],
+    "evidence": {
+      "sourceRevision": 1377563152,
+      "anchor": "principal",
+      "title": "Compound interest",
+      "excerpt": "Compound interest or anatocism is interest accumulated from a principal sum and previously accumulated interest. It is the result of reinvesting or retaining interest that would otherwise be paid out, ",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Opportunity cost",
+    "category": "money",
+    "title": "המחיר של האפשרות שעליה ויתרנו",
+    "fact": "עלות אלטרנטיבית היא הערך של החלופה הטובה ביותר שעליה מוותרים כשבוחרים באפשרות אחרת. היא יכולה לכלול גם זמן או משאבים, ולא רק כסף שיוצא מהכיס.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1386354286"
+    ],
+    "evidence": {
+      "sourceRevision": 1386354286,
+      "anchor": "alternative",
+      "title": "Opportunity cost",
+      "excerpt": "In microeconomic theory, the opportunity cost of a choice is the value of the best alternative forgone where, given limited resources, a choice needs to be made between several mutually exclusive alternatives. Assuming the b",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Network effect",
+    "category": "money",
+    "title": "שירות שנעשה שימושי בזכות המשתמשים",
+    "fact": "אפקט רשת מתרחש כשערכו של מוצר או שירות למשתמש מושפע ממספר המשתמשים האחרים. טלפון הוא דוגמה פשוטה: הוא מועיל יותר כשהוא מאפשר להתקשר ליותר אנשים.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1388928724"
+    ],
+    "evidence": {
+      "sourceRevision": 1388928724,
+      "anchor": "telephone",
+      "title": "Network effect",
+      "excerpt": "g Twitter, Facebook, Airbnb, Uber, and LinkedIn; telecommunications devices like the telephone; instant messaging services such as MSN, AIM or QQ; or even Wikipedia itself. Indirect (or cross-group) network effects arise whe",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Price discrimination",
+    "category": "money",
+    "title": "למה שני אנשים משלמים מחיר אחר?",
+    "fact": "אפליית מחירים היא גביית מחירים שונים מקונים שונים עבור מוצר או שירות דומה, כשהפער אינו נובע רק מהבדל בעלות. הנחת סטודנטים יכולה להיות דוגמה לכך.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390104506"
+    ],
+    "evidence": {
+      "sourceRevision": 1390104506,
+      "anchor": "different prices",
+      "title": "Price discrimination",
+      "excerpt": " pricing strategy whereby identical or largely similar goods or services are sold at different prices by the same provider to different buyers, based on which market segment they are perceived to be part of. Price discrimination is",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Sunk cost",
+    "category": "money",
+    "title": "הכסף שכבר אי אפשר להשיב",
+    "fact": "עלות שקועה היא הוצאה שכבר התרחשה ואי אפשר להחזיר אותה. בהחלטה אם להמשיך בפרויקט, היא שונה מהעלויות העתידיות שעוד אפשר למנוע.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1380727336"
+    ],
+    "evidence": {
+      "sourceRevision": 1380727336,
+      "anchor": "recovered",
+      "title": "Sunk cost",
+      "excerpt": " known as retrospective cost) is a cost that has already been incurred and cannot be recovered. Sunk costs are contrasted with prospective costs, which are future costs that may be avoided if action is taken. In other words,",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Devaluation",
+    "category": "money",
+    "title": "מתי מטבע מאבד ערך בהחלטה רשמית?",
+    "fact": "במשטר של שער קבוע, פיחות הוא הורדה רשמית של ערך המטבע ביחס למטבעות אחרים. ירידה שנקבעת במסחר חופשי מכונה בדרך כלל ירידת ערך, אף שהתוצאה לשער דומה.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1378400080"
+    ],
+    "evidence": {
+      "sourceRevision": 1378400080,
+      "anchor": "fixed exchange rate",
+      "title": "Devaluation",
+      "excerpt": " a devaluation is an official lowering of the value of a country's currency within a fixed exchange rate system, in which a monetary authority formally sets a lower exchange rate of the national currency in relation to a foreign refer",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Fiat money",
+    "category": "money",
+    "title": "כסף שאינו ניתן להמרה לזהב",
+    "fact": "כסף פיאט הוא מטבע שערכו אינו נובע מהתחייבות להמיר אותו לסחורה כמו זהב. הוא משמש לתשלום בזכות המוסדות וההסכמה הכלכלית התומכים בשימוש בו.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1385190348"
+    ],
+    "evidence": {
+      "sourceRevision": 1385190348,
+      "anchor": "commodity",
+      "title": "Fiat money",
+      "excerpt": "cked by a precious metal, such as gold or silver, nor by any other tangible asset or commodity. Since the end of the Bretton Woods system in 1976 by the Jamaica Accords, all the major government currencies in the world are f",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Seigniorage",
+    "category": "money",
+    "title": "הפער שבין ערך המטבע לעלות ייצורו",
+    "fact": "סניוראז' במטבעות הוא ההפרש בין הערך הנקוב של המטבע לבין עלות ייצורו. אם ייצור מטבע עולה יותר מהערך שמוטבע עליו, ההפרש הזה יכול להיות שלילי.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1383903384"
+    ],
+    "evidence": {
+      "sourceRevision": 1383903384,
+      "anchor": "cost",
+      "title": "Seigniorage",
+      "excerpt": "om issuing currency, which is the difference between the face value of money and the cost of producing it. The term historically referred to a lord's right to mint coins, but today includes revenue from creating coins a",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Consumer price index",
+    "category": "money",
+    "title": "איך מודדים שינויים ביוקר המחיה?",
+    "fact": "מדד המחירים לצרכן עוקב אחר מחירי סל מוצרים ושירותים לאורך זמן. משקל המוצרים בסל נועד לשקף דפוסי צריכה, ולכן שינוי המדד יכול להיות שונה מהשינוי בחשבון האישי.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1385974709"
+    ],
+    "evidence": {
+      "sourceRevision": 1385974709,
+      "anchor": "basket",
+      "title": "Consumer price index",
+      "excerpt": "n purposes by households. It is calculated as the weighted average price of a market basket of consumer goods and services. Changes in CPI track changes in prices over time. The items in the basket are updated periodicall",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Exchange-traded fund",
+    "category": "money",
+    "title": "קרן שאפשר לסחור בה במהלך היום",
+    "fact": "קרן סל מחזיקה תיק השקעות ונסחרת בבורסה. אפשר לקנות ולמכור את יחידותיה במהלך המסחר, בעוד סוגים אחרים של קרנות מתומחרים בדרך כלל לפי שווי שנקבע בתום יום המסחר.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390369059"
+    ],
+    "evidence": {
+      "sourceRevision": 1390369059,
+      "anchor": "exchange",
+      "title": "Exchange-traded fund",
+      "excerpt": "An exchange-traded fund (ETF) is a type of investment fund that is also an exchange-traded product; i.e., it is bought and sold on stock exch",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Index fund",
+    "category": "money",
+    "title": "להיצמד למדד במקום לבחור מניה",
+    "fact": "קרן מחקה מנסה לשקף את הביצועים של מדד נתון באמצעות החזקת ניירות ערך לפי כלל מוגדר. היא יכולה לעקוב אחר מדד רחב, אבל גם אחר מדד צר המתמקד בענף מסוים.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1387508716"
+    ],
+    "evidence": {
+      "sourceRevision": 1387508716,
+      "anchor": "index",
+      "title": "Index fund",
+      "excerpt": "An index fund is a mutual fund or exchange-traded fund (ETF) that has the goal of replicating, before fees and expenses, the performance o",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Barter",
+    "category": "money",
+    "title": "מסחר שמסתבך כשאין התאמה",
+    "fact": "בסחר חליפין ישיר אפשר להחליף סחורות בלי כסף. לעיתים העסקה תלויה בכך שכל צד ירצה בדיוק את מה שלצד האחר יש להציע, מצב המכונה התאמה כפולה של רצונות.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1380196082"
+    ],
+    "evidence": {
+      "sourceRevision": 1380196082,
+      "anchor": "double coincidence",
+      "title": "Barter",
+      "excerpt": "first exchanged by barter. Specialization depended on trade but was hindered by the \"double coincidence of wants\" which barter requires, i.e., for the exchange to occur, each participant must want what the other has. To complete this",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Comparative advantage",
+    "category": "money",
+    "title": "אפשר להרוויח ממסחר גם כשאחד טוב יותר בהכול",
+    "fact": "יתרון יחסי תלוי בעלות האלטרנטיבית של הייצור. לכן שני צדדים יכולים להרוויח מהתמחות וממסחר גם אם אחד מהם מייצר כל מוצר ביעילות גבוהה יותר מהשני.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1388224551"
+    ],
+    "evidence": {
+      "sourceRevision": 1388224551,
+      "anchor": "opportunity cost",
+      "title": "Comparative advantage",
+      "excerpt": " share of its labor and other productive resources to the activities with the lowest opportunity cost and obtains other goods and services through trade. Comparative advantage differs from absolute advantage, which concerns being m",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Gresham's law",
+    "category": "money",
+    "title": "מתי אנשים שומרים דווקא את המטבע היקר?",
+    "fact": "חוק גרשם מתאר מצב שבו שני מטבעות מתקבלים בערך רשמי זהה, אף שערכם בשוק שונה. אנשים נוטים להשתמש במטבע שערכו נמוך יותר ולשמור את היקר, אם יש להם אפשרות בחירה.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1382254148"
+    ],
+    "evidence": {
+      "sourceRevision": 1382254148,
+      "anchor": "bad money",
+      "title": "Gresham's law",
+      "excerpt": "ham-Copernicus Law (after Nicolaus Copernicus) is a monetary principle stating that \"bad money drives out good\". For example, if there are two coins in circulation containing metal of different value, which are accepted by l",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Externality",
+    "category": "money",
+    "title": "מחיר שמשלם מי שלא השתתף בעסקה",
+    "fact": "השפעה חיצונית היא עלות או תועלת שמגיעה לצד שלישי בעקבות ייצור או צריכה. למשל, עשן ממפעל עלול להשפיע על מי שגרים לידו אף שלא קנו מהמוצר.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390645058"
+    ],
+    "evidence": {
+      "sourceRevision": 1390645058,
+      "anchor": "third party",
+      "title": "Externality",
+      "excerpt": "In economics, an externality is a cost or benefit to an uninvolved third party that arises as an effect of another party's (or parties') activity. Many externalities can be considered as unpriced components t",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Public good (economics)",
+    "category": "money",
+    "title": "מוצר שהשימוש בו אינו נגמר כשאדם נוסף משתמש בו",
+    "fact": "בכלכלה, מוצר ציבורי מוגדר כמוצר שקשה למנוע מאנשים להשתמש בו, וששימוש של אדם אחד אינו מפחית את האפשרות של אחר להשתמש בו. תאורת רחוב ממחישה חלק מהרעיון.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1384323495"
+    ],
+    "evidence": {
+      "sourceRevision": 1384323495,
+      "anchor": "non-rival",
+      "title": "Public good",
+      "excerpt": " collective good) is a commodity, product or service that is both non-excludable and non-rivalrous and which is typically provided by a government and paid for through taxation. Use by one person neither prevents access by o",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Bank run",
+    "category": "money",
+    "title": "מה קורה כשכולם רוצים את הפיקדון בבת אחת?",
+    "fact": "ריצה אל הבנק מתרחשת כשלקוחות רבים מנסים למשוך פיקדונות בזמן קצר, עקב חשש שהבנק לא יוכל לפרוע אותם. התנהגות כזאת עלולה להחריף קשיי נזילות קיימים.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390583241"
+    ],
+    "evidence": {
+      "sourceRevision": 1390583241,
+      "anchor": "withdraw",
+      "title": "Bank run",
+      "excerpt": "A bank run or run on the bank occurs when many clients withdraw their money from a bank, because they believe the bank may fail in the near future. It may occur when, in a fractional-reserve ba",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Lemon law",
+    "category": "money",
+    "title": "מה הקשר בין לימון למכונית פגומה?",
+    "fact": "באנגלית אמריקאית, מכונית עם פגמים משמעותיים מכונה לעיתים לימון. חוקים המכונים חוקי לימון מקנים לצרכנים זכויות מסוימות במקרים שבהם הרכב אינו מתוקן כנדרש, בהתאם למדינה ולנסיבות.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1377703016"
+    ],
+    "evidence": {
+      "sourceRevision": 1377703016,
+      "anchor": "Defects",
+      "title": "Lemon law",
+      "excerpt": " the state agencies providing dispute resolution services and enforcement. Recalls & Defects - Vehicle recalls and defects as compiled by the NHTSA Retrieved from \"https://en.wikipedia.org/w/index.php?title=Lemon_law&oldid",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Arbitrage",
+    "category": "money",
+    "title": "מחיר אחד בשוק אחד ומחיר אחר בשוק אחר",
+    "fact": "ארביטראז' הוא ניסיון לנצל פערי מחיר בין שווקים באמצעות קנייה בזול ומכירה ביוקר. גם כשיש פער גלוי, עמלות וזמן ביצוע עשויים לקבוע אם אפשר להרוויח ממנו.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1387212869"
+    ],
+    "evidence": {
+      "sourceRevision": 1387212869,
+      "anchor": "price difference",
+      "title": "Arbitrage",
+      "excerpt": "the price moves rapidly). The rare case risks are extremely high because these small price differences are converted to large profits via leverage (borrowed money), and in the rare event of a large price move, this may yield a larg",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Stroop effect",
+    "category": "mind",
+    "title": "כשקריאת מילה מפריעה לראות את הצבע שלה",
+    "fact": "במשימת סטרופ מבקשים לומר את צבע הדיו של מילה. כשהמילה מציינת צבע אחר מזה של הדיו, התגובה לרוב איטית יותר בגלל התחרות בין הקריאה לבין זיהוי הצבע.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1388627722"
+    ],
+    "evidence": {
+      "sourceRevision": 1388627722,
+      "anchor": "ink",
+      "title": "Stroop effect",
+      "excerpt": "ich three different kinds of stimuli were created: names of colors appeared in black ink, names of colors in a different ink than the color named, and squares of a given color. In the first experiment, words and confli",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Change blindness",
+    "category": "mind",
+    "title": "השינוי הגדול שלא ראינו",
+    "fact": "עיוורון לשינוי הוא קושי להבחין בשינוי בתמונה או בסצנה, במיוחד כאשר יש הפרעה קצרה בין הגרסאות. אפילו שינוי בולט יכול לחמוק מהבחנה כשלא ידענו היכן להסתכל.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1388213332"
+    ],
+    "evidence": {
+      "sourceRevision": 1388213332,
+      "anchor": "visual stimulus",
+      "title": "Change blindness",
+      "excerpt": "Change blindness is a perceptual phenomenon that occurs when a change in a visual stimulus is introduced and the observer does not notice it. For example, observers often fail to notice major differences introduced into ",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Inattentional blindness",
+    "category": "mind",
+    "title": "איך חפץ גלוי נעלם מהתשומת לב?",
+    "fact": "עיוורון קשבי מתרחש כשאדם אינו מבחין בעצם גלוי ובלתי צפוי מפני שתשומת לבו מופנית למשימה אחרת. זו מגבלה של הקשב, גם כשהראייה עצמה תקינה.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1388593379"
+    ],
+    "evidence": {
+      "sourceRevision": 1388593379,
+      "anchor": "unexpected",
+      "title": "Inattentional blindness",
+      "excerpt": "(rarely called inattentive blindness) occurs when an individual fails to perceive an unexpected stimulus in plain sight because their attention is focused elsewhere, rather than any vision defects or deficits. When it becomes",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "McGurk effect",
+    "category": "mind",
+    "title": "כשמה שרואים משנה את מה ששומעים",
+    "fact": "באפקט מקגורק, תמונה של שפתיים שמבטאות הברה אחת יכולה לשנות את האופן שבו אדם תופס צליל של הברה אחרת. המוח משלב מידע מן הראייה והשמיעה.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390523838"
+    ],
+    "evidence": {
+      "sourceRevision": 1390523838,
+      "anchor": "visual component",
+      "title": "McGurk effect",
+      "excerpt": "ion. The illusion occurs when the auditory component of one sound is paired with the visual component of another sound, leading to the perception of a third sound. The visual information a person gets from seeing a person speak cha",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Spaced repetition",
+    "category": "mind",
+    "title": "למה כדאי לחזור על חומר במרווחים?",
+    "fact": "חזרה מרווחת מפזרת חזרות על החומר לאורך זמן. הרעיון הוא לתרגל גם אחרי שהמידע חד פחות בזיכרון, במקום לרכז את כל החזרות ברצף אחד.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1383252775"
+    ],
+    "evidence": {
+      "sourceRevision": 1383252775,
+      "anchor": "Spaced",
+      "title": "Spaced repetition",
+      "excerpt": "Spaced repetition is an evidence-based learning technique that is usually performed with flashcards. Newly introduced and more difficult",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Testing effect",
+    "category": "mind",
+    "title": "שליפה מהזיכרון היא גם דרך ללמוד",
+    "fact": "אפקט הבחינה מתאר את השיפור בזיכרון ארוך הטווח שנמצא לעיתים אחרי ניסיון לשלוף חומר, לעומת קריאה חוזרת בלבד. מבחן קצר יכול לשמש אפוא תרגול, גם בלי ציון.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1386002470"
+    ],
+    "evidence": {
+      "sourceRevision": 1386002470,
+      "anchor": "retrieval",
+      "title": "Testing effect",
+      "excerpt": "The testing effect (also known as retrieval practice, active recall, practice testing, or test-enhanced learning) suggests long-term memory is increased when part of the lea",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Misinformation effect",
+    "category": "mind",
+    "title": "איך שאלה מאוחרת יכולה להשפיע על הזיכרון?",
+    "fact": "מידע מטעה שנמסר אחרי אירוע יכול להשפיע על האופן שבו אנשים זוכרים אותו. מחקרים על אפקט המידע המטעה מסייעים להסביר למה ניסוח שאלות לעדים חשוב.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1386831312"
+    ],
+    "evidence": {
+      "sourceRevision": 1386831312,
+      "anchor": "post-event",
+      "title": "Misinformation effect",
+      "excerpt": " occurs when a person's recall of episodic memories becomes less accurate because of post-event information. The misinformation effect has been studied since the mid-1970s. Elizabeth Loftus is one of the most influential rese",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Prosopagnosia",
+    "category": "mind",
+    "title": "לראות פנים בלי לזהות את האדם",
+    "fact": "פרוסופגנוזיה היא קושי לזהות אנשים לפי הפנים. אדם עשוי לראות את תווי הפנים עצמם ועדיין להיעזר בקול, בשיער או בלבוש כדי לדעת במי מדובר.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1389256648"
+    ],
+    "evidence": {
+      "sourceRevision": 1389256648,
+      "anchor": "faces",
+      "title": "Prosopagnosia",
+      "excerpt": "s a cognitive disorder of face perception in which the ability to recognize familiar faces, including one's own face (self-recognition), is impaired, while other aspects of visual processing (e.g., object discrimination)",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Blindsight",
+    "category": "mind",
+    "title": "כשיש תגובה חזותית בלי חוויית ראייה רגילה",
+    "fact": "בעיוורון קורטיקלי מסוים, אדם יכול לנחש מאפיינים של גירוי חזותי בשדה הפגוע בשיעור גבוה מהמקריות, למרות שאינו מדווח על ראייה רגילה באזור.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1388114945"
+    ],
+    "evidence": {
+      "sourceRevision": 1388114945,
+      "anchor": "chance",
+      "title": "Blindsight",
+      "excerpt": "s that such blind patients may achieve a higher accuracy than would be expected from chance alone. Type 1 blindsight is the term given to this ability to guess—at levels significantly above chance—aspects of a visual stim",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Cocktail party effect",
+    "category": "mind",
+    "title": "איך מתמקדים בקול אחד בחדר רועש?",
+    "fact": "אפקט מסיבת הקוקטייל מתאר את היכולת למקד את הקשב בשיחה אחת בין קולות רבים. בנסיבות מסוימות אפשר גם להבחין במידע בולט משיחה שלא עקבנו אחריה.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390482945"
+    ],
+    "evidence": {
+      "sourceRevision": 1390482945,
+      "anchor": "Auditory attention",
+      "title": "Cocktail party effect",
+      "excerpt": "sorder or King-Kopetzky syndrome. Neurological basis (and binaural processing)[edit] Auditory attention in regards to the cocktail party effect primarily occurs in the left hemisphere of the superior temporal gyrus, a non-primary reg",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Illusory truth effect",
+    "category": "mind",
+    "title": "אותו משפט, יותר תחושת אמת",
+    "fact": "חזרה על טענה יכולה לגרום לה להיראות אמינה יותר, גם אם לא הוצגה ראיה חדשה. תופעה זו נקראת אשליית האמת, והיא קשורה בחלקה לקלות שבה מעבדים מידע מוכר.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1373654243"
+    ],
+    "evidence": {
+      "sourceRevision": 1373654243,
+      "anchor": "repeated",
+      "title": "Illusory truth effect",
+      "excerpt": "reiteration effect, is the tendency to believe false information to be correct after repeated exposure. This phenomenon was first identified in a 1977 study at Villanova University and Temple University. When truth is asses",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Spotlight effect",
+    "category": "mind",
+    "title": "אנשים שמים לב אלינו פחות מכפי שנדמה לנו",
+    "fact": "אפקט הזרקור מתאר נטייה להעריך יתר על המידה עד כמה אחרים מבחינים בהתנהגות או במראה שלנו. אפשר להרגיש שכל החדר שם לב לטעות קטנה, אף שהאחרים עסוקים בענייניהם.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1389673215"
+    ],
+    "evidence": {
+      "sourceRevision": 1389673215,
+      "anchor": "overestimate",
+      "title": "Spotlight effect",
+      "excerpt": "others are less privy to those feelings than they are themselves. Consequently, they overestimate the extent to which their anxiety is obvious to onlookers. In fact, Clark and Wells (1995) suggest that socially phobic people en",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Endowment effect",
+    "category": "mind",
+    "title": "למה חפץ שלנו מרגיש יקר יותר?",
+    "fact": "אפקט הבעלות הוא הנטייה לייחס לחפץ ערך גבוה יותר לאחר שהוא נעשה שלנו. בניסויים מסוימים אנשים ביקשו תמורת ויתור עליו יותר מכפי שהיו מוכנים לשלם כדי לקנות אותו.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1383310352"
+    ],
+    "evidence": {
+      "sourceRevision": 1383310352,
+      "anchor": "own",
+      "title": "Endowment effect",
+      "excerpt": "In psychology and behavioral economics, the endowment effect, also known as divestiture aversion, is the finding that people are more likely to retain an object they own than acquire that same object wh",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Mere-exposure effect",
+    "category": "mind",
+    "title": "מוכר יותר, לפעמים גם אהוב יותר",
+    "fact": "אפקט החשיפה החוזרת הוא נטייה לפתח העדפה לגירוי בעקבות מפגשים חוזרים איתו. ההשפעה תלויה בגירוי ובהקשר, ולכן היכרות אינה מבטיחה חיבה.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1379550346"
+    ],
+    "evidence": {
+      "sourceRevision": 1379550346,
+      "anchor": "familiar",
+      "title": "Mere-exposure effect",
+      "excerpt": "hich people tend to develop a liking or disliking for things merely because they are familiar with them. In social psychology, this effect is sometimes called the familiarity principle. The effect has been demonstrated with",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Fundamental attribution error",
+    "category": "mind",
+    "title": "כשהנסיבות נעלמות מהסיפור",
+    "fact": "טעות הייחוס הבסיסית היא הנטייה לתת משקל גדול מדי לתכונות של אדם כשמסבירים את מעשיו, ומשקל קטן מדי למצב שבו היה נתון. הנסיבות יכולות לשנות את ההסבר.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1386202776"
+    ],
+    "evidence": {
+      "sourceRevision": 1386202776,
+      "anchor": "situational",
+      "title": "Fundamental attribution error",
+      "excerpt": " attribution error is a cognitive attribution bias in which observers underemphasize situational and environmental factors for the behavior of an actor while overemphasizing dispositional or personality factors. In other words",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Semantic satiation",
+    "category": "mind",
+    "title": "מילה שחוזרת עד שהיא נשמעת זרה",
+    "fact": "כשחוזרים על מילה במהירות פעמים רבות, היא עשויה לאבד זמנית את תחושת המשמעות הרגילה שלה ולהישמע כמו רצף צלילים. תופעה זו מכונה רוויה סמנטית.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1380003900"
+    ],
+    "evidence": {
+      "sourceRevision": 1380003900,
+      "anchor": "repetition",
+      "title": "Semantic satiation",
+      "excerpt": "Semantic satiation is a psychological phenomenon in which repetition causes a word or phrase to temporarily lose meaning for the listener, who then perceives the speech as repeated meaningless sound",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Apophenia",
+    "category": "mind",
+    "title": "לראות קשר במקום שבו ייתכן שיש מקריות",
+    "fact": "אפופניה היא הנטייה לזהות דפוס או משמעות בין פרטים שאין ראיה שהם קשורים זה לזה. זיהוי דפוסים מועיל, אבל באוסף גדול של מקרים גם צירופי מקרים יכולים להיראות מכוונים.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1387359184"
+    ],
+    "evidence": {
+      "sourceRevision": 1387359184,
+      "anchor": "patterns",
+      "title": "Apophenia",
+      "excerpt": " as opposed to hallucinations. Apophenia also describes the human propensity to seek patterns in random information where none exist. These patterns might be unreasonable, for example in the gambler's fallacy.",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Rubber hand illusion",
+    "category": "mind",
+    "title": "כשהמוח מרגיש שמגע ביד גומי שייך לו",
+    "fact": "באשליית יד הגומי מסנכרנים מגע ביד מוסתרת עם מגע ביד מלאכותית שנראית לעין. בתנאים מסוימים משתתפים מדווחים שיד הגומי מרגישה כאילו היא חלק מגופם.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1379851653"
+    ],
+    "evidence": {
+      "sourceRevision": 1379851653,
+      "anchor": "synchronously",
+      "title": "Body transfer illusion",
+      "excerpt": "ber hand with a paintbrush. The experiment showed that if the two hands were stroked synchronously and in the same direction, the subjects began to experience the rubber hand as their own. When asked to use their right hand to p",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Bouba/kiki effect",
+    "category": "mind",
+    "title": "למה מילה אחת נשמעת עגולה ומילה אחרת חדה?",
+    "fact": "בניסויי בובה וקיקי, רבים משייכים את בובה לצורה מעוגלת ואת קיקי לצורה מחודדת. זהו אחד המקרים שבהם צליל של מילה מתקשר באופן עקבי לתכונה חזותית.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1388118830"
+    ],
+    "evidence": {
+      "sourceRevision": 1388118830,
+      "anchor": "rounded",
+      "title": "Bouba/kiki effect",
+      "excerpt": "nsense words, tend to associate certain \"soft\" sounds (like bouba and maluma) with a rounded shape and other \"hard\" sounds (like kiki and takete) with a spiky shape. Its discovery dates back to the 1920s, when psychologist",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Air bearing",
+    "category": "science",
+    "title": "מיסב שמרחף על שכבת אוויר",
+    "fact": "מיסב אוויר משתמש בשכבה דקה של גז בין שני משטחים. כך החלקים יכולים לנוע בלי לגעת זה בזה בתנאי העבודה, והחיכוך קטן מאוד.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1383784463"
+    ],
+    "evidence": {
+      "sourceRevision": 1383784463,
+      "anchor": "thin film",
+      "title": "Air bearing",
+      "excerpt": " bearings (also known as aerostatic or aerodynamic bearings) are bearings that use a thin film of pressurized gas to provide a low friction load-bearing interface between surfaces. The two surfaces do not touch, thus avoidin",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Anodizing",
+    "category": "science",
+    "title": "שכבת הגנה שצומחת מתוך המתכת",
+    "fact": "באילגון מעבירים זרם חשמלי דרך מערכת שבה המתכת משמשת כאנודה. התהליך מעבה את שכבת התחמוצת על פני השטח, ויכול לשפר את העמידות לשחיקה ולקורוזיה.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1383800174"
+    ],
+    "evidence": {
+      "sourceRevision": 1383800174,
+      "anchor": "oxide layer",
+      "title": "Anodizing",
+      "excerpt": "is an electrolytic passivation process used to increase the thickness of the natural oxide layer on the surface of metal parts. The process is called anodizing because the part to be treated forms the anode electrode of an ele",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Heat pipe",
+    "category": "science",
+    "title": "קירור באמצעות נוזל שמחליף מצב צבירה",
+    "fact": "בצינור חום נוזל מתאדה בחלק החם ומתעבה בחלק הקר. המחזור מעביר חום לאורך הצינור בלי להזדקק למשאבה חיצונית במרבית המימושים.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1368764634"
+    ],
+    "evidence": {
+      "sourceRevision": 1368764634,
+      "anchor": "phase transition",
+      "title": "Heat pipe",
+      "excerpt": "A heat pipe is a heat-transfer device that employs phase transition to transfer heat between two solid interfaces. At the hot interface of a heat pipe, a volatile liquid in contact with a thermally",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Aerogel",
+    "category": "science",
+    "title": "מוצק קל שמלא בחללים",
+    "fact": "אירוג'ל מתקבל כשמחליפים את הנוזל שבג'ל בגז בלי למוטט את המבנה שלו. כך נשאר מוצק נקבובי מאוד, שבחלק מסוגיו שימש לבידוד.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1388923615"
+    ],
+    "evidence": {
+      "sourceRevision": 1388923615,
+      "anchor": "porous",
+      "title": "Aerogel",
+      "excerpt": "Aerogels are a class of synthetic porous ultralight material derived from a gel, in which the liquid component for the gel has been replaced with a gas, without significa",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Strain gauge",
+    "category": "science",
+    "title": "מד שמתרגם עיוות זעיר לשינוי חשמלי",
+    "fact": "במד עיבור מתכתי נפוץ, כאשר החומר שאליו המד הודבק מתארך, גם המוליך הדק שבמד מתארך. השינוי בהתנגדות החשמלית מאפשר למדוד את העיוות.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1385526544"
+    ],
+    "evidence": {
+      "sourceRevision": 1385526544,
+      "anchor": "resistance",
+      "title": "Strain gauge",
+      "excerpt": " hysteresis. As the object is deformed, the foil is deformed, causing its electrical resistance to change. This resistance change, usually measured using a Wheatstone bridge, is related to the strain by the quantity known as ",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Woodpecker finch",
+    "category": "nature",
+    "title": "ציפור שמשתמשת בכלי דק כדי להגיע לזחל",
+    "fact": "פרוש הנקר מאיי גלאפגוס משתמש לפעמים בזרד או בקוץ כדי לחלץ חסרי חוליות מחורים. הכלי מאפשר לו להגיע לטרף שמקורו לבדו אינו מגיע אליו.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1355295803"
+    ],
+    "evidence": {
+      "sourceRevision": 1355295803,
+      "anchor": "tool",
+      "title": "Woodpecker finch",
+      "excerpt": "d. The most distinctive characteristic of woodpecker finches is their ability to use tools for foraging. This behaviour indicates that they have highly specialized cognitive abilities. Woodpecker finches have also shown",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Ginkgo biloba",
+    "category": "nature",
+    "title": "עץ שהוא נציג יחיד של קבוצה עתיקה",
+    "fact": "הגינקו הוא המין החי היחיד שנותר בסדרת הגינקואלים. הוא מוכר בעלים דמויי מניפה ובשושלת שלה נציגים רבים בתיעוד המאובנים.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1389437066"
+    ],
+    "evidence": {
+      "sourceRevision": 1389437066,
+      "anchor": "living species",
+      "title": "Ginkgo biloba",
+      "excerpt": " Taxonomy below) is a species of gymnosperm tree native to East Asia. It is the last living species in the order Ginkgoales, which first appeared over 290 million years ago. Fossils similar to the living species, belonging to the",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Naked mole-rat",
+    "category": "nature",
+    "title": "יונקים שחיים בחלוקת תפקידים יוצאת דופן",
+    "fact": "בחולדים העירומים יש מושבות שבהן רוב הפרטים אינם מתרבים, ורבייה מתרכזת בנקבה דומיננטית ובמספר קטן של זכרים. מבנה חברתי כזה נדיר בקרב יונקים.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1386190830"
+    ],
+    "evidence": {
+      "sourceRevision": 1386190830,
+      "anchor": "eusocial",
+      "title": "Naked mole-rat",
+      "excerpt": "ctothermic (cold-blooded) form of body temperature regulation, as well as exhibiting eusociality, a complex social structure including a reproductive division of labour, separation of reproductive and non-reproductive caste",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Osmoregulation",
+    "category": "nature",
+    "title": "המאבק של יצורים לשמור על מאזן מים ומלחים",
+    "fact": "ויסות אוסמוטי מאפשר ליצורים לשמור על ריכוזי מים ומומסים בגופם בטווח מתאים. בעלי חיים החיים במים מתוקים מתמודדים עם תנאים שונים מאלה שחיים בים.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1382099297"
+    ],
+    "evidence": {
+      "sourceRevision": 1382099297,
+      "anchor": "osmotic pressure",
+      "title": "Osmoregulation",
+      "excerpt": "Osmoregulation is the active regulation of the osmotic pressure of an organism's body fluids, detected by osmoreceptors, to maintain the homeostasis of the organism's water content; that is, it",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Cuneiform",
+    "category": "history",
+    "title": "כתב שנוצר מלחיצות בחומר",
+    "fact": "כתב יתדות נכתב באמצעות לחיצה של חרט בחומר רך, לרוב לוח חרס. צורת הלחיצה יצרה את הסימנים הדמויים ליתד, ושפות שונות השתמשו במערכת הכתב לאורך דורות.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1388905274"
+    ],
+    "evidence": {
+      "sourceRevision": 1388905274,
+      "anchor": "clay tablets",
+      "title": "Cuneiform",
+      "excerpt": " dating to the period until c. 2900 BC. Originally, pictographs were either drawn on clay tablets in vertical columns with a sharpened reed stylus or incised in stone. This early style lacked the characteristic wedge shape of t",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Svalbard Global Seed Vault",
+    "category": "history",
+    "title": "כספת שמחזיקה גיבוי של זרעי חקלאות",
+    "fact": "כספת הזרעים בסבאלברד שומרת העתקים של דגימות זרעים מבנקי גנים שונים. היא נועדה לשמש גיבוי אם האוספים המקוריים ייפגעו, והדגימות נשארות בשליטת מי שהפקידו אותן.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1389051902"
+    ],
+    "evidence": {
+      "sourceRevision": 1389051902,
+      "anchor": "seed banks",
+      "title": "Svalbard Global Seed Vault",
+      "excerpt": "e. According to The Economist, \"the Svalbard vault is a backup for the world's 1,750 seed banks, storehouses of agricultural biodiversity.\" Norwegian law has prohibited the storing of genetically modified seeds at the vault. ",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Great Zimbabwe",
+    "category": "history",
+    "title": "קירות אבן שנבנו בלי מלט",
+    "fact": "בגרייט זימבבואה שרדו חומות אבן שהוקמו ללא חומר מליטה. הן חלק ממתחם עירוני שהיה מרכז חשוב בדרום יבשת אפריקה.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390347633"
+    ],
+    "evidence": {
+      "sourceRevision": 1390347633,
+      "anchor": "mortar",
+      "title": "Great Zimbabwe",
+      "excerpt": "The Great Enclosure, with its 11 m (36 ft) high dry stone walls (constructed without mortar), was built during the 13th and 14th centuries, and likely served as the royal residence, with demarcated public spaces for ritua",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Library of Ashurbanipal",
+    "category": "history",
+    "title": "ספרייה של לוחות במקום ספרים",
+    "fact": "הספרייה של אשורבניפל בנינוה כללה אלפי לוחות חרס ושברים, כתובים בכתב יתדות. בין הטקסטים שנשתמרו נמצאו נוסחים של עלילות גילגמש.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1383242682"
+    ],
+    "evidence": {
+      "sourceRevision": 1383242682,
+      "anchor": "Gilgamesh",
+      "title": "Library of Ashurbanipal",
+      "excerpt": "arious languages from the 7th century BCE. Among its holdings was the famous Epic of Gilgamesh. Ashurbanipal's Library gives modern historians information regarding people of the ancient Near East. In his Outline of History,",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Qhapaq Ñan",
+    "category": "history",
+    "title": "מערכת דרכים שחיברה חלקים מן האנדים",
+    "fact": "רשת הדרכים של האינקה חיברה מחוזות על פני שטח הררי גדול. היא כללה דרכים ותיקות שקיבלו שימוש חדש לצד קטעים שנבנו והורחבו בתקופת האימפריה.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1386116025"
+    ],
+    "evidence": {
+      "sourceRevision": 1386116025,
+      "anchor": "road system",
+      "title": "Inca road system",
+      "excerpt": "The Inca road system (also spelled Inka road system and in Quechua: Qhapaq Ñan meaning \"royal road\") was the most extensive and advanced transportatio",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Adhan",
+    "category": "spirit",
+    "title": "קריאה שקודמת לתפילה",
+    "fact": "האד'אן הוא הקריאה המוסלמית לתפילה. המואזין משמיע נוסח מוסכם כדי לציין את בוא זמן התפילה, והגייה וניגון משתנים בין מסורות.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1383725803"
+    ],
+    "evidence": {
+      "sourceRevision": 1383725803,
+      "anchor": "call to prayer",
+      "title": "Adhan",
+      "excerpt": "The adhan (Arabic: أَذَان, romanized: Aḏān, IPA: [ʔaˈðaːn]) is the Islamic call to prayer, usually recited by a muezzin, traditionally from the minaret of a mosque, shortly before each of the five obligatory daily praye",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Tefillin",
+    "category": "spirit",
+    "title": "טקסטים בתוך בתי עור קטנים",
+    "fact": "תפילין כוללות פרשיות מן התורה הכתובות על קלף ומונחות בבתי עור. במסורת היהודית קושרים בית אחד לזרוע ואת האחר לראש.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390205001"
+    ],
+    "evidence": {
+      "sourceRevision": 1390205001,
+      "anchor": "parchment",
+      "title": "Tefillin",
+      "excerpt": "ies, are sets of small black leather boxes with leather straps containing scrolls of parchment inscribed with verses from the Torah. Tefillin are traditionally worn by male adult Jews during Shacharit on weekdays. In Orthodo",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Eid al-Fitr",
+    "category": "spirit",
+    "title": "חג עם תום חודש הצום",
+    "fact": "עיד אל־פיטר מציין את סיום צום הרמדאן. אחד ממנהגיו הוא תפילת חג קהילתית, ולצדה מסורות של ביקורים, ארוחות ונתינה המשתנות בין מקומות.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1389351160"
+    ],
+    "evidence": {
+      "sourceRevision": 1389351160,
+      "anchor": "fasting",
+      "title": "Eid al-Fitr",
+      "excerpt": " celebrated by Muslims worldwide as it marks the end of the month-long, dawn-to-dusk fasting (sawm) during Ramadan. The holiday is known under various other names in different languages and countries around the world. Eid ",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Sukkot",
+    "category": "spirit",
+    "title": "סכך מן הצומח מעל מקום המגורים הזמני",
+    "fact": "סוכה בחג הסוכות מכוסה בסכך, שמכינים מחומר צמחי תלוש המתאים לכללי המסורת. מבנה זמני זה משמש משפחות וקהילות לארוחות ולפעילויות במהלך החג.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1383645755"
+    ],
+    "evidence": {
+      "sourceRevision": 1383645755,
+      "anchor": "sukkah",
+      "title": "Sukkot",
+      "excerpt": "of the Exodus from Egypt, Sukkot's observance is characterised by festive meals in a sukkah, a temporary wood-covered hut, and the taking of the four species. The names used in the Torah are \"Festival of Ingathering\" (or ",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Christian pilgrimage",
+    "category": "spirit",
+    "title": "מסע אל אתרים שמקבלים משמעות דתית",
+    "fact": "בנצרות עלייה לרגל יכולה להיות מסע לאתר הקשור לחיי ישו, לקבר קדוש או למקום פולחן אחר. לצד ירושלים ורומא, סנטיאגו דה קומפוסטלה הוא יעד היסטורי מרכזי.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1382555920"
+    ],
+    "evidence": {
+      "sourceRevision": 1382555920,
+      "anchor": "Santiago",
+      "title": "Christian pilgrimage",
+      "excerpt": "The Way of St. James (el Camino de Santiago), is the pilgrimage to the Cathedral of Santiago de Compostela where legend has it that it holds the remains of the apostle, Sain",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Lunar libration",
+    "category": "space",
+    "title": "התנודה הקטנה שמאפשרת לראות קצת מעבר לחצי הירח",
+    "fact": "הליברציה היא שינוי מחזורי קל במראה הירח מכדור הארץ. בזכותה, לאורך זמן אפשר לראות מעט יותר ממחצית פני השטח, אף שאיננו רואים את כל השטח הזה בבת אחת.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1377412917"
+    ],
+    "evidence": {
+      "sourceRevision": 1377412917,
+      "anchor": "59%",
+      "title": "Libration",
+      "excerpt": "e picture is only approximately true since over time, slightly more than half (about 59% in total) of the Moon's surface is seen from Earth because of libration. Lunar librations arise in broadly two ways—firstly, geom",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Io (moon)",
+    "category": "space",
+    "title": "פעילות געשית שניזונה מכוחות גאות",
+    "fact": "איו, אחד מירחי צדק, פעיל מאוד מבחינה געשית. כוחות הגאות משנים את צורת הירח במהלך מסלולו, והעיוות החוזר תורם לחימום הפנים שלו.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1385653099"
+    ],
+    "evidence": {
+      "sourceRevision": 1385653099,
+      "anchor": "tidal heating",
+      "title": "Io (moon)",
+      "excerpt": "cally active object in the Solar System. This extreme geologic activity results from tidal heating from friction generated within Io's interior as it is pulled between Jupiter and two other Galilean moons—Europa and Ganymede. Se",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Chandrasekhar limit",
+    "category": "space",
+    "title": "גבול מסה לננס לבן",
+    "fact": "גבול צ'נדראסקאר מתאר את המסה המרבית בקירוב של ננס לבן יציב הנתמך בלחץ ניוון האלקטרונים. הגבול קשור להרכב הכוכב, והמשך התפתחותו תלוי גם בתנאים נוספים.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1379127080"
+    ],
+    "evidence": {
+      "sourceRevision": 1379127080,
+      "anchor": "electron degeneracy pressure",
+      "title": "Chandrasekhar limit",
+      "excerpt": "stable white dwarf star. These stars resist gravitational collapse primarily through electron degeneracy pressure, compared to main sequence stars, which resist collapse through thermal pressure. The Chandrasekhar limit is the mass above which",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Lagrange point",
+    "category": "space",
+    "title": "המקומות שבהם קל יחסית להישאר בקצב ההקפה",
+    "fact": "נקודות לגראנז' הן מיקומים מוגדרים ביחס לשני גופים המקיפים זה את זה. גוף קטן ליד נקודה כזאת יכול לשמור בקירוב על מיקומו ביחס לשניהם, לפי מידת יציבות הנקודה.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1388938179"
+    ],
+    "evidence": {
+      "sourceRevision": 1388938179,
+      "anchor": "two large bodies",
+      "title": "Lagrange point",
+      "excerpt": "elestial body at that point. At the Lagrange points, the gravitational forces of the two large bodies and the centrifugal pseudo-force balance each other. This can make Lagrange points an excellent location for satellites, as orbit",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Proper motion",
+    "category": "space",
+    "title": "כוכבים זזים על רקע השמיים",
+    "fact": "תנועה עצמית היא שינוי המיקום הזוויתי של כוכב על כיפת השמיים לאורך זמן, אחרי שמפרידים השפעות אחרות כמו הפרלקסה השנתית. היא קשורה לרכיב התנועה הצידה ביחס לצופה.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1370787685"
+    ],
+    "evidence": {
+      "sourceRevision": 1370787685,
+      "anchor": "angular",
+      "title": "Proper motion",
+      "excerpt": "Proper motion is the angular speed of an astronomical object, such as a star, as it moves across the sky. It is an astrometric measure, giving an object's cha",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Triple jump",
+    "category": "sport",
+    "title": "שלוש תנועות שמרכיבות קפיצה אחת",
+    "fact": "בקפיצה משולשת באתלטיקה, הספורטאי מבצע דילוג, צעד וקפיצה. אחרי הדילוג נוחתים על אותה רגל שממנה זינקו, ואילו הצעד מסתיים בנחיתה על הרגל האחרת.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1389126817"
+    ],
+    "evidence": {
+      "sourceRevision": 1389126817,
+      "anchor": "hop",
+      "title": "Triple jump",
+      "excerpt": "The triple jump, sometimes referred to as the hop, step and jump or the hop, skip and jump, is a track and field event, similar to long jump. As a group, the two events are referr",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Hammer throw",
+    "category": "sport",
+    "title": "הפטיש האולימפי אינו פטיש עבודה",
+    "fact": "ביידוי פטיש, המכשיר כולל כדור מתכת, תיל וידית. הספורטאי מסתובב כדי להאיץ את הכדור לפני שחרורו, והמדידה מבוססת על נקודת הנחיתה.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390434290"
+    ],
+    "evidence": {
+      "sourceRevision": 1390434290,
+      "anchor": "wire",
+      "title": "Hammer throw",
+      "excerpt": " the tools also called by that name. It consists of a metal ball attached by a steel wire to a grip. These three components are each separate and can move independently. Both the size and weight of the ball vary between",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Omnium",
+    "category": "sport",
+    "title": "תחרות אחת שמאגדת כמה מרוצי מסלול",
+    "fact": "האומניום באופני מסלול הוא תחרות רב־מקצועית. הרוכבים מתחרים בכמה סוגי מרוץ, והניקוד המשולב משקף הצלחה ביותר ממיומנות אחת.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1334699943"
+    ],
+    "evidence": {
+      "sourceRevision": 1334699943,
+      "anchor": "multiple race",
+      "title": "Omnium",
+      "excerpt": "An omnium (from Latin omnium: of all, belonging to all) is a multiple race event in track cycling. Historically, the omnium has had a variety of formats. Starting in 2017, the omnium has consisted of four",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Skeleton (sport)",
+    "category": "sport",
+    "title": "גלישה על הקרח בראש קדימה",
+    "fact": "בענף סקלטון הגולשים שוכבים על הבטן על מזחלת קטנה ויורדים במסלול קרח כשראשם פונה קדימה. תנוחת הגוף מבדילה אותו מענף הלוג' שבו מחליקים ברגליים קדימה.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1357389621"
+    ],
+    "evidence": {
+      "sourceRevision": 1357389621,
+      "anchor": "head-first",
+      "title": "Skeleton (sport)",
+      "excerpt": " as a skeleton bobsled (or bobsleigh), down a frozen track while lying face down and head-first. The sport and the sled may have been named for the sled's resemblance to a ribcage. Unlike other sliding sports bobsleigh and lu",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Keirin",
+    "category": "sport",
+    "title": "אופניים שמתחילים מאחורי קוצב מהירות",
+    "fact": "בקיירין, תחרות אופני מסלול שמקורה ביפן, הרוכבים מתחילים מאחורי קוצב מהירות. אחרי שהוא עוזב את המסלול הם מתחרים בספרינט לקו הסיום.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1389075155"
+    ],
+    "evidence": {
+      "sourceRevision": 1389075155,
+      "anchor": "Japan",
+      "title": "Keirin",
+      "excerpt": "peed-controlled start behind a motorised or non-motorised pacer. It was developed in Japan around 1948 for gambling purposes, and became an official event at the 2000 Olympics in Sydney, Australia.",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Aphantasia",
+    "category": "mind",
+    "title": "כשרואים בעיניים אבל קשה לדמיין תמונה",
+    "fact": "אפנטזיה מתארת יכולת מוגבלת או היעדר יכולת ליצור דימוי חזותי באופן רצוני. היא נוגעת לדמיון החזותי ואינה מעידה כשלעצמה על איכות הראייה.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1388875597"
+    ],
+    "evidence": {
+      "sourceRevision": 1388875597,
+      "anchor": "mental imagery",
+      "title": "Aphantasia",
+      "excerpt": "e considered the opposite of hyperphantasia, the condition of having extremely vivid mental imagery. The phenomenon was first described by Francis Galton in 1880, but it remained largely unstudied until 2005. Interest in the phen",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Synesthesia",
+    "category": "mind",
+    "title": "כשאות או מספר מתקשרים לצבע",
+    "fact": "בסינסתזיה, גירוי מסוג אחד מעורר גם חוויה נוספת. לדוגמה, אנשים מסוימים מדווחים שאותיות או מספרים מסוימים קשורים אצלם בקביעות לצבעים.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1388533926"
+    ],
+    "evidence": {
+      "sourceRevision": 1388533926,
+      "anchor": "grapheme",
+      "title": "Synesthesia",
+      "excerpt": "ific type of synesthesia that they have. In one common form of synesthesia, known as grapheme–color synesthesia or color–graphemic synesthesia, letters or numbers are perceived as inherently colored. In spatial-sequence, or",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Zeigarnik effect",
+    "category": "mind",
+    "title": "משימה שלא הסתיימה יכולה להישאר במחשבה",
+    "fact": "אפקט זייגרניק קשור לתצפית שלפיה לפעמים זוכרים משימות שהופסקו טוב יותר ממשימות שהושלמו. תוצאות המחקרים אינן אחידות, והקשר שבו בוחנים את הזיכרון משנה.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1386568505"
+    ],
+    "evidence": {
+      "sourceRevision": 1386568505,
+      "anchor": "unfinished",
+      "title": "Zeigarnik effect",
+      "excerpt": "fter Lithuanian-Soviet psychologist Bluma Zeigarnik) postulates that people remember unfinished or interrupted tasks better than completed tasks. In Gestalt psychology, the Zeigarnik effect has been used to demonstrate the ge",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Loss aversion",
+    "category": "money",
+    "title": "הפסד ורווח באותו סכום לא תמיד מרגישים שווים",
+    "fact": "רתיעה מהפסד מתארת בחלק ממצבי ההחלטה נטייה לתת משקל גדול יותר להפסד מאשר לרווח שקול. עוצמת ההשפעה תלויה באופן הצגת האפשרויות ובהקשר.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1383720451"
+    ],
+    "evidence": {
+      "sourceRevision": 1383720451,
+      "anchor": "losses",
+      "title": "Loss aversion",
+      "excerpt": "thus being more \"painful\" than the satisfaction from a comparable gain. Empirically, losses tend to be treated as if they were twice as large as an equivalent gain. Loss aversion was first proposed by Amos Tversky and Dan",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Purchasing power parity",
+    "category": "money",
+    "title": "אותו סל, מטבעות שונים",
+    "fact": "שוויון כוח קנייה משווה מה אפשר לקנות במטבעות שונים בעזרת מחירים של סל מוצרים ושירותים. השוואה כזאת עונה על שאלה שונה מהמרת הכסף לפי שער השוק.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1390606493"
+    ],
+    "evidence": {
+      "sourceRevision": 1390606493,
+      "anchor": "basket",
+      "title": "Purchasing power parity",
+      "excerpt": " of the countries' currencies. PPP is effectively the ratio of the price of a market basket at one location divided by the price of the basket of goods at a different location. The PPP rate may differ from the market exch",
+      "checkedOn": "2026-12-10"
+    }
+  },
+  {
+    "topic": "Yield curve",
+    "category": "money",
+    "title": "איך ריבית משתנה לפי משך ההלוואה?",
+    "fact": "עקום תשואה מציג תשואות של איגרות חוב דומות בטווחי פירעון שונים. במקרים מסוימים התשואה הקצרה גבוהה מהארוכה, מצב המכונה היפוך של עקום התשואה.",
+    "sources": [
+      "https://en.wikipedia.org/w/index.php?oldid=1389230664"
+    ],
+    "evidence": {
+      "sourceRevision": 1389230664,
+      "anchor": "maturity",
+      "title": "Yield curve",
+      "excerpt": "A yield curve shows the relationship between yields and time to maturity for a set of comparable debt securities. In practice the term usually refers to curves built from a single issuer or market segme",
+      "checkedOn": "2026-12-10"
+    }
+  }
+]

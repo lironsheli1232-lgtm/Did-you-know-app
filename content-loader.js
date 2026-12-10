@@ -25,13 +25,14 @@
         article.category.trim() &&
         typeof article.teaser === "string" &&
         article.teaser.trim() &&
-        typeof article.image === "string" &&
-        /^https:\/\//.test(article.image) &&
         Array.isArray(article.body) &&
-        article.body.length > 0 &&
-        article.body.every(
-          paragraph => typeof paragraph === "string"
-        )
+        (article.body.length
+          ? typeof article.image === "string" &&
+            /^https:\/\//.test(article.image) &&
+            article.body.every(paragraph => typeof paragraph === "string")
+          : typeof article.fact === "string" &&
+            article.fact.trim() &&
+            (!article.image || /^https:\/\//.test(article.image)))
       );
     }
 
