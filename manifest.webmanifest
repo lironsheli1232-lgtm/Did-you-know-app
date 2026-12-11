@@ -1,1 +1,16 @@
-{"name": "Did u know?", "short_name": "Did u know?", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#fff4e5", "theme_color": "#fff3df", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}]}
+{
+  "name": "AJNA",
+  "short_name": "AJNA",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7faf7",
+  "theme_color": "#f7faf7",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

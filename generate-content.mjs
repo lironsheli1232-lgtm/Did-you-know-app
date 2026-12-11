@@ -28,14 +28,37 @@ function validSource(value) {
   }
 }
 
-function invalid(candidate) {
+function publicSource(value) {
+  try {
+    const url = new URL(value);
+    return url.protocol === "https:" && !url.username && !url.password && url.pathname !== "/";
+  } catch {
+    return false;
+  }
+}
+
+function pinnedEvidence(candidate) {
+  const {sourceRevision, anchor, excerpt} = candidate.evidence || {};
+  if (!/^\d+$/u.test(String(sourceRevision)) || typeof anchor !== "string" ||
+      typeof excerpt !== "string") return false;
+  const claim = normalize(anchor);
+  return claim.length >= 12 && normalize(excerpt).includes(claim) &&
+    candidate.sources.includes("https://en.wikipedia.org/w/index.php?oldid=" + sourceRevision);
+}
+
+function invalid(candidate, origin) {
   if (!candidate || typeof candidate !== "object") return "invalid-candidate";
   if (!Object.hasOwn(categories,candidate.category)) return "unknown-category";
-  if (!Array.isArray(candidate.sources) || !candidate.sources.length || !candidate.sources.every(validSource) || !candidate.evidence?.anchor) return "missing-source-evidence";
+  const daily = origin === "daily-editorial";
+  if (!Array.isArray(candidate.sources) || !candidate.sources.length ||
+      !candidate.sources.every(daily ? publicSource : validSource) || !candidate.evidence?.anchor) {
+    return "missing-source-evidence";
+  }
+  if (daily && !pinnedEvidence(candidate)) return "missing-pinned-evidence";
   if (![candidate.topic,candidate.title,candidate.fact].every(t=>typeof t === "string" && t.trim())) return "missing-text";
   if (!/\p{Script=Hebrew}/u.test(candidate.title) || !/\p{Script=Hebrew}/u.test(candidate.fact) ||
       /[\uFFFD\u200B\uFEFF]|\p{Script=Arabic}/u.test(candidate.title+" "+candidate.fact)) return "invalid-hebrew-text";
-  if (candidate.fact.trim().split(/\s+/u).length > 65) return "over-short-fact-limit";
+  if (candidate.fact.trim().length > 900) return "over-short-fact-limit";
   return null;
 }
 
@@ -43,6 +66,7 @@ function registry(database) {
   const seen = {topic:new Set(),title:new Set(),fact:new Set(),id:new Set(),source:new Set()};
   const remember = item => {
     for (const key of ["topic","title","id"]) if (item[key]) seen[key].add(normalize(item[key]));
+    for (const title of item.previousTitles || []) seen.title.add(normalize(title));
     if (item.fact || item.teaser) seen.fact.add(normalize(item.fact || item.teaser));
     for (const source of item.sources || []) seen.source.add(source);
   };
@@ -61,7 +85,7 @@ export function publish(database, queue, {now = new Date(), bootstrap = false, l
   const available = [];
   const rejected = {};
   for (const candidate of queue) {
-    const issue = invalid(candidate);
+    const issue = invalid(candidate, origin);
     if (issue) {
       rejected[issue] = (rejected[issue] || 0)+1;
       continue;
@@ -179,7 +203,8 @@ async function main() {
   let sourceFailure=null;
   const lastLive=database.articles.filter(a=>a.provenance?.kind==="usgs").map(a=>a.date).sort().at(-1);
   const canFetch = !lastLive || Date.parse(today)-Date.parse(lastLive)>=7*86400000;
-  if (!fresh && !flags.has("--drain") && !flags.has("--offline") && result.budget && !result.queued && canFetch && !result.added.length) {
+  if (!fresh && flags.has("--live-feed") && !flags.has("--drain") && !flags.has("--offline") &&
+      result.budget && !result.queued && canFetch && !result.added.length) {
     try {
       externalRequests=1;
       const response=await cachedFeed(process.env.AJNA_FEED_CACHE);

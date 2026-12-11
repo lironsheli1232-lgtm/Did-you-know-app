@@ -7,7 +7,7 @@ const now = new Date("2026-12-11T12:00:00Z");
 const source = "https://en.wikipedia.org/w/index.php?oldid=";
 const item = index => ({
   topic:"Topic "+index,title:"עובדה "+index,fact:"טקסט בעברית לעובדה "+index,category:index%2 ? "science" : "sport",
-  sources:[source+index],evidence:{anchor:"test",sourceRevision:index,checkedOn:"2026-12-10"}
+  sources:[source+index],evidence:{anchor:"a specific claim",excerpt:"The source contains a specific claim in context.",sourceRevision:index,checkedOn:"2026-12-10"}
 });
 const base = {articles:[{id:"existing",title:"מאמר",body:["טקסט קיים"],date:"2026-12-01"}],
   reserve:[{id:"reserve",topic:"Topic 1",body:["תוכן בארכיון"]}],settings:{keep:true}};
@@ -77,4 +77,24 @@ test("daily publication caps each topic category and rejects items from a prior 
   assert.deepEqual(Object.values(first.byCategory),Array(8).fill(5));
   assert.equal(first.rejected["not-created-and-checked-today"],1);
   assert.equal(publishFresh(first.database,candidates,now).added.length,0);
+});
+
+
+test("fresh batches can skip a day and require an excerpt tied to the pinned source", async () => {
+  const {publishFresh} = await import("../generate-content.mjs");
+  const createdOn = "2026-12-11";
+  const empty = publishFresh(base, [], now);
+  assert.equal(empty.database, base);
+  assert.deepEqual(Object.values(empty.byCategory), Array(8).fill(0));
+
+  const draft = item(7);
+  const fresh = {...draft, createdOn, evidence:{...draft.evidence, checkedOn:createdOn}};
+  const unsupported = {...fresh, evidence:{...fresh.evidence, excerpt:"An unrelated sentence"}};
+  assert.deepEqual(publishFresh(base, [unsupported], now).rejected, {"missing-pinned-evidence":1});
+  const wrongRevision = {...fresh, evidence:{...fresh.evidence, sourceRevision:8}};
+  assert.deepEqual(publishFresh(base, [wrongRevision], now).rejected, {"missing-pinned-evidence":1});
+  assert.equal(publishFresh(base, [fresh], now).added.length, 1);
+
+  const archive = {...base, articles:[{...base.articles[0], previousTitles:[fresh.title]}]};
+  assert.deepEqual(publishFresh(archive, [fresh], now).rejected, {"duplicate-topic-title-text-or-source":1});
 });

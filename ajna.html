@@ -6,404 +6,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="theme-color" content="#073A68">
+<meta name="theme-color" content="#f7faf7">
 <link rel="apple-touch-icon" href="./icon.PNG">
+<link rel="manifest" href="./manifest.webmanifest">
 <title>AJNA</title>
 
-<style>
-:root {
-  --deep: #073A68;
-  --mid: #087EB5;
-  --glow: #49E1E8;
-  --ink: #ffffff;
-  --soft: #e6f7ff;
-  --accent: #086b91;
-}
-
-* {
-  box-sizing: border-box;
-}
-
-[hidden] {
-  display: none !important;
-}
-
-body {
-  margin: 0;
-  min-height: 100dvh;
-  background: var(--deep);
-  color: var(--ink);
-  font-family: -apple-system, BlinkMacSystemFont, Arial, sans-serif;
-  -webkit-tap-highlight-color: transparent;
-}
-
-.ambient {
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  background:
-    radial-gradient(ellipse at 85% 5%, var(--glow), transparent 48%),
-    radial-gradient(ellipse at 0% 65%, var(--mid), transparent 65%),
-    linear-gradient(150deg, var(--mid), var(--deep) 80%);
-}
-
-main {
-  width: 100%;
-  max-width: 560px;
-  min-height: 100dvh;
-  margin: auto;
-  padding: calc(25px + env(safe-area-inset-top)) 19px calc(24px + env(safe-area-inset-bottom));
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-header {
-  position: relative;
-  width: 100%;
-  text-align: center;
-  padding: 5px 0 22px;
-}
-
-.logo {
-  font-family: Georgia, serif;
-  font-size: 45px;
-  font-weight: 400;
-  letter-spacing: 13px;
-  padding-left: 13px;
-  color: var(--ink);
-}
-
-.subtitle {
-  font-size: 15px;
-  line-height: 1.7;
-  color: var(--soft);
-  margin: 12px 0 0;
-}
-
-#menu {
-  position: absolute;
-  top: 10px;
-  right: 0;
-  padding: 8px;
-  border: 0;
-  background: transparent;
-  color: var(--ink);
-  cursor: pointer;
-}
-
-#menu svg {
-  width: 25px;
-  height: 25px;
-  stroke: currentColor;
-  stroke-width: 2;
-  stroke-linecap: round;
-  fill: none;
-}
-
-#shade {
-  position: fixed;
-  inset: 0;
-  background: #00000080;
-  z-index: 99;
-}
-
-#panel {
-  position: fixed;
-  top: 0;
-  right: 0;
-  bottom: 0;
-  width: min(340px, 88vw);
-  background: #073A68;
-  color: white;
-  padding: calc(28px + env(safe-area-inset-top)) 22px calc(25px + env(safe-area-inset-bottom));
-  overflow-y: auto;
-  z-index: 100;
-  box-shadow: -10px 0 40px #00000040;
-}
-
-#panel h3 {
-  font-size: 23px;
-  margin: 12px 0;
-}
-
-#panel p {
-  font-size: 14px;
-  color: #cce9ff;
-  line-height: 1.6;
-}
-
-#panel label {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 13px 0;
-  font-size: 16px;
-  cursor: pointer;
-  text-decoration: none;
-}
-
-#panel input {
-  appearance: none;
-  -webkit-appearance: none;
-  width: 24px;
-  height: 24px;
-  flex-shrink: 0;
-  border: 1px solid #ffffff80;
-  border-radius: 5px;
-  margin: 0;
-  display: grid;
-  place-items: center;
-  cursor: pointer;
-}
-
-#panel input:checked {
-  background: #49E1E8;
-  border-color: #49E1E8;
-}
-
-#panel input:checked::after {
-  content: "";
-  width: 12px;
-  height: 6px;
-  border-left: 3px solid #073A68;
-  border-bottom: 3px solid #073A68;
-  transform: rotate(-45deg);
-}
-
-#panel hr {
-  border: 0;
-  border-top: 1px solid #ffffff30;
-}
-
-#closeMenu {
-  float: left;
-  background: transparent;
-  color: white;
-  border: 0;
-  font-size: 28px;
-  cursor: pointer;
-}
-
-#saveInterests {
-  width: 100%;
-  padding: 15px;
-  margin-top: 12px;
-  border: 0;
-  border-radius: 30px;
-  background: #49E1E8;
-  color: #073A68;
-  font-size: 16px;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-#fact {
-  width: 100%;
-  background: #ffffff;
-  color: #17212c;
-  border-radius: 25px;
-  overflow: hidden;
-  box-shadow: 0 20px 55px #00000025, 0 2px 8px #00000012;
-  touch-action: pan-y;
-}
-
-#fact.enter {
-  animation: slideIn .42s ease both;
-}
-
-@keyframes slideIn {
-  from {
-    opacity: 0;
-    transform: translateX(-22px) scale(.98);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0) scale(1);
-  }
-}
-
-.image-wrap {
-  position: relative;
-  background: #eef1f5;
-}
-
-#photo {
-  display: block;
-  width: 100%;
-  height: clamp(210px, 65vw, 310px);
-  object-fit: cover;
-}
-
-#category {
-  position: absolute;
-  bottom: 15px;
-  right: 15px;
-  color: white;
-  background: var(--accent);
-  padding: 8px 15px;
-  border-radius: 30px;
-  font-size: 12px;
-  font-weight: 600;
-}
-
-.image-wrap.no-image {
-  padding: 20px;
-}
-
-.image-wrap.no-image #category {
-  position: static;
-  display: inline-block;
-}
-
-.content {
-  padding: 24px 23px 26px;
-}
-
-.eyebrow {
-  color: var(--accent);
-  font-size: 13px;
-  font-weight: 600;
-  margin: 0 0 10px;
-}
-
-h2 {
-  font-size: 27px;
-  font-weight: 750;
-  line-height: 1.35;
-  letter-spacing: -.4px;
-  color: #17212c;
-  margin: 0 0 16px;
-}
-
-#description {
-  font-size: 17px;
-  line-height: 1.9;
-  color: #394350;
-  white-space: pre-line;
-  margin: 0 0 20px;
-}
-
-.sources {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 14px;
-  padding-top: 15px;
-  border-top: 1px solid #edf0f3;
-}
-
-.sources a {
-  font-size: 12px;
-  color: var(--accent);
-  text-decoration: none;
-}
-
-.actions {
-  width: 100%;
-  text-align: center;
-  margin-top: 25px;
-}
-
-main:not(.started) .actions {
-  margin-top: auto;
-  margin-bottom: auto;
-  padding: 70px 0;
-}
-
-.navigation {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-}
-
-#discover {
-  flex: 1;
-  max-width: 310px;
-  padding: 18px 15px;
-  border: none;
-  border-radius: 50px;
-  background: white;
-  color: var(--accent);
-  font-family: inherit;
-  font-size: 18px;
-  font-weight: 700;
-  cursor: pointer;
-  box-shadow: 0 8px 25px #00000018;
-}
-
-.arrow {
-  width: 44px;
-  height: 44px;
-  flex-shrink: 0;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  border: 1px solid currentColor;
-  color: var(--ink);
-  background: transparent;
-  cursor: pointer;
-}
-
-.arrow svg {
-  width: 21px;
-  height: 21px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.8;
-}
-
-button {
-  transition: transform .18s ease, opacity .18s ease;
-}
-
-button:active {
-  transform: scale(.94);
-}
-
-button:disabled {
-  opacity: .35;
-  cursor: default;
-}
-
-main:not(.started) .arrow {
-  display: none;
-}
-
-#status {
-  min-height: 20px;
-  font-size: 13px;
-  color: var(--soft);
-  line-height: 1.6;
-}
-
-footer {
-  margin-top: auto;
-  padding-top: 20px;
-  color: var(--soft);
-  font-size: 13px;
-  text-align: center;
-}
-
-#installAjna {
-  display: block;
-  margin: 12px auto 24px;
-  padding: 12px 24px;
-  border: 1px solid currentColor;
-  border-radius: 30px;
-  background: #ffffff18;
-  color: var(--ink);
-  font-size: 14px;
-  cursor: pointer;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  * {
-    animation: none !important;
-    transition: none !important;
-  }
-}
-</style>
+<link rel="stylesheet" href="./ajna.css">
 </head>
 
 <body>
@@ -412,76 +20,56 @@ footer {
 
 <main id="app">
 
-<header>
+<header class="site-header">
+  <div class="logo" dir="ltr"><span class="logo-mark" aria-hidden="true">✦</span> AJNA</div>
+  <nav class="site-nav" aria-label="ניווט">
+    <button id="archiveBtn">הארכיון שלי</button>
+    <button id="menu" aria-controls="panel" aria-expanded="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+      תחומי עניין
+    </button>
+  </nav>
+</header>
 
-  <button id="menu" aria-label="תחומי עניין" aria-expanded="false">
-    <svg viewBox="0 0 24 24">
-      <path d="M3 6h18M3 12h18M3 18h18"/>
-    </svg>
-  </button>
+<section class="intro" id="intro">
+  <div class="hero-orbit" aria-hidden="true"><i></i><i></i><i></i><i></i><span>✦</span></div>
+  <h1>מה נגלה היום?</h1>
+  <p class="subtitle">כמה דקות של סקרנות, ושיחה טובה לפעם הבאה.</p>
+  <button class="discover-first" id="discoverFirst">גלו משהו חדש <span aria-hidden="true">←</span></button>
+</section>
 
-  <div class="logo" dir="ltr">AJNA</div>
-
-  <p class="subtitle">
-    העולם מעניין יותר ממה שנדמה לך.
-  </p>
-
-<button id="archiveBtn"
-        style="margin-top:18px;padding:10px 25px;
-        border:1px solid currentColor;
-        border-radius:25px;background:transparent;
-        color:inherit;font-size:15px">
-        הארכיון שלי
-        </button>
-        </header>
-
-        <section id="archiveView" hidden
-        style="width:100%;padding:18px;
-        background:#ffffff;color:#17212c;
-        border-radius:22px;margin-bottom:20px">
-
-        <button id="closeArchive"
-        style="border:0;background:#073A68;
-        color:white;padding:10px 18px;
-        border-radius:20px">חזרה לגילוי</button>
-
-        <h2>הארכיון שלי</h2>
-        <label for="archiveScope">מה להציג</label>
-        <select id="archiveScope"
-        style="width:100%;padding:12px;margin:8px 0 12px;border-radius:12px">
+<section id="archiveView" hidden aria-labelledby="archiveTitle">
+  <button id="closeArchive">חזרה לגילוי</button>
+  <h2 id="archiveTitle">הארכיון שלי</h2>
+  <div class="archive-filters">
+    <label class="archive-search">חיפוש
+      <input id="archiveSearch" type="search" placeholder="שם, מושג או מילה שמעניינת אותך">
+    </label>
+    <label>מה להציג
+      <select id="archiveScope">
         <option value="seen">התוכן שקראתי</option>
         <option value="all">כל העובדות והכתבות</option>
-        </select>
-
-        <input id="archiveSearch"
-        aria-label="חיפוש בארכיון"
-        placeholder="חיפוש עובדות..."
-        style="width:100%;padding:12px;
-        border:1px solid #ccc;border-radius:12px;
-        font-size:16px">
-
-        <select id="archiveCategory"
-        style="width:100%;padding:12px;
-        margin:12px 0;border-radius:12px">
-        <option value="">כל הנושאים</option>
-        </select>
-
-        <p id="archiveCount" role="status"></p>
-        <div id="archiveList"></div>
-        </section>
+      </select>
+    </label>
+    <label>נושא
+      <select id="archiveCategory"><option value="">כל הנושאים</option></select>
+    </label>
+  </div>
+  <p id="archiveCount" role="status"></p>
+  <div id="archiveList"></div>
+</section>
 
 <article id="fact" hidden aria-live="polite">
 
   <div class="image-wrap" id="imageWrap">
-    <img id="photo" alt="">
+    <img id="photo" alt="" decoding="async">
+    <span class="category-art" id="categoryArt" aria-hidden="true"></span>
     <span id="category"></span>
   </div>
 
   <div class="content">
 
-    <p class="eyebrow">תגיד, אתה יודע ש...</p>
-
-    <h2 id="title"></h2>
+    <h2 id="title" tabindex="-1"></h2>
 
     <p id="description"></p>
     <details id="fullArticle" hidden>
@@ -489,7 +77,7 @@ footer {
       <div id="articleBody"></div>
     </details>
 
-    <div class="sources">
+    <div class="sources" id="sources">
 
       <a id="source" target="_blank"
          rel="noopener noreferrer" hidden>
@@ -524,7 +112,7 @@ footer {
     </button>
 
     <button id="discover">
-      תגיד, אתה יודע ש...
+      גלו משהו חדש
     </button>
 
     <button class="arrow" id="next"
@@ -540,9 +128,10 @@ footer {
 
 </div>
 
-<footer>
-  תמיד יש עוד משהו לגלות.
-</footer>
+<section id="topicShelf" aria-labelledby="topicTitle">
+  <h2 id="topicTitle">לגלות לפי נושא</h2>
+  <div class="topics" id="topics"></div>
+</section>
 
 </main>
 
@@ -582,47 +171,14 @@ footer {
 const $ = id => document.getElementById(id);
 
 const themes = {
-
-  space: {
-    name: "חלל",
-    colors: ["#100D2C","#38246F","#9D70F5","#ffffff","#eee5ff","#6540a6"]
-  },
-
-  science: {
-    name: "מדע וטכנולוגיה",
-    colors: ["#073A68","#087EB5","#49E1E8","#ffffff","#e6f7ff","#086b91"]
-  },
-
-  nature: {
-    name: "טבע ובעלי חיים",
-    colors: ["#084B36","#15966B","#9CE6A1","#ffffff","#e8fff2","#087553"]
-  },
-
-  spirit: {
-    name: "רוחניות",
-    colors: ["#DCE5EF","#B9D0E4","#F9FAFF","#253b50","#40586c","#456d8c"]
-  },
-
-  history: {
-    name: "היסטוריה וגאוגרפיה",
-    colors: ["#481323","#9B2943","#E58D65","#ffffff","#ffede6","#922d45"]
-  },
-
-  sport: {
-    name: "ספורט",
-    colors: ["#891E29","#D93B35","#FF9254","#ffffff","#fff0e9","#b32932"]
-  },
-
-  economy: {
-    name: "כלכלה וכסף",
-    colors: ["#A06B16","#E9B52D","#FFE58A","#352505","#493609","#85600e"]
-  },
-
-  mind: {
-    name: "פסיכולוגיה ותודעה",
-    colors: ["#23376D","#5377BC","#A9CBF5","#ffffff","#edf4ff","#405c99"]
-  }
-
+  space:   {name: "חלל",                 ink: "#4d3d72", tint: "#eee8f7", glyph: "✧"},
+  science: {name: "מדע וטכנולוגיה",       ink: "#15596d", tint: "#dceff3", glyph: "✦"},
+  nature:  {name: "טבע ובעלי חיים",       ink: "#256148", tint: "#e0efe3", glyph: "❋"},
+  spirit:  {name: "רוחניות",              ink: "#695575", tint: "#f0e9ee", glyph: "◉"},
+  history: {name: "היסטוריה וגאוגרפיה",  ink: "#795239", tint: "#f4eade", glyph: "◇"},
+  sport:   {name: "ספורט",                ink: "#8b4c3f", tint: "#f8e7dd", glyph: "◒"},
+  economy: {name: "כלכלה וכסף",           ink: "#64551c", tint: "#f4efda", glyph: "▥"},
+  mind:    {name: "פסיכולוגיה ותודעה",    ink: "#355491", tint: "#e7edf9", glyph: "◎"}
 };
 
 const interestKeys = Object.keys(themes);
@@ -684,29 +240,14 @@ function getCategory(article) {
 }
 
 function applyTheme(article) {
-
-  const theme = themes[getCategory(article)];
-
-  const keys = [
-    "--deep",
-    "--mid",
-    "--glow",
-    "--ink",
-    "--soft",
-    "--accent"
-  ];
-
-  keys.forEach((key, i) => {
-    document.documentElement.style.setProperty(
-      key, theme.colors[i]
-    );
-  });
-
-  document.querySelector(
-    'meta[name="theme-color"]'
-  ).content = theme.colors[0];
-
+  const category = getCategory(article);
+  const theme = themes[category];
+  const card = $("fact");
+  card.dataset.category = category;
+  card.style.setProperty("--accent", theme.ink);
+  card.style.setProperty("--tint", theme.tint);
   $("category").textContent = theme.name;
+  $("categoryArt").textContent = theme.glyph;
 }
 
 function loadHistory(key) {
@@ -725,6 +266,11 @@ function loadHistory(key) {
 
 const seen = loadHistory("ajnaSeen");
 const seenIds = loadHistory("ajnaSeenIds");
+
+function wasRead(article) {
+  return seenIds.has(String(article.id || "")) ||
+    [article.title, ...(article.previousTitles || [])].some(title => seen.has(title));
+}
 
 function saveHistory(article) {
 
@@ -839,6 +385,7 @@ function openMenu() {
 
   $("shade").hidden = false;
   $("panel").hidden = false;
+  $("closeMenu").focus();
 
   $("menu").setAttribute(
     "aria-expanded", "true"
@@ -846,6 +393,7 @@ function openMenu() {
 }
 
 function closeMenu() {
+  if ($("panel").hidden) return;
 
   $("shade").hidden = true;
   $("panel").hidden = true;
@@ -853,6 +401,7 @@ function closeMenu() {
   $("menu").setAttribute(
     "aria-expanded", "false"
   );
+  $("menu").focus();
 }
 
 $("menu").addEventListener("click", openMenu);
@@ -993,7 +542,7 @@ function fullParagraphs(article) {
     .filter(text => typeof text === "string" && text.trim());
 }
 
-async function getArticle() {
+async function getArticle(category) {
   const articles = await loadLibrary();
 
   const available = articles.filter(article =>
@@ -1001,9 +550,8 @@ async function getArticle() {
     article &&
     typeof article.title === "string" &&
     getText(article) &&
-    interests.has(getCategory(article)) &&
-    !seen.has(article.title) &&
-    !seenIds.has(String(article.id || ""))
+    (category ? getCategory(article) === category : interests.has(getCategory(article))) &&
+    !wasRead(article)
 
   );
 
@@ -1011,9 +559,10 @@ async function getArticle() {
     throw new Error("EMPTY");
   }
 
-  return available[
-    Math.floor(Math.random() * available.length)
-  ];
+  const currentCategory = session[position] && getCategory(session[position]);
+  const varied = category ? available : available.filter(article => getCategory(article) !== currentCategory);
+  const choices = varied.length ? varied : available;
+  return choices[Math.floor(Math.random() * choices.length)];
 }
 
 function setLink(element, value) {
@@ -1098,19 +647,55 @@ async function getHebrewSource(original) {
   return "";
 }
 
+function makeSourceLink(url, label) {
+  const link = document.createElement("a");
+  link.href = url;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  link.textContent = label;
+  return link;
+}
+
+const sourceNames = {
+  "beinecke.library.yale.edu": "ספריית ייל",
+  "science.nasa.gov": "נאס״א",
+  "www.britishmuseum.org": "המוזיאון הבריטי",
+  "whc.unesco.org": "אונסק״ו",
+  "www.paralympic.org": "הוועד הפראלימפי",
+  "www.seedvault.no": "כספת הזרעים",
+  "www.bayeuxmuseum.com": "מוזיאון באייה",
+  "pmc.ncbi.nlm.nih.gov": "מאמר רפואי ב־PubMed Central",
+  "www.nature.com": "מחקר ב־Nature",
+  "oceanservice.noaa.gov": "NOAA",
+  "he.wikipedia.org": "ויקיפדיה בעברית",
+  "en.wikipedia.org": "ויקיפדיה באנגלית"
+};
+
+function imageCreditText(article) {
+  const {author, license} = article.imageCredit || {};
+  return [author ? `צילום: ${author}` : "קרדיט לתמונה", license].filter(Boolean).join(" · ");
+}
+
+function sourceUrls(article) {
+  return (Array.isArray(article.sources) ? article.sources : [])
+    .map(item => safeUrl(typeof item === "string" ? item : item?.url))
+    .filter(Boolean);
+}
+
+function sourceName(url) {
+  const host = new URL(url).hostname;
+  return sourceNames[host] || host;
+}
+
 async function renderSource(article, version) {
 
-  const source = (Array.isArray(article.sources)
-    ? article.sources : [])
-    .find(item => safeUrl(
-      typeof item === "string"
-        ? item : item?.url
-    ));
-
-  const original = safeUrl(
-    typeof source === "string"
-      ? source : source?.url
-  );
+  const [original, ...more] = sourceUrls(article);
+  $("sources").querySelectorAll(".additional-source").forEach(link => link.remove());
+  for (const url of more) {
+    const link = makeSourceLink(url, sourceName(url));
+    link.className = "additional-source";
+    $("credit").before(link);
+  }
 
   setLink($("originalSource"), "");
 
@@ -1135,6 +720,8 @@ async function renderSource(article, version) {
 
   $("source").textContent =
     "לקריאה נוספת באנגלית";
+
+  if (more.some(url => new URL(url).hostname === "he.wikipedia.org")) return;
 
   try {
 
@@ -1165,6 +752,7 @@ function updateButtons() {
   $("next").disabled = busy;
 
   $("discover").disabled = busy;
+  $("discoverFirst").disabled = busy;
 }
 
 function render(article) {
@@ -1217,12 +805,14 @@ function render(article) {
 
   renderSource(article, version);
 
-  setLink(
-    $("credit"),
-    image ? article.imageCredit?.url : ""
-  );
+  setLink($("credit"), image ? article.imageCredit?.url : "");
+  $("credit").textContent = imageCreditText(article);
 
   $("app").classList.add("started");
+  const heroHadFocus = document.activeElement === $("discoverFirst");
+  $("intro").hidden = true;
+  $("discover").textContent = "לגלות עוד";
+  if (heroHadFocus) $("title").focus({preventScroll:true});
 
   const card = $("fact");
 
@@ -1240,11 +830,11 @@ function render(article) {
 
   window.scrollTo({
     top: 0,
-    behavior: "smooth"
+    behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"
   });
 }
 
-async function discover() {
+async function discover(category) {
 
   if (busy) return;
 
@@ -1257,7 +847,7 @@ async function discover() {
 
   try {
 
-    const article = await getArticle();
+    const article = await getArticle(category);
 
     session.push(article);
 
@@ -1273,7 +863,8 @@ async function discover() {
 
       error.message === "EMPTY"
 
-      ? "אין כרגע עובדות חדשות בנושאים שבחרת. אפשר לשנות תחומי עניין או לחזור בהמשך."
+      ? (category ? "כבר קראת את כל הפריטים בנושא הזה. אפשר לבחור נושא אחר." :
+        "אין כרגע עובדות חדשות בנושאים שבחרת. אפשר לשנות תחומי עניין או לפתוח את הארכיון.")
 
       : "לא הצלחנו לטעון תוכן. אפשר לנסות שוב.";
 
@@ -1310,7 +901,21 @@ function next() {
   }
 }
 
-$("discover").addEventListener("click", discover);
+$("discover").addEventListener("click", () => discover());
+$("discoverFirst").addEventListener("click", () => discover());
+
+for (const [key, theme] of Object.entries(themes)) {
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "topic-button";
+  button.style.setProperty("--accent", theme.ink);
+  const glyph = document.createElement("span");
+  glyph.setAttribute("aria-hidden", "true");
+  glyph.textContent = theme.glyph;
+  button.append(glyph, theme.name);
+  button.addEventListener("click", () => discover(key));
+  $("topics").append(button);
+}
 
 $("previous").addEventListener("click", previous);
 
@@ -1430,10 +1035,10 @@ window.addEventListener("appinstalled", () => {
 
       const all = $("archiveScope").value === "all";
       const matches = archiveArticles.filter(a =>
-        (all || seen.has(a.title) || seenIds.has(String(a.id || ""))) &&
+        (all || wasRead(a)) &&
         (!cat || getCategory(a) === cat) &&
-        (!q || (a.title + " " + getText(a))
-          .toLowerCase().includes(q))
+        (!q || [a.title, ...(a.previousTitles || []), getText(a), ...fullParagraphs(a)]
+          .join(" ").toLowerCase().includes(q))
       );
 
       $("archiveCount").textContent = `${matches.length} תוצאות`;
@@ -1479,21 +1084,11 @@ window.addEventListener("appinstalled", () => {
 
         details.append(body);
 
-        for (const source of a.sources || []) {
-          const url = safeUrl(
-            typeof source === "string"
-              ? source : source.url
-          );
-          if (!url) continue;
-
-          const link = document.createElement("a");
-          link.href = url;
-          link.target = "_blank";
-          link.rel = "noopener noreferrer";
-          link.textContent = "לקריאה במקור";
-          details.append(link);
-          break;
+        for (const url of sourceUrls(a)) {
+          details.append(makeSourceLink(url, sourceName(url)));
         }
+        const credit = image && safeUrl(a.imageCredit?.url);
+        if (credit) details.append(makeSourceLink(credit, imageCreditText(a)));
 
         list.append(details);
       }
@@ -1521,6 +1116,9 @@ window.addEventListener("appinstalled", () => {
       if (busy) return;
 
       archiveView.hidden = false;
+      $("intro").hidden = true;
+      $("topicShelf").hidden = true;
+      $("closeArchive").focus();
       $("fact").hidden = true;
       document.querySelector(".actions").hidden = true;
       $("archiveList").textContent = "טוען ארכיון...";
@@ -1546,6 +1144,9 @@ window.addEventListener("appinstalled", () => {
     $("archiveScope").addEventListener("change",resetArchive);
     $("closeArchive").addEventListener("click", () => {
       archiveView.hidden = true;
+      $("intro").hidden = position >= 0;
+      $("topicShelf").hidden = false;
+      archiveBtn.focus();
       document.querySelector(".actions").hidden = false;
 
       if (position >= 0) {
