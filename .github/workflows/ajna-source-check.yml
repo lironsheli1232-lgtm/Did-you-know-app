@@ -1,0 +1,50 @@
+name: AJNA editorial source retrieval
+on:
+  push:
+    branches: [editorial/source-check-2026-12-13]
+    paths: [.github/workflows/ajna-source-check.yml]
+permissions: {}
+jobs:
+  read-public-sources:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read public reference pages after midnight in Jerusalem
+        run: |
+          python3 - <<'PY'
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          from urllib.parse import urlencode
+          from urllib.request import urlopen, Request
+          import json, time
+          day = datetime.now(ZoneInfo("Asia/Jerusalem")).date().isoformat()
+          while day == "2026-12-12":
+              time.sleep(3)
+              day = datetime.now(ZoneInfo("Asia/Jerusalem")).date().isoformat()
+          if day != "2026-12-13":
+              raise SystemExit("This source check is for 13 December in Jerusalem")
+          topics = ["Wheatstone bridge","Safety bicycle","Pneumatic tube","Lyrebird","Horseshoe crab","Pistol shrimp","Kintsugi","Yahrzeit","Mezuzah","Tibetan sky burial","Suez Canal","Hanseatic League","Dancing House","Golden goal","Duckworth–Lewis–Stern method","Mankading","Negative interest rate","Bimetallism","Time-based currency","Cross-race effect","Attentional blink","Gambler's fallacy","Schwarzschild radius","Algol","Viking 1"]
+          for i in range(0, len(topics), 8):
+              batch = topics[i:i+8]
+              query = urlencode(dict(action="query", prop="extracts|info|pageprops", exintro=1, explaintext=1, exlimit="max", redirects=1, format="json", formatversion=2, titles="|".join(batch)))
+              request = Request("https://en.wikipedia.org/w/api.php?" + query, headers={"User-Agent":"AJNAEditorial/1.0 (public topic citation check)"})
+              for attempt in range(3):
+                  try:
+                      with urlopen(request, timeout=15) as response:
+                          data = json.load(response)["query"]
+                      break
+                  except Exception:
+                      if attempt == 2: raise
+                      time.sleep(2)
+              aliases = {r["from"]: r["to"] for r in data.get("normalized", []) + data.get("redirects", [])}
+              pages = {p["title"]: p for p in data["pages"]}
+              for title in batch:
+                  name = title
+                  for _ in range(6):
+                      if name not in aliases: break
+                      name = aliases[name]
+                  page = pages.get(name, {})
+                  if page.get("extract") and page.get("lastrevid") and "disambiguation" not in page.get("pageprops", {}):
+                      print("AJNA_EVIDENCE " + json.dumps([title, name, page["lastrevid"], page["extract"][:1800]], ensure_ascii=True))
+              time.sleep(0.5)
+          PY
