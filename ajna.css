@@ -55,24 +55,9 @@ main {
 }
 
 .logo {
-  direction: ltr;
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
   color: var(--navy);
   font: 700 31px/1 Georgia, serif;
   letter-spacing: .08em;
-}
-
-.logo-mark {
-  display: grid;
-  width: 35px;
-  aspect-ratio: 1;
-  place-content: center;
-  border-radius: 50%;
-  background: var(--navy);
-  color: #d3f0e4;
-  font: 23px/1 Arial, sans-serif;
 }
 
 .site-nav { display: flex; gap: 8px; align-items: center; }
@@ -293,8 +278,7 @@ button:active:not(:disabled) { transform: translateY(1px); }
 @media (max-width: 600px) {
   main { width: calc(100% - 28px); }
   .site-header { min-height: 67px; }
-  .logo { font-size: 25px; gap: 6px; }
-  .logo-mark { width: 29px; font-size: 19px; }
+  .logo { font-size: 25px; }
   .site-nav { gap: 4px; }
   .site-nav button { padding-inline: 8px; font-size: 13px; }
   #menu svg { display: none; }
