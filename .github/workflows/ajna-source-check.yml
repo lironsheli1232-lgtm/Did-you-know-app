@@ -1,0 +1,40 @@
+name: AJNA public references
+on:
+  push:
+    branches: [editorial/source-check-2026-12-14]
+    paths: [.github/workflows/ajna-source-check.yml]
+permissions: {}
+jobs:
+  sources:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Read Wikimedia article revisions
+        run: |
+          python3 - <<'PY'
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          from urllib.parse import urlencode
+          from urllib.request import urlopen, Request
+          import json, time
+          assert datetime.now(ZoneInfo("Asia/Jerusalem")).date().isoformat()=="2026-12-14"
+          topics=["Fresnel lens","Lead–acid battery","Dewar flask","Bolas spider","Oyster toadfish","Pearlfish","Torana","Simchat Torah","Prayer rug","Antwerp Diamond District","Defenestrations of Prague","Canal du Midi","Diabolo (juggling)","Boccia","Chess boxing","Tontine","Green bond","Contango","Planning fallacy","Doorway effect","Subjective validation","Stardust (spacecraft)","Sungrazing comet","Venera 13"]
+          for i in range(0,len(topics),8):
+              batch=topics[i:i+8]
+              q=urlencode(dict(action="query",prop="extracts|info|pageprops",exintro=1,explaintext=1,exlimit="max",redirects=1,format="json",formatversion=2,titles="|".join(batch)))
+              for attempt in range(3):
+                  try:
+                      with urlopen(Request("https://en.wikipedia.org/w/api.php?"+q,headers={"User-Agent":"AJNAEditorial/1.0 (public source check)"}),timeout=15) as f: data=json.load(f)["query"]
+                      break
+                  except Exception:
+                      if attempt == 2: raise
+                      time.sleep(2)
+              aliases={r["from"]:r["to"] for r in data.get("normalized",[])+data.get("redirects",[])}
+              pages={p["title"]:p for p in data["pages"]}
+              for title in batch:
+                  key=title
+                  for _ in range(6):
+                      if key not in aliases: break
+                      key=aliases[key]
+                  p=pages.get(key,{})
+                  if p.get("extract") and p.get("lastrevid") and "disambiguation" not in p.get("pageprops",{}): print("EVIDENCE "+json.dumps([title,key,p["lastrevid"],p["extract"][:2200]],ensure_ascii=True))
+          PY
