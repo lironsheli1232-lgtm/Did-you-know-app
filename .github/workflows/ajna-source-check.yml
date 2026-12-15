@@ -1,0 +1,58 @@
+name: AJNA public references
+on:
+  push:
+    branches: [editorial/source-check-2026-12-16]
+    paths: [.github/workflows/ajna-source-check.yml]
+permissions: {}
+jobs:
+  sources:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Read reference revisions
+        run: |
+          python3 - <<'PY'
+          import json,time,re
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          from urllib.parse import urlencode
+          from urllib.request import Request,urlopen
+          assert datetime.now(ZoneInfo("Asia/Jerusalem")).date().isoformat()=="2026-12-16"
+          topics=["Bimetallic strip","Cartesian diver","Mechanical television","Hoatzin","Waggle dance","Wolffia","Stupa","Hoshana Rabbah","Nyepi","Sabbath mode","Salt March","Nansen passport","Great Exhibition","Fartlek","Korfball","Underwater hockey","Ski jumping","The Big Mac Index","Giffen good","Haircut (finance)","Paradox of thrift","IKEA effect","Negative priming","Müller-Lyer illusion","Roche limit","Fermi paradox","Lunar regolith"]
+          def read(url):
+              with urlopen(Request(url,headers={"User-Agent":"AJNAEditorial/1.0 (source review)"}),timeout=12) as f: return f.read()
+          for i in range(0,len(topics),8):
+              group=topics[i:i+8]
+              q=urlencode(dict(action="query",prop="extracts|info|pageprops",exintro=1,explaintext=1,exlimit="max",redirects=1,format="json",formatversion=2,titles="|".join(group)))
+              for attempt in range(3):
+                  try:
+                      d=json.loads(read("https://en.wikipedia.org/w/api.php?"+q))["query"]
+                      break
+                  except Exception:
+                      if attempt==2: raise
+                      time.sleep(2)
+              alias={x["from"]:x["to"] for x in d.get("normalized",[])+d.get("redirects",[])}
+              pages={x["title"]:x for x in d["pages"]}
+              for topic in group:
+                  key=topic
+                  for _ in range(6):
+                      if key not in alias: break
+                      key=alias[key]
+                  p=pages.get(key,{})
+                  if p.get("extract") and p.get("lastrevid") and "disambiguation" not in p.get("pageprops",{}):
+                      print("EVIDENCE "+json.dumps([topic,key,p["lastrevid"],p["extract"][:2250]],ensure_ascii=True))
+          for topic,url,anchor in [
+              ("Hoatzin","https://nationalzoo.si.edu/animals/hoatzin","claw"),
+              ("Nansen passport","https://www.unhcr.org/about-unhcr/who-we-are/our-history/fridtjof-nansen","passport"),
+              ("Great Exhibition","https://www.vam.ac.uk/articles/the-great-exhibition-of-1851","Crystal Palace"),
+              ("Korfball","https://korfball.sport/korfball/what-is-korfball/","mixed"),
+              ("Lunar regolith","https://science.nasa.gov/moon/facts/","regolith")
+          ]:
+              try:
+                  raw=read(url).decode("utf-8","replace")
+                  raw=re.sub(r"<(script|style)\b[^>]*>.*?</\1>", " ", raw, flags=re.I|re.S)
+                  plain=" ".join(re.sub(r"<[^>]*>"," ",raw).split())
+                  snippets=[plain[max(0,m.start()-130):m.end()+180] for m in list(re.finditer(re.escape(anchor),plain,re.I))[:8]]
+                  if snippets: print("EXTRA "+json.dumps([topic,url,snippets],ensure_ascii=True))
+              except Exception: pass
+          PY
